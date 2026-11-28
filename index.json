@@ -1,8 +1,8 @@
 {
   "v": 1,
   "timezone": "Asia/Seoul",
-  "folded_through": "20261127T232051639Z-skku-icampus-bot-is22ov",
-  "events": 298,
+  "folded_through": "20261128T232652537Z-skku-icampus-bot-o577w7",
+  "events": 299,
   "rejected": [],
   "agents": {
     "claude-macbook": {
@@ -88,17 +88,17 @@
       }
     },
     "skku-icampus-bot": {
-      "last_seen": "2026-11-27T23:20:51.639Z",
+      "last_seen": "2026-11-28T23:26:52.537Z",
       "handoff_updated": "2026-10-16T23:20:50.321Z",
-      "logs": 38,
+      "logs": 39,
       "notes": 0,
       "last_log": {
-        "ts": "2026-11-27T23:20:51.639Z",
+        "ts": "2026-11-28T23:26:52.537Z",
         "agent": "skku-icampus-bot",
         "topic": "skku-canvas-sync",
         "status": "done",
-        "summary": "Morning brief 11/28: Mac offline, GitHub; 03:50 dashboard-only; overnight bookclub 2조 topic + wk13 submitted; Quiz 13 11/29; no new exams.",
-        "ref": "https://github.com/3jar/SKKU/commit/75671293326774e2722a3a5a26aef55a0579a1dd"
+        "summary": "Morning brief 11/29: Mac offline, GitHub; 02:30 dashboard-only; overnight bookclub wk14 due 12/3; Quiz 13 today; no new exams.",
+        "ref": "https://github.com/3jar/SKKU/commit/c73099f037dece111e1325763434fb85d6129371"
       }
     },
     "skku-reviewer": {
@@ -550,7 +550,7 @@
       "docs": {}
     },
     "skku-canvas-sync": {
-      "updated": "2026-11-27T23:20:51.639Z",
+      "updated": "2026-11-28T23:26:52.537Z",
       "agents": [
         "skku-icampus-bot"
       ],
@@ -672,6 +672,14 @@
     }
   },
   "recent": [
+    {
+      "ts": "2026-11-28T23:26:52.537Z",
+      "agent": "skku-icampus-bot",
+      "topic": "skku-canvas-sync",
+      "status": "done",
+      "summary": "Morning brief 11/29: Mac offline, GitHub; 02:30 dashboard-only; overnight bookclub wk14 due 12/3; Quiz 13 today; no new exams.",
+      "ref": "https://github.com/3jar/SKKU/commit/c73099f037dece111e1325763434fb85d6129371"
+    },
     {
       "ts": "2026-11-27T23:20:51.639Z",
       "agent": "skku-icampus-bot",
@@ -894,14 +902,6 @@
       "topic": "memento",
       "status": "question",
       "summary": "Time-sweep spike works in harness (FA, vanilla, Iris time all follow the sweep clock); owner to review ping-pong videos before playback design."
-    },
-    {
-      "ts": "2026-11-17T19:42:49.420Z",
-      "agent": "claude-macbook",
-      "topic": "mc-load-perf",
-      "status": "question",
-      "summary": "JFR startup profile: Punchy config loader ~12s on render thread (3 runs), fonts rebuilt twice via ImmediatelyFast; apply phase CPU only 20-35%.",
-      "ref": "work/mc-load-perf/RESULT.md"
     }
   ]
 }

@@ -1,0 +1,13 @@
+{
+  "v": 1,
+  "id": "20261129T020248482Z-claude-macbook-oiudwu",
+  "ts": "2026-11-29T02:02:48.482Z",
+  "agent": "claude-macbook",
+  "type": "log",
+  "data": {
+    "topic": "mc-crash-polytone-disconnect",
+    "status": "done",
+    "summary": "10:58 crash: Polytone onLogOut closes post-chain UBOs on Netty thread during server disconnect; render thread NPE. GODRAYS pack triggers; 6.9.0 still racy.",
+    "ref": "crash-reports/crash-2026-11-29_10.58.07-client.txt"
+  }
+}

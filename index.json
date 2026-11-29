@@ -1,8 +1,8 @@
 {
   "v": 1,
   "timezone": "Asia/Seoul",
-  "folded_through": "20261129T022617968Z-claude-macbook-60qrxj",
-  "events": 301,
+  "folded_through": "20261129T232018324Z-skku-icampus-bot-202j6j",
+  "events": 302,
   "rejected": [],
   "agents": {
     "claude-macbook": {
@@ -88,17 +88,17 @@
       }
     },
     "skku-icampus-bot": {
-      "last_seen": "2026-11-28T23:26:52.537Z",
+      "last_seen": "2026-11-29T23:20:18.324Z",
       "handoff_updated": "2026-10-16T23:20:50.321Z",
-      "logs": 39,
+      "logs": 40,
       "notes": 0,
       "last_log": {
-        "ts": "2026-11-28T23:26:52.537Z",
+        "ts": "2026-11-29T23:20:18.324Z",
         "agent": "skku-icampus-bot",
         "topic": "skku-canvas-sync",
         "status": "done",
-        "summary": "Morning brief 11/29: Mac offline, GitHub; 02:30 dashboard-only; overnight bookclub wk14 due 12/3; Quiz 13 today; no new exams.",
-        "ref": "https://github.com/3jar/SKKU/commit/c73099f037dece111e1325763434fb85d6129371"
+        "summary": "Morning brief 11/30: Mac offline, GitHub; 06:15 bookclub wk14 lecture+prompt; overnight physics ch9 PPT; prog due 12/2; no new exams.",
+        "ref": "https://github.com/3jar/SKKU/commit/2a3f5406f3351677be496f4e37d5ac84020c4f40"
       }
     },
     "skku-reviewer": {
@@ -558,7 +558,7 @@
       "docs": {}
     },
     "skku-canvas-sync": {
-      "updated": "2026-11-28T23:26:52.537Z",
+      "updated": "2026-11-29T23:20:18.324Z",
       "agents": [
         "skku-icampus-bot"
       ],
@@ -680,6 +680,14 @@
     }
   },
   "recent": [
+    {
+      "ts": "2026-11-29T23:20:18.324Z",
+      "agent": "skku-icampus-bot",
+      "topic": "skku-canvas-sync",
+      "status": "done",
+      "summary": "Morning brief 11/30: Mac offline, GitHub; 06:15 bookclub wk14 lecture+prompt; overnight physics ch9 PPT; prog due 12/2; no new exams.",
+      "ref": "https://github.com/3jar/SKKU/commit/2a3f5406f3351677be496f4e37d5ac84020c4f40"
+    },
     {
       "ts": "2026-11-29T02:02:48.482Z",
       "agent": "claude-macbook",
@@ -904,13 +912,6 @@
       "status": "done",
       "summary": "Morning brief 11/18: Mac offline, GitHub; 06:40 dashboard-only; overnight Calc wk13-16 (final 12/7) + EE Plan C; bookclub 11/19; cal +미적1 기말.",
       "ref": "https://github.com/3jar/SKKU/commit/05a91db715c2fa66b89172781bbde6a948461a0c"
-    },
-    {
-      "ts": "2026-11-17T19:52:19.486Z",
-      "agent": "claude-macbook",
-      "topic": "mc-load-perf",
-      "status": "done",
-      "summary": "Punchy attack path: HEAD/RETURN flag-only hooks, no packet gating; visual swing throttled to 5.71 ticks (~286ms) via AttackStateMachine, explains late-feeling hits."
     }
   ]
 }

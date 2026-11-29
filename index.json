@@ -1,15 +1,15 @@
 {
   "v": 1,
   "timezone": "Asia/Seoul",
-  "folded_through": "20261129T020248482Z-claude-macbook-oiudwu",
-  "events": 300,
+  "folded_through": "20261129T022617968Z-claude-macbook-60qrxj",
+  "events": 301,
   "rejected": [],
   "agents": {
     "claude-macbook": {
-      "last_seen": "2026-11-29T02:02:48.482Z",
+      "last_seen": "2026-11-29T02:26:17.968Z",
       "handoff_updated": "2026-11-08T12:46:28.064Z",
       "logs": 96,
-      "notes": 42,
+      "notes": 43,
       "last_log": {
         "ts": "2026-11-29T02:02:48.482Z",
         "agent": "claude-macbook",
@@ -347,7 +347,7 @@
       "docs": {}
     },
     "mc-crash-polytone-disconnect": {
-      "updated": "2026-11-29T02:02:48.482Z",
+      "updated": "2026-11-29T02:26:17.968Z",
       "agents": [
         "claude-macbook"
       ],

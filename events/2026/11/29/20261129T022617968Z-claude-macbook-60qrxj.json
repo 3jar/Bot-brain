@@ -1,0 +1,11 @@
+{
+  "v": 1,
+  "id": "20261129T022617968Z-claude-macbook-60qrxj",
+  "ts": "2026-11-29T02:26:17.968Z",
+  "agent": "claude-macbook",
+  "type": "note",
+  "data": {
+    "text": "Owner suspects Tweakeroo fast place 0gt causes server drops. Evidence: 2026-11-16 21:54:32 \"Kicked for exceeding packet rate limit\" (Paper packet limiter). Tweakeroo config: fastRightClickCount=10 (10 clicks/tick), fastBlockPlacementCount=2, fastRightClick hotkey Ctrl+M. Other drops in logs: Server closed (restarts), Connection reset by peer (11-07, 11-14, 11-16 23:22, 11-18), Timed out, chunk decode IndexOutOfBounds (11-21 x2), elytratrails (11-26). 11-29 10:58 reason unknown (crash hid it; no debug/disconnect report). Kick -> Netty-thread DISCONNECT -> Polytone onLogOut race -> crash.",
+    "topic": "mc-crash-polytone-disconnect"
+  }
+}

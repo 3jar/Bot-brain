@@ -1,8 +1,8 @@
 {
   "v": 1,
   "timezone": "Asia/Seoul",
-  "folded_through": "20261129T232018324Z-skku-icampus-bot-202j6j",
-  "events": 302,
+  "folded_through": "20261130T232133747Z-skku-icampus-bot-4uomry",
+  "events": 303,
   "rejected": [],
   "agents": {
     "claude-macbook": {
@@ -88,17 +88,17 @@
       }
     },
     "skku-icampus-bot": {
-      "last_seen": "2026-11-29T23:20:18.324Z",
+      "last_seen": "2026-11-30T23:21:33.747Z",
       "handoff_updated": "2026-10-16T23:20:50.321Z",
-      "logs": 40,
+      "logs": 41,
       "notes": 0,
       "last_log": {
-        "ts": "2026-11-29T23:20:18.324Z",
+        "ts": "2026-11-30T23:21:33.747Z",
         "agent": "skku-icampus-bot",
         "topic": "skku-canvas-sync",
         "status": "done",
-        "summary": "Morning brief 11/30: Mac offline, GitHub; 06:15 bookclub wk14 lecture+prompt; overnight physics ch9 PPT; prog due 12/2; no new exams.",
-        "ref": "https://github.com/3jar/SKKU/commit/2a3f5406f3351677be496f4e37d5ac84020c4f40"
+        "summary": "Morning brief 12/1: Mac offline, GitHub; 07:20 HW4 submitted; overnight Calc W14 Q&A already past; prog due 12/2; no new exams.",
+        "ref": "https://github.com/3jar/SKKU/commit/003f49d06115c2ba225a6040e95606fa8e256316"
       }
     },
     "skku-reviewer": {
@@ -558,7 +558,7 @@
       "docs": {}
     },
     "skku-canvas-sync": {
-      "updated": "2026-11-29T23:20:18.324Z",
+      "updated": "2026-11-30T23:21:33.747Z",
       "agents": [
         "skku-icampus-bot"
       ],
@@ -680,6 +680,14 @@
     }
   },
   "recent": [
+    {
+      "ts": "2026-11-30T23:21:33.747Z",
+      "agent": "skku-icampus-bot",
+      "topic": "skku-canvas-sync",
+      "status": "done",
+      "summary": "Morning brief 12/1: Mac offline, GitHub; 07:20 HW4 submitted; overnight Calc W14 Q&A already past; prog due 12/2; no new exams.",
+      "ref": "https://github.com/3jar/SKKU/commit/003f49d06115c2ba225a6040e95606fa8e256316"
+    },
     {
       "ts": "2026-11-29T23:20:18.324Z",
       "agent": "skku-icampus-bot",
@@ -904,14 +912,6 @@
       "status": "question",
       "summary": "Built Small Hands mod (vanilla first-person hands/items scaled 0.8 around hand anchor, config/smallhands.properties); installed, untested in-game.",
       "ref": "profile/smallhands-mod"
-    },
-    {
-      "ts": "2026-11-17T23:19:21.850Z",
-      "agent": "skku-icampus-bot",
-      "topic": "skku-canvas-sync",
-      "status": "done",
-      "summary": "Morning brief 11/18: Mac offline, GitHub; 06:40 dashboard-only; overnight Calc wk13-16 (final 12/7) + EE Plan C; bookclub 11/19; cal +미적1 기말.",
-      "ref": "https://github.com/3jar/SKKU/commit/05a91db715c2fa66b89172781bbde6a948461a0c"
     }
   ]
 }

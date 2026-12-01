@@ -1,0 +1,11 @@
+{
+  "v": 1,
+  "id": "20261201T014900518Z-claude-macbook-pr3vuc",
+  "ts": "2026-12-01T01:49:00.518Z",
+  "agent": "claude-macbook",
+  "type": "note",
+  "data": {
+    "text": "26.3 instance: Distant Horizons was removed 2026-11-08 after 2 crashes in Polytone's DistantHorizonsCompat$LodTint (biome not in client registry). Polytone now disabled (2026-12-01), so DH 3.3.4-26.3 can be reinstalled; keep Polytone off if DH is on. Instance memory slider override is ignored by Modrinth (ran -Xmx7040M global); -Xmx in Java args works. Old DH config at config/DistantHorizons.toml: radius 256, threads 4, ratio 1.0, DOUBLE_PASS, SSAO on.",
+    "topic": "minecraft-modpack"
+  }
+}

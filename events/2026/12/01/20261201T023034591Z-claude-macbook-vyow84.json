@@ -1,0 +1,12 @@
+{
+  "v": 1,
+  "id": "20261201T023034591Z-claude-macbook-vyow84",
+  "ts": "2026-12-01T02:30:34.591Z",
+  "agent": "claude-macbook",
+  "type": "doc",
+  "data": {
+    "topic": "shulker-display",
+    "name": "RESULT.md",
+    "body": "# Shulker Display — result (2026-12-01)\n\nInstalled `mods/shulkerdisplay-1.0.0.jar` in the 26.3 instance. Source: `profiles/Fabulously Optimized (2)/shulkerdisplay-mod/` (Gradle/Loom, not git).\n\n## Verified\n- `gradle build`: 12 JUnit tests pass (DisplayData round trip/sanitize/keep contents/corrupt data/update tag; RecipeRules display/dye/shulker/named-tag exclusions, clear, rename). Needs `DATA_COMPONENT_INITIALIZERS.build(regs).forEach(PendingComponents::apply)` in test boot (26.x binds item components late).\n- `gradle runClientGameTest` (dev client, only this mod + Fabric API): all mixins apply; data-driven recipes load and match (display, clear, rename; vanilla dye still wins for dyes); screenshots confirm lid item on up/side-facing boxes (front face, upright), open-lid follow, GUI flat icon, tooltip/hotbar/screen-title sprite prefix.\n\n## Gotchas found\n- 26.3 names: `Items.DYED_SHULKER_BOX.pick(DyeColor)`, `PoseStack.rotate/rotateDegrees`, GUI class `GuiGraphicsExtractor`, hotbar name built in `Hud.extractSelectedItemName` from unstyled `getHoverName`.\n- Laid-flat item needs an extra Y 180 so the front face shows.\n- Client gametest API 6.0.11: `TestSingleplayerContext.getConnection()` (not `getClientLevel()`).\n\n## Not verified\n- Inside the owner's full 280-mod pack (possible overlaps: GUI item mixins from shadowdrop/immersiveui/easegui, Easy Shulker Boxes title when opening from inventory).\n"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "v": 1,
+  "id": "20261201T021946424Z-claude-macbook-wibhz4",
+  "ts": "2026-12-01T02:19:46.424Z",
+  "agent": "claude-macbook",
+  "type": "log",
+  "data": {
+    "topic": "smooth-toasts",
+    "status": "done",
+    "summary": "Toasts now drawn last in Gui.extractRenderState (GuiMixin, RETURN order 30000) to sit above HUD mods; 1.0.1 installed, old jar .disabled; untested in-game, uncommitted.",
+    "ref": "~/dev/smooth-toasts/src/main/java/com/jar3/smoothtoasts/mixin/GuiMixin.java"
+  }
+}

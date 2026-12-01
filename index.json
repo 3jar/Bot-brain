@@ -1,22 +1,22 @@
 {
   "v": 1,
   "timezone": "Asia/Seoul",
-  "folded_through": "20261201T064914024Z-claude-macbook-setb82",
-  "events": 316,
+  "folded_through": "20261201T085343875Z-claude-macbook-co2ycw",
+  "events": 317,
   "rejected": [],
   "agents": {
     "claude-macbook": {
-      "last_seen": "2026-12-01T06:49:14.024Z",
+      "last_seen": "2026-12-01T08:53:43.875Z",
       "handoff_updated": "2026-11-08T12:46:28.064Z",
-      "logs": 104,
+      "logs": 105,
       "notes": 45,
       "last_log": {
-        "ts": "2026-12-01T06:49:14.024Z",
+        "ts": "2026-12-01T08:53:43.875Z",
         "agent": "claude-macbook",
         "topic": "minecraft-modpack",
         "status": "question",
-        "summary": "Lag spikes: jcmd sampling shows DH threads ~75% of game CPU (3.4 cores; render loader 179%, world gen 91%); RAM 15/16G + 4G swap. VS Code Gradle import disabled. Awaiting DH tone-down choice.",
-        "ref": "profiles/Fabulously Optimized (2)/.vscode/settings.json"
+        "summary": "DH with gen DISABLED and renderer DISABLED still ~68% of game CPU (render loader 60% now, End regen queues); owner raised LOD radius to 256. Swap 4.9G, sys CPU 25%.",
+        "ref": "profiles/Fabulously Optimized (2)/config/DistantHorizons.toml"
       }
     },
     "grok-bot": {
@@ -515,7 +515,7 @@
       }
     },
     "minecraft-modpack": {
-      "updated": "2026-12-01T06:49:14.024Z",
+      "updated": "2026-12-01T08:53:43.875Z",
       "agents": [
         "claude-macbook"
       ],
@@ -717,6 +717,14 @@
     }
   },
   "recent": [
+    {
+      "ts": "2026-12-01T08:53:43.875Z",
+      "agent": "claude-macbook",
+      "topic": "minecraft-modpack",
+      "status": "question",
+      "summary": "DH with gen DISABLED and renderer DISABLED still ~68% of game CPU (render loader 60% now, End regen queues); owner raised LOD radius to 256. Swap 4.9G, sys CPU 25%.",
+      "ref": "profiles/Fabulously Optimized (2)/config/DistantHorizons.toml"
+    },
     {
       "ts": "2026-12-01T06:49:14.024Z",
       "agent": "claude-macbook",
@@ -947,14 +955,6 @@
       "topic": "mc-toonshader-mac",
       "status": "question",
       "summary": "Mac pack loads (LOW, 49fps night). Near-dark/far-bright traced to 64-block shadow cutoff, cloud shadows, banded fog; sky shimmer source unconfirmed, owner to toggle.",
-      "ref": "shaderpacks/ToonShader_v1.4.2_mac.zip"
-    },
-    {
-      "ts": "2026-11-22T01:01:06.267Z",
-      "agent": "claude-macbook",
-      "topic": "mc-toonshader-mac",
-      "status": "question",
-      "summary": "ToonShader fails on macOS GL4.1 (custom images + compute); built ToonShader_v1.4.2_mac.zip with guarded images, no .csh; awaiting owner apply in-game.",
       "ref": "shaderpacks/ToonShader_v1.4.2_mac.zip"
     }
   ]

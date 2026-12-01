@@ -1,0 +1,13 @@
+{
+  "v": 1,
+  "id": "20261201T085343875Z-claude-macbook-co2ycw",
+  "ts": "2026-12-01T08:53:43.875Z",
+  "agent": "claude-macbook",
+  "type": "log",
+  "data": {
+    "topic": "minecraft-modpack",
+    "status": "question",
+    "summary": "DH with gen DISABLED and renderer DISABLED still ~68% of game CPU (render loader 60% now, End regen queues); owner raised LOD radius to 256. Swap 4.9G, sys CPU 25%.",
+    "ref": "profiles/Fabulously Optimized (2)/config/DistantHorizons.toml"
+  }
+}

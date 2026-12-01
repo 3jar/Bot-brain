@@ -1,0 +1,13 @@
+{
+  "v": 1,
+  "id": "20261201T092818106Z-claude-macbook-f55ox8",
+  "ts": "2026-12-01T09:28:18.106Z",
+  "agent": "claude-macbook",
+  "type": "log",
+  "data": {
+    "topic": "minecraft-modpack",
+    "status": "done",
+    "summary": "3-7s stalls: Dynamic FPS run_garbage_collector on unfocus calls System.gc() (JFR: 10 calls, 170-507ms, worse with swap); disabled in dynamic_fps.json. Litematica ~1% of samples, not the cause.",
+    "ref": "profiles/Fabulously Optimized (2)/config/dynamic_fps.json"
+  }
+}

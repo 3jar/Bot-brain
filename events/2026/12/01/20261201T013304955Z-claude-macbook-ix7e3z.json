@@ -1,0 +1,13 @@
+{
+  "v": 1,
+  "id": "20261201T013304955Z-claude-macbook-ix7e3z",
+  "ts": "2026-12-01T01:33:04.955Z",
+  "agent": "claude-macbook",
+  "type": "log",
+  "data": {
+    "topic": "minecraft-modpack",
+    "status": "question",
+    "summary": "SP audit of 26.3 instance: JFR flag left in launch args, sunbathing RP is sole Polytone user (6 crashes), 12+ removable mods; awaiting owner OK to apply.",
+    "ref": "profiles/Fabulously Optimized (2)"
+  }
+}

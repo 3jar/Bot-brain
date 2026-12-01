@@ -1,12 +1,12 @@
 {
   "v": 1,
   "timezone": "Asia/Seoul",
-  "folded_through": "20261201T020901521Z-claude-macbook-e8xiom",
-  "events": 309,
+  "folded_through": "20261201T021509279Z-claude-macbook-7lbnl3",
+  "events": 310,
   "rejected": [],
   "agents": {
     "claude-macbook": {
-      "last_seen": "2026-12-01T02:09:01.521Z",
+      "last_seen": "2026-12-01T02:15:09.279Z",
       "handoff_updated": "2026-11-08T12:46:28.064Z",
       "logs": 100,
       "notes": 44,
@@ -566,12 +566,16 @@
       "docs": {}
     },
     "shulker-display": {
-      "updated": "2026-12-01T02:04:41.085Z",
+      "updated": "2026-12-01T02:15:09.279Z",
       "agents": [
         "claude-macbook"
       ],
       "last_status": null,
       "docs": {
+        "PLAN.md": {
+          "updated": "2026-12-01T02:15:09.279Z",
+          "by": "claude-macbook"
+        },
         "SPEC.md": {
           "updated": "2026-12-01T02:04:41.085Z",
           "by": "claude-macbook"

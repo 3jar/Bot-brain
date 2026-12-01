@@ -1,0 +1,13 @@
+{
+  "v": 1,
+  "id": "20261201T014232194Z-claude-macbook-w4c1j0",
+  "ts": "2026-12-01T01:42:32.194Z",
+  "agent": "claude-macbook",
+  "type": "log",
+  "data": {
+    "topic": "minecraft-modpack",
+    "status": "done",
+    "summary": "Applied: removed JFR launch arg, added -Xmx6144M (memory slider override ignored, ran 7040M), deactivated sunbathing RP, disabled Polytone. Backups made; untested in-game.",
+    "ref": "profiles/Fabulously Optimized (2)/options.txt.pre-sp-cleanup"
+  }
+}

@@ -1,15 +1,15 @@
 {
   "v": 1,
   "timezone": "Asia/Seoul",
-  "folded_through": "20261201T014232194Z-claude-macbook-w4c1j0",
-  "events": 305,
+  "folded_through": "20261201T014900518Z-claude-macbook-pr3vuc",
+  "events": 306,
   "rejected": [],
   "agents": {
     "claude-macbook": {
-      "last_seen": "2026-12-01T01:42:32.194Z",
+      "last_seen": "2026-12-01T01:49:00.518Z",
       "handoff_updated": "2026-11-08T12:46:28.064Z",
       "logs": 98,
-      "notes": 43,
+      "notes": 44,
       "last_log": {
         "ts": "2026-12-01T01:42:32.194Z",
         "agent": "claude-macbook",
@@ -515,7 +515,7 @@
       }
     },
     "minecraft-modpack": {
-      "updated": "2026-12-01T01:42:32.194Z",
+      "updated": "2026-12-01T01:49:00.518Z",
       "agents": [
         "claude-macbook"
       ],

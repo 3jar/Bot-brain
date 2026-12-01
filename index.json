@@ -1,22 +1,22 @@
 {
   "v": 1,
   "timezone": "Asia/Seoul",
-  "folded_through": "20261201T023037165Z-claude-macbook-beuqfq",
-  "events": 314,
+  "folded_through": "20261201T024110926Z-claude-macbook-m7wpx2",
+  "events": 315,
   "rejected": [],
   "agents": {
     "claude-macbook": {
-      "last_seen": "2026-12-01T02:30:37.165Z",
+      "last_seen": "2026-12-01T02:41:10.926Z",
       "handoff_updated": "2026-11-08T12:46:28.064Z",
-      "logs": 102,
+      "logs": 103,
       "notes": 45,
       "last_log": {
-        "ts": "2026-12-01T02:30:37.165Z",
+        "ts": "2026-12-01T02:41:10.926Z",
         "agent": "claude-macbook",
-        "topic": "shulker-display",
+        "topic": "minecraft-modpack",
         "status": "done",
-        "summary": "Built and installed shulkerdisplay 1.0.0 (lid item, crafting-table display/clear/rename recipes, GUI flat icon, sprite name prefix); unit + client gametests pass.",
-        "ref": "work/shulker-display/RESULT.md"
+        "summary": "Low FPS: Flashback Extras 1.3.3 mixin fails vs Flashback 0.50.0, ~26 failed class loads/s with stack traces (574k log lines); disabled Extras. Swap 3.5/4GB noted.",
+        "ref": "profiles/Fabulously Optimized (2)/logs/latest.log"
       }
     },
     "grok-bot": {
@@ -515,7 +515,7 @@
       }
     },
     "minecraft-modpack": {
-      "updated": "2026-12-01T02:09:01.521Z",
+      "updated": "2026-12-01T02:41:10.926Z",
       "agents": [
         "claude-macbook"
       ],
@@ -717,6 +717,14 @@
     }
   },
   "recent": [
+    {
+      "ts": "2026-12-01T02:41:10.926Z",
+      "agent": "claude-macbook",
+      "topic": "minecraft-modpack",
+      "status": "done",
+      "summary": "Low FPS: Flashback Extras 1.3.3 mixin fails vs Flashback 0.50.0, ~26 failed class loads/s with stack traces (574k log lines); disabled Extras. Swap 3.5/4GB noted.",
+      "ref": "profiles/Fabulously Optimized (2)/logs/latest.log"
+    },
     {
       "ts": "2026-12-01T02:30:37.165Z",
       "agent": "claude-macbook",
@@ -947,13 +955,6 @@
       "topic": "mc-crash-rechiseled",
       "status": "done",
       "summary": "mchardcore crashes: Rechiseled block registry mismatch broke global-palette chunk decode, Polytone crashed on disconnect; disabled Rechiseled, needs in-game confirm after restart."
-    },
-    {
-      "ts": "2026-11-20T17:31:38.027Z",
-      "agent": "claude-macbook",
-      "topic": "mc-schematics",
-      "status": "done",
-      "summary": "Owner unloaded a Litematica placement on mchardcore; recovered old origins from on-disk JSON (overworld -1284 69 -1436), backed up to scratchpad."
     }
   ]
 }

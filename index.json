@@ -1,22 +1,22 @@
 {
   "v": 1,
   "timezone": "Asia/Seoul",
-  "folded_through": "20261201T085343875Z-claude-macbook-co2ycw",
-  "events": 317,
+  "folded_through": "20261201T090419330Z-claude-macbook-lat6q2",
+  "events": 318,
   "rejected": [],
   "agents": {
     "claude-macbook": {
-      "last_seen": "2026-12-01T08:53:43.875Z",
+      "last_seen": "2026-12-01T09:04:19.330Z",
       "handoff_updated": "2026-11-08T12:46:28.064Z",
-      "logs": 105,
+      "logs": 106,
       "notes": 45,
       "last_log": {
-        "ts": "2026-12-01T08:53:43.875Z",
+        "ts": "2026-12-01T09:04:19.330Z",
         "agent": "claude-macbook",
         "topic": "minecraft-modpack",
-        "status": "question",
-        "summary": "DH with gen DISABLED and renderer DISABLED still ~68% of game CPU (render loader 60% now, End regen queues); owner raised LOD radius to 256. Swap 4.9G, sys CPU 25%.",
-        "ref": "profiles/Fabulously Optimized (2)/config/DistantHorizons.toml"
+        "status": "done",
+        "summary": "DH off: game ~1.2 cores (render 49%). Load from VS Code Gradle Build Server re-importing 7 *-mod projects (95%); added buildServer off + import exclusions. OBS/WindowServer/kernel_task remain.",
+        "ref": "profiles/Fabulously Optimized (2)/.vscode/settings.json"
       }
     },
     "grok-bot": {
@@ -515,11 +515,11 @@
       }
     },
     "minecraft-modpack": {
-      "updated": "2026-12-01T08:53:43.875Z",
+      "updated": "2026-12-01T09:04:19.330Z",
       "agents": [
         "claude-macbook"
       ],
-      "last_status": "question",
+      "last_status": "done",
       "docs": {}
     },
     "minecraft-perf": {
@@ -717,6 +717,14 @@
     }
   },
   "recent": [
+    {
+      "ts": "2026-12-01T09:04:19.330Z",
+      "agent": "claude-macbook",
+      "topic": "minecraft-modpack",
+      "status": "done",
+      "summary": "DH off: game ~1.2 cores (render 49%). Load from VS Code Gradle Build Server re-importing 7 *-mod projects (95%); added buildServer off + import exclusions. OBS/WindowServer/kernel_task remain.",
+      "ref": "profiles/Fabulously Optimized (2)/.vscode/settings.json"
+    },
     {
       "ts": "2026-12-01T08:53:43.875Z",
       "agent": "claude-macbook",
@@ -947,14 +955,6 @@
       "topic": "mc-toonshader-mac",
       "status": "question",
       "summary": "Mac pack v2 far-shadow skylight fallback reloaded 10:59 with no shader errors; visual effect unverified, needs owner daylight check.",
-      "ref": "shaderpacks/ToonShader_v1.4.2_mac.zip"
-    },
-    {
-      "ts": "2026-11-22T01:15:05.465Z",
-      "agent": "claude-macbook",
-      "topic": "mc-toonshader-mac",
-      "status": "question",
-      "summary": "Mac pack loads (LOW, 49fps night). Near-dark/far-bright traced to 64-block shadow cutoff, cloud shadows, banded fog; sky shimmer source unconfirmed, owner to toggle.",
       "ref": "shaderpacks/ToonShader_v1.4.2_mac.zip"
     }
   ]

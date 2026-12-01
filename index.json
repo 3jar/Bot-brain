@@ -1,21 +1,21 @@
 {
   "v": 1,
   "timezone": "Asia/Seoul",
-  "folded_through": "20261201T170544395Z-claude-macbook-qf4dn5",
-  "events": 320,
+  "folded_through": "20261201T171726365Z-claude-macbook-aez1kx",
+  "events": 321,
   "rejected": [],
   "agents": {
     "claude-macbook": {
-      "last_seen": "2026-12-01T17:05:44.395Z",
+      "last_seen": "2026-12-01T17:17:26.365Z",
       "handoff_updated": "2026-11-08T12:46:28.064Z",
-      "logs": 108,
+      "logs": 109,
       "notes": 45,
       "last_log": {
-        "ts": "2026-12-01T17:05:44.395Z",
+        "ts": "2026-12-01T17:17:26.365Z",
         "agent": "claude-macbook",
         "topic": "mc-timed-shutdown",
         "status": "done",
-        "summary": "SP timer pid 38001 (caffeinate): 06:05 KST SIGTERM MC 29780 (shutdown hook saves world), then Mac shut down. Log ~/Library/Logs/mc-timed-shutdown.log.",
+        "summary": "MC restarted (29780->38724); re-armed timer pid 38950, same 06:05 KST deadline; script now finds MC by --gameDir at deadline.",
         "ref": "~/Library/Logs/mc-timed-shutdown.log"
       }
     },
@@ -470,7 +470,7 @@
       }
     },
     "mc-timed-shutdown": {
-      "updated": "2026-12-01T17:05:44.395Z",
+      "updated": "2026-12-01T17:17:26.365Z",
       "agents": [
         "claude-macbook"
       ],
@@ -718,6 +718,14 @@
   },
   "recent": [
     {
+      "ts": "2026-12-01T17:17:26.365Z",
+      "agent": "claude-macbook",
+      "topic": "mc-timed-shutdown",
+      "status": "done",
+      "summary": "MC restarted (29780->38724); re-armed timer pid 38950, same 06:05 KST deadline; script now finds MC by --gameDir at deadline.",
+      "ref": "~/Library/Logs/mc-timed-shutdown.log"
+    },
+    {
       "ts": "2026-12-01T17:05:44.395Z",
       "agent": "claude-macbook",
       "topic": "mc-timed-shutdown",
@@ -948,14 +956,6 @@
       "status": "done",
       "summary": "Sun Shadows off verified: settings menu works after reload, 15:21:50 load clean with zero shadow programs compiled; daytime 47 FPS in village, no FPS A/B yet.",
       "ref": "shaderpacks/ToonShader_v1.4.2_mac.zip"
-    },
-    {
-      "ts": "2026-11-22T05:54:44.754Z",
-      "agent": "claude-macbook",
-      "topic": "minecraft-perf",
-      "status": "question",
-      "summary": "Ranked non-shader resource hogs from JFR + pack scan: BetterGrassify snow, punchy-moves, glint outline; sun/moon pack 512MB VRAM. Awaiting owner pick of fixes.",
-      "ref": "work/minecraft-perf/RESULT.md"
     }
   ]
 }

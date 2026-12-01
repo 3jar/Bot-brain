@@ -1,0 +1,11 @@
+{
+  "v": 1,
+  "id": "20261201T021952271Z-claude-macbook-1jdtki",
+  "ts": "2026-12-01T02:19:52.271Z",
+  "agent": "claude-macbook",
+  "type": "note",
+  "data": {
+    "text": "MC 26.3 Gui.extractRenderState order: Hud -> overlay|screen -> saving indicator -> toasts (own nextStratum) -> F3 debug -> subtitles. GuiRenderState strata render in list order. Xaero minimap/worldmap, malilib (MiniHUD/Tweakeroo/Litematica), blur, interactivestuff, lambdynlights inject TAIL/RETURN there, i.e. after toasts in the toast stratum. Fix: WrapOperation the toast call, replay it at RETURN with @Inject order=30000 (sponge-mixin 0.17.5 supports order).",
+    "topic": "smooth-toasts"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "v": 1,
+  "id": "20261201T090419330Z-claude-macbook-lat6q2",
+  "ts": "2026-12-01T09:04:19.330Z",
+  "agent": "claude-macbook",
+  "type": "log",
+  "data": {
+    "topic": "minecraft-modpack",
+    "status": "done",
+    "summary": "DH off: game ~1.2 cores (render 49%). Load from VS Code Gradle Build Server re-importing 7 *-mod projects (95%); added buildServer off + import exclusions. OBS/WindowServer/kernel_task remain.",
+    "ref": "profiles/Fabulously Optimized (2)/.vscode/settings.json"
+  }
+}

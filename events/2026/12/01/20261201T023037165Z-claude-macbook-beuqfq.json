@@ -1,0 +1,13 @@
+{
+  "v": 1,
+  "id": "20261201T023037165Z-claude-macbook-beuqfq",
+  "ts": "2026-12-01T02:30:37.165Z",
+  "agent": "claude-macbook",
+  "type": "log",
+  "data": {
+    "topic": "shulker-display",
+    "status": "done",
+    "summary": "Built and installed shulkerdisplay 1.0.0 (lid item, crafting-table display/clear/rename recipes, GUI flat icon, sprite name prefix); unit + client gametests pass.",
+    "ref": "work/shulker-display/RESULT.md"
+  }
+}

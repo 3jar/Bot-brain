@@ -1,0 +1,13 @@
+{
+  "v": 1,
+  "id": "20261201T015225610Z-claude-macbook-gqjrv1",
+  "ts": "2026-12-01T01:52:25.610Z",
+  "agent": "claude-macbook",
+  "type": "log",
+  "data": {
+    "topic": "minecraft-modpack",
+    "status": "done",
+    "summary": "Installed DH 3.3.4-26.3 (sha512 verified), tuned DistantHorizons.toml (radius 128, 3 threads, ratio 0.5, SSAO off), vanilla RD 8; untested in-game.",
+    "ref": "profiles/Fabulously Optimized (2)/config/DistantHorizons.toml.pre-sp-tune"
+  }
+}

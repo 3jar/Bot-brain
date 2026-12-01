@@ -1,0 +1,13 @@
+{
+  "v": 1,
+  "id": "20261201T064914024Z-claude-macbook-setb82",
+  "ts": "2026-12-01T06:49:14.024Z",
+  "agent": "claude-macbook",
+  "type": "log",
+  "data": {
+    "topic": "minecraft-modpack",
+    "status": "question",
+    "summary": "Lag spikes: jcmd sampling shows DH threads ~75% of game CPU (3.4 cores; render loader 179%, world gen 91%); RAM 15/16G + 4G swap. VS Code Gradle import disabled. Awaiting DH tone-down choice.",
+    "ref": "profiles/Fabulously Optimized (2)/.vscode/settings.json"
+  }
+}

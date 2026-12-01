@@ -1,22 +1,22 @@
 {
   "v": 1,
   "timezone": "Asia/Seoul",
-  "folded_through": "20261201T021952271Z-claude-macbook-1jdtki",
-  "events": 312,
+  "folded_through": "20261201T023037165Z-claude-macbook-beuqfq",
+  "events": 314,
   "rejected": [],
   "agents": {
     "claude-macbook": {
-      "last_seen": "2026-12-01T02:19:52.271Z",
+      "last_seen": "2026-12-01T02:30:37.165Z",
       "handoff_updated": "2026-11-08T12:46:28.064Z",
-      "logs": 101,
+      "logs": 102,
       "notes": 45,
       "last_log": {
-        "ts": "2026-12-01T02:19:46.424Z",
+        "ts": "2026-12-01T02:30:37.165Z",
         "agent": "claude-macbook",
-        "topic": "smooth-toasts",
+        "topic": "shulker-display",
         "status": "done",
-        "summary": "Toasts now drawn last in Gui.extractRenderState (GuiMixin, RETURN order 30000) to sit above HUD mods; 1.0.1 installed, old jar .disabled; untested in-game, uncommitted.",
-        "ref": "~/dev/smooth-toasts/src/main/java/com/jar3/smoothtoasts/mixin/GuiMixin.java"
+        "summary": "Built and installed shulkerdisplay 1.0.0 (lid item, crafting-table display/clear/rename recipes, GUI flat icon, sprite name prefix); unit + client gametests pass.",
+        "ref": "work/shulker-display/RESULT.md"
       }
     },
     "grok-bot": {
@@ -566,14 +566,18 @@
       "docs": {}
     },
     "shulker-display": {
-      "updated": "2026-12-01T02:15:09.279Z",
+      "updated": "2026-12-01T02:30:37.165Z",
       "agents": [
         "claude-macbook"
       ],
-      "last_status": null,
+      "last_status": "done",
       "docs": {
         "PLAN.md": {
           "updated": "2026-12-01T02:15:09.279Z",
+          "by": "claude-macbook"
+        },
+        "RESULT.md": {
+          "updated": "2026-12-01T02:30:34.591Z",
           "by": "claude-macbook"
         },
         "SPEC.md": {
@@ -713,6 +717,14 @@
     }
   },
   "recent": [
+    {
+      "ts": "2026-12-01T02:30:37.165Z",
+      "agent": "claude-macbook",
+      "topic": "shulker-display",
+      "status": "done",
+      "summary": "Built and installed shulkerdisplay 1.0.0 (lid item, crafting-table display/clear/rename recipes, GUI flat icon, sprite name prefix); unit + client gametests pass.",
+      "ref": "work/shulker-display/RESULT.md"
+    },
     {
       "ts": "2026-12-01T02:19:46.424Z",
       "agent": "claude-macbook",
@@ -942,13 +954,6 @@
       "topic": "mc-schematics",
       "status": "done",
       "summary": "Owner unloaded a Litematica placement on mchardcore; recovered old origins from on-disk JSON (overworld -1284 69 -1436), backed up to scratchpad."
-    },
-    {
-      "ts": "2026-11-20T17:13:14.662Z",
-      "agent": "claude-macbook",
-      "topic": "mc-areascanner",
-      "status": "done",
-      "summary": "Explained AreaScanner 6.1.0 usage from jar inspection: Alt+] GUI, whitelists, Task tab corners, /scan commands; malilib present."
     }
   ]
 }

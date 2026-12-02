@@ -1,0 +1,13 @@
+{
+  "v": 1,
+  "id": "20261202T170555121Z-claude-macbook-ssg1hy",
+  "ts": "2026-12-02T17:05:55.121Z",
+  "agent": "claude-macbook",
+  "type": "log",
+  "data": {
+    "topic": "shulker-display",
+    "status": "done",
+    "summary": "1.1.0: BBE baked idle shulkers so lid item vanished; displaying boxes now opt out of BBE. GUI icon shows item top-down; blocks stand upright. Gametest with BBE+Sodium passes.",
+    "ref": "work/shulker-display/RESULT.md"
+  }
+}

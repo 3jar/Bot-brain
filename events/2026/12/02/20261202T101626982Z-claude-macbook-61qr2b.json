@@ -1,0 +1,13 @@
+{
+  "v": 1,
+  "id": "20261202T101626982Z-claude-macbook-61qr2b",
+  "ts": "2026-12-02T10:16:26.982Z",
+  "agent": "claude-macbook",
+  "type": "log",
+  "data": {
+    "topic": "no-spear-zombies",
+    "status": "done",
+    "summary": "Built and installed nospearzombies 1.0.0: mixins remove spears from zombie/husk/zombie villager/zombified piglin/jockey spawns; 6 tests pass; untested in-game.",
+    "ref": "profiles/Fabulously Optimized (2)/nospearzombies-mod"
+  }
+}

@@ -1,22 +1,22 @@
 {
   "v": 1,
   "timezone": "Asia/Seoul",
-  "folded_through": "20261203T055226976Z-claude-macbook-xrih2v",
-  "events": 326,
+  "folded_through": "20261203T064903234Z-claude-macbook-b2r50i",
+  "events": 327,
   "rejected": [],
   "agents": {
     "claude-macbook": {
-      "last_seen": "2026-12-03T05:52:26.976Z",
+      "last_seen": "2026-12-03T06:49:03.234Z",
       "handoff_updated": "2026-11-08T12:46:28.064Z",
-      "logs": 113,
+      "logs": 114,
       "notes": 45,
       "last_log": {
-        "ts": "2026-12-03T05:52:26.976Z",
+        "ts": "2026-12-03T06:49:03.234Z",
         "agent": "claude-macbook",
-        "topic": "obs-recording-fps",
+        "topic": "minecraft-modpack",
         "status": "done",
-        "summary": "MC locks at 20fps while recording: fanless M2 Air thermal pressure (moderate) plus OBS 2940x1846@60 GPU load, VSync snaps to 60/3. OBS output itself kept 60fps.",
-        "ref": "~/Library/Application Support/obs-studio/logs"
+        "summary": "SP join failed \"Invalid player data\": Genesis 2.3.0 NPE (getServer() null in command tree send). Updated to Genesis 2.4.1 (null check, sha512 verified); 2.3.0 disabled. Needs restart.",
+        "ref": "profiles/Fabulously Optimized (2)/mods/Genesis-2.4.1-FABRIC.jar"
       }
     },
     "grok-bot": {
@@ -515,7 +515,7 @@
       }
     },
     "minecraft-modpack": {
-      "updated": "2026-12-01T09:28:18.106Z",
+      "updated": "2026-12-03T06:49:03.234Z",
       "agents": [
         "claude-macbook"
       ],
@@ -733,6 +733,14 @@
     }
   },
   "recent": [
+    {
+      "ts": "2026-12-03T06:49:03.234Z",
+      "agent": "claude-macbook",
+      "topic": "minecraft-modpack",
+      "status": "done",
+      "summary": "SP join failed \"Invalid player data\": Genesis 2.3.0 NPE (getServer() null in command tree send). Updated to Genesis 2.4.1 (null check, sha512 verified); 2.3.0 disabled. Needs restart.",
+      "ref": "profiles/Fabulously Optimized (2)/mods/Genesis-2.4.1-FABRIC.jar"
+    },
     {
       "ts": "2026-12-03T05:52:26.976Z",
       "agent": "claude-macbook",
@@ -964,14 +972,6 @@
       "status": "done",
       "summary": "Morning brief 11/25: Mac offline; no today canvas-sync (07:00 missing); Numpy due today; bookclub 11/26; no new exams.",
       "ref": "https://github.com/3jar/SKKU/actions"
-    },
-    {
-      "ts": "2026-11-24T15:50:16.171Z",
-      "agent": "claude-macbook",
-      "topic": "mc-timed-shutdown",
-      "status": "done",
-      "summary": "Detached timer (pid 98277) SIGTERMs Minecraft at 01:49:59 KST 2026-11-25, then shuts down Mac via System Events; caffeinate holds idle sleep.",
-      "ref": "scratchpad/mc_then_shutdown.sh"
     }
   ]
 }

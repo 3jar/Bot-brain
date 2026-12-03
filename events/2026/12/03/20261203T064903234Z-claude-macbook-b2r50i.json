@@ -1,0 +1,13 @@
+{
+  "v": 1,
+  "id": "20261203T064903234Z-claude-macbook-b2r50i",
+  "ts": "2026-12-03T06:49:03.234Z",
+  "agent": "claude-macbook",
+  "type": "log",
+  "data": {
+    "topic": "minecraft-modpack",
+    "status": "done",
+    "summary": "SP join failed \"Invalid player data\": Genesis 2.3.0 NPE (getServer() null in command tree send). Updated to Genesis 2.4.1 (null check, sha512 verified); 2.3.0 disabled. Needs restart.",
+    "ref": "profiles/Fabulously Optimized (2)/mods/Genesis-2.4.1-FABRIC.jar"
+  }
+}

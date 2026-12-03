@@ -1,15 +1,17 @@
-# Shulker Display — result (2026-12-01)
+# Shulker Display — result
 
-Installed `mods/shulkerdisplay-1.0.0.jar` in the 26.3 instance. Source: `profiles/Fabulously Optimized (2)/shulkerdisplay-mod/` (Gradle/Loom, not git).
+Installed `mods/shulkerdisplay-1.1.0.jar` (1.0.0 kept as `.disabled`). Source: `profiles/Fabulously Optimized (2)/shulkerdisplay-mod/` (Gradle/Loom, not git).
+
+## 1.1.0 (2026-12-03)
+- **Bug (owner report): lid item vanished after one open/close, showed only during the animation.** Cause: BetterBlockEntities (bbe 1.4.0, `optimize.shulker` default on) bakes idle shulkers into the Sodium terrain mesh and only runs the vanilla `ShulkerBoxRenderer` (via its AltRenderDispatcher) while the lid animates. Fix: `BbeCompat` marks displaying boxes `bbe$setSupportedBlockEntity(false)` (reflection, soft dep) from `BlockEntity.loadWithComponents/applyComponents/setComponents` TAIL and re-meshes the section; BBE's mesh builder and render path both read that flag. Other boxes stay optimised.
+- **Change: GUI icon shows the lid item seen from above.** `TopView` replaces the GUI 3/4 transform of block-lit models with a +90 X tilt pivoted on the cube centre (`ItemTransform.apply` ends with translate(-0.5) and the local transform runs after it; pivoting on the origin pushed the model out of the atlas slot = blank icon). Result: top face, north up, east right. Flat items unchanged.
+- To match, block-lit items now stand upright on the lid (lift 0.125), flat items still lie flat.
 
 ## Verified
-- `gradle build`: 12 JUnit tests pass (DisplayData round trip/sanitize/keep contents/corrupt data/update tag; RecipeRules display/dye/shulker/named-tag exclusions, clear, rename). Needs `DATA_COMPONENT_INITIALIZERS.build(regs).forEach(PendingComponents::apply)` in test boot (26.x binds item components late).
-- `gradle runClientGameTest` (dev client, only this mod + Fabric API): all mixins apply; data-driven recipes load and match (display, clear, rename; vanilla dye still wins for dyes); screenshots confirm lid item on up/side-facing boxes (front face, upright), open-lid follow, GUI flat icon, tooltip/hotbar/screen-title sprite prefix.
-
-## Gotchas found
-- 26.3 names: `Items.DYED_SHULKER_BOX.pick(DyeColor)`, `PoseStack.rotate/rotateDegrees`, GUI class `GuiGraphicsExtractor`, hotbar name built in `Hud.extractSelectedItemName` from unstyled `getHoverName`.
-- Laid-flat item needs an extra Y 180 so the front face shows.
-- Client gametest API 6.0.11: `TestSingleplayerContext.getConnection()` (not `getClientLevel()`).
+- 12 JUnit tests pass. Client gametest with the owner's Sodium 0.9.2 + BBE 1.4.0 jars in `dev-mods/` (runtimeOnly): reproduced the vanishing (all idle boxes blank), then fixed; screenshots confirm items after open/close, grass top/chest latch-south/log rings icons, upright blocks.
 
 ## Not verified
-- Inside the owner's full 280-mod pack (possible overlaps: GUI item mixins from shadowdrop/immersiveui/easegui, Easy Shulker Boxes title when opening from inventory).
+- Owner's full pack in-game.
+
+## 1.0.0 (2026-12-01)
+Lid item, crafting-table display/clear/rename recipes, flat GUI lid icon, sprite name prefix. See git-less history in bot-brain journal.

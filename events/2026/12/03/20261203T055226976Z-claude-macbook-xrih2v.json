@@ -1,0 +1,13 @@
+{
+  "v": 1,
+  "id": "20261203T055226976Z-claude-macbook-xrih2v",
+  "ts": "2026-12-03T05:52:26.976Z",
+  "agent": "claude-macbook",
+  "type": "log",
+  "data": {
+    "topic": "obs-recording-fps",
+    "status": "done",
+    "summary": "MC locks at 20fps while recording: fanless M2 Air thermal pressure (moderate) plus OBS 2940x1846@60 GPU load, VSync snaps to 60/3. OBS output itself kept 60fps.",
+    "ref": "~/Library/Application Support/obs-studio/logs"
+  }
+}

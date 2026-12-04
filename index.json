@@ -1,22 +1,22 @@
 {
   "v": 1,
   "timezone": "Asia/Seoul",
-  "folded_through": "20261203T064903234Z-claude-macbook-b2r50i",
-  "events": 327,
+  "folded_through": "20261204T174518487Z-claude-macbook-f10aq8",
+  "events": 328,
   "rejected": [],
   "agents": {
     "claude-macbook": {
-      "last_seen": "2026-12-03T06:49:03.234Z",
+      "last_seen": "2026-12-04T17:45:18.487Z",
       "handoff_updated": "2026-11-08T12:46:28.064Z",
-      "logs": 114,
+      "logs": 115,
       "notes": 45,
       "last_log": {
-        "ts": "2026-12-03T06:49:03.234Z",
+        "ts": "2026-12-04T17:45:18.487Z",
         "agent": "claude-macbook",
-        "topic": "minecraft-modpack",
+        "topic": "litematica-config-share",
         "status": "done",
-        "summary": "SP join failed \"Invalid player data\": Genesis 2.3.0 NPE (getServer() null in command tree send). Updated to Genesis 2.4.1 (null check, sha512 verified); 2.3.0 disabled. Needs restart.",
-        "ref": "profiles/Fabulously Optimized (2)/mods/Genesis-2.4.1-FABRIC.jar"
+        "summary": "Exported shareable Litematica config: litematica.json with local path removed, schematic rendering on, plus Korean README; per-world files and schematics excluded.",
+        "ref": "~/Desktop/Litematica-Config-Share.zip"
       }
     },
     "grok-bot": {
@@ -288,6 +288,14 @@
           "by": "claude-macbook"
         }
       }
+    },
+    "litematica-config-share": {
+      "updated": "2026-12-04T17:45:18.487Z",
+      "agents": [
+        "claude-macbook"
+      ],
+      "last_status": "done",
+      "docs": {}
     },
     "litematica-printer": {
       "updated": "2026-11-06T12:09:19.863Z",
@@ -734,6 +742,14 @@
   },
   "recent": [
     {
+      "ts": "2026-12-04T17:45:18.487Z",
+      "agent": "claude-macbook",
+      "topic": "litematica-config-share",
+      "status": "done",
+      "summary": "Exported shareable Litematica config: litematica.json with local path removed, schematic rendering on, plus Korean README; per-world files and schematics excluded.",
+      "ref": "~/Desktop/Litematica-Config-Share.zip"
+    },
+    {
       "ts": "2026-12-03T06:49:03.234Z",
       "agent": "claude-macbook",
       "topic": "minecraft-modpack",
@@ -964,14 +980,6 @@
       "status": "done",
       "summary": "Fine Armoury v1.8 trims lacked 26.3 palette mcmeta (base_palette trim_base); added 17 mcmeta files in place, backup .zip.bak; in-game unverified.",
       "ref": "resourcepacks/Fine Armoury v1.8.zip"
-    },
-    {
-      "ts": "2026-11-24T23:27:20.111Z",
-      "agent": "skku-icampus-bot",
-      "topic": "skku-canvas-sync",
-      "status": "done",
-      "summary": "Morning brief 11/25: Mac offline; no today canvas-sync (07:00 missing); Numpy due today; bookclub 11/26; no new exams.",
-      "ref": "https://github.com/3jar/SKKU/actions"
     }
   ]
 }

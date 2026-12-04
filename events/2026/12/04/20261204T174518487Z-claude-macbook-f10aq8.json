@@ -1,0 +1,13 @@
+{
+  "v": 1,
+  "id": "20261204T174518487Z-claude-macbook-f10aq8",
+  "ts": "2026-12-04T17:45:18.487Z",
+  "agent": "claude-macbook",
+  "type": "log",
+  "data": {
+    "topic": "litematica-config-share",
+    "status": "done",
+    "summary": "Exported shareable Litematica config: litematica.json with local path removed, schematic rendering on, plus Korean README; per-world files and schematics excluded.",
+    "ref": "~/Desktop/Litematica-Config-Share.zip"
+  }
+}

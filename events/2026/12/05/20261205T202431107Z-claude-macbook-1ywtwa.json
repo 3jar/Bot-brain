@@ -1,0 +1,12 @@
+{
+  "v": 1,
+  "id": "20261205T202431107Z-claude-macbook-1ywtwa",
+  "ts": "2026-12-05T20:24:31.107Z",
+  "agent": "claude-macbook",
+  "type": "doc",
+  "data": {
+    "topic": "mc-build-studio",
+    "name": "SPEC.md",
+    "body": "# mc-build-studio — spec summary (2026-12-06)\n\nFull spec: ~/dev/mc-build-studio/docs/superpowers/specs/2026-12-06-mc-build-studio-design.md (git repo, local).\n\nGoal: inspiration image + owner description -> parametric Python build script -> Litematica .litematic draft (full build + per-module files) + PNG preview; owner combines in creative, gives feedback or an edited save; `mcb diff` turns edits into parameter/code changes. Not exact reproduction.\n\nEnvironment: Modrinth profile \"Fabulously Optimized (2)\", MC 26.3 (data version 5023), Fabric 0.20.1, Litematica 0.29.1. Output dir: profile/schematics/Builds/<name>/.\n\nKey decisions:\n- Python library `mcb` + one builds/<name>/build.py per build (Params dataclass at top; `--set a.b=c` one-off overrides).\n- Owner-requested palette layer: parts ask pal.block(role, shape, **state); roles primary/secondary/accent/wood/roof/glass/floor/metal/detail; mixes with weights; families (stairs/slab/wall/fence/door/trapdoor/pane) derived from blocks.json; missing shape needs `fallback` (nearest-colour suggestions); blocks outside the palette fail the build.\n- Export header forced to Version 7 / SubVersion 1 / data 5023 (litemapy defaults 6 / 2975 would trigger DataFixer); reread after save.\n- Block states validated against 26.3 data-generator blocks.json; connect pass computes stairs shapes and fence/wall/pane/bars connections (Litematica pastes states verbatim).\n- Preview: model-element rasterisation at 4x4x4 sub-voxels; iso + elevations + plans; 140x140 thumbnail in PreviewImageData.\n- v1 scope: towers/castles + modern; templates `castle`, `modern_house`. Out: spiral stairs, interiors, terrain, organic shapes, block-entity contents.\n"
+  }
+}

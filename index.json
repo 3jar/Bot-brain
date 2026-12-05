@@ -1,21 +1,21 @@
 {
   "v": 1,
   "timezone": "Asia/Seoul",
-  "folded_through": "20261205T202445334Z-claude-macbook-wt2p2x",
-  "events": 333,
+  "folded_through": "20261205T203659143Z-claude-macbook-d0zgfw",
+  "events": 335,
   "rejected": [],
   "agents": {
     "claude-macbook": {
-      "last_seen": "2026-12-05T20:24:45.334Z",
+      "last_seen": "2026-12-05T20:36:59.143Z",
       "handoff_updated": "2026-12-05T20:24:45.334Z",
-      "logs": 116,
+      "logs": 117,
       "notes": 45,
       "last_log": {
-        "ts": "2026-12-05T20:24:35.918Z",
+        "ts": "2026-12-05T20:36:59.143Z",
         "agent": "claude-macbook",
         "topic": "mc-build-studio",
         "status": "done",
-        "summary": "Built mcb parametric Litematica generator (palette roles, V7/5023 export, previews, diff); castle and modern_house written to schematics/Builds; untested in-game.",
+        "summary": "cliff_house exported (full + tower/terraces/pavilion modules), terrace parts and cliff_brutalist palette added; 102 tests green; awaiting owner in-game feedback.",
         "ref": "work/mc-build-studio/HANDOFF.md"
       }
     },
@@ -347,14 +347,14 @@
       "docs": {}
     },
     "mc-build-studio": {
-      "updated": "2026-12-05T20:24:35.918Z",
+      "updated": "2026-12-05T20:36:59.143Z",
       "agents": [
         "claude-macbook"
       ],
       "last_status": "done",
       "docs": {
         "HANDOFF.md": {
-          "updated": "2026-12-05T20:24:33.895Z",
+          "updated": "2026-12-05T20:36:57.113Z",
           "by": "claude-macbook"
         },
         "SPEC.md": {
@@ -759,6 +759,14 @@
   },
   "recent": [
     {
+      "ts": "2026-12-05T20:36:59.143Z",
+      "agent": "claude-macbook",
+      "topic": "mc-build-studio",
+      "status": "done",
+      "summary": "cliff_house exported (full + tower/terraces/pavilion modules), terrace parts and cliff_brutalist palette added; 102 tests green; awaiting owner in-game feedback.",
+      "ref": "work/mc-build-studio/HANDOFF.md"
+    },
+    {
       "ts": "2026-12-05T20:24:35.918Z",
       "agent": "claude-macbook",
       "topic": "mc-build-studio",
@@ -989,14 +997,6 @@
       "status": "question",
       "summary": "01:35 and 22:32 crashes: Elytra Contrails 1.6.9 stopTrail runs on netty thread (HEAD inject handleRemoveEntities), corrupts fastutil map. Not server kick. 1.6.10 same.",
       "ref": "crash-reports/crash-2026-11-27_01.35.08-client.txt"
-    },
-    {
-      "ts": "2026-11-26T05:04:54.567Z",
-      "agent": "claude-macbook",
-      "topic": "mc-afk-instance",
-      "status": "done",
-      "summary": "AFK instance: added JourneyMap+Coords HUD, copied keybinds, disabled 15 visual mods, minimized non-synced visuals; untested in-game.",
-      "ref": "profiles/Fabulously Optimized"
     }
   ]
 }

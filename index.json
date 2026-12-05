@@ -1,21 +1,21 @@
 {
   "v": 1,
   "timezone": "Asia/Seoul",
-  "folded_through": "20261205T203659143Z-claude-macbook-d0zgfw",
-  "events": 335,
+  "folded_through": "20261205T211018009Z-claude-macbook-uw53gi",
+  "events": 337,
   "rejected": [],
   "agents": {
     "claude-macbook": {
-      "last_seen": "2026-12-05T20:36:59.143Z",
+      "last_seen": "2026-12-05T21:10:18.009Z",
       "handoff_updated": "2026-12-05T20:24:45.334Z",
-      "logs": 117,
+      "logs": 118,
       "notes": 45,
       "last_log": {
-        "ts": "2026-12-05T20:36:59.143Z",
+        "ts": "2026-12-05T21:10:18.009Z",
         "agent": "claude-macbook",
         "topic": "mc-build-studio",
         "status": "done",
-        "summary": "cliff_house exported (full + tower/terraces/pavilion modules), terrace parts and cliff_brutalist palette added; 102 tests green; awaiting owner in-game feedback.",
+        "summary": "cliff_house v2: 1.5x scale, cross-slot square tower, one-block palettes (tuff/stone/concrete) with shading pass, planting overlay; 117 tests green.",
         "ref": "work/mc-build-studio/HANDOFF.md"
       }
     },
@@ -347,14 +347,14 @@
       "docs": {}
     },
     "mc-build-studio": {
-      "updated": "2026-12-05T20:36:59.143Z",
+      "updated": "2026-12-05T21:10:18.009Z",
       "agents": [
         "claude-macbook"
       ],
       "last_status": "done",
       "docs": {
         "HANDOFF.md": {
-          "updated": "2026-12-05T20:36:57.113Z",
+          "updated": "2026-12-05T21:10:15.908Z",
           "by": "claude-macbook"
         },
         "SPEC.md": {
@@ -759,6 +759,14 @@
   },
   "recent": [
     {
+      "ts": "2026-12-05T21:10:18.009Z",
+      "agent": "claude-macbook",
+      "topic": "mc-build-studio",
+      "status": "done",
+      "summary": "cliff_house v2: 1.5x scale, cross-slot square tower, one-block palettes (tuff/stone/concrete) with shading pass, planting overlay; 117 tests green.",
+      "ref": "work/mc-build-studio/HANDOFF.md"
+    },
+    {
       "ts": "2026-12-05T20:36:59.143Z",
       "agent": "claude-macbook",
       "topic": "mc-build-studio",
@@ -989,14 +997,6 @@
       "status": "question",
       "summary": "Built Farm Mode (Hide XP Orbs).zip (transparent orb, muted pickup). Jar patch (drop ClientPacketListenerRemoveEntitiesMixin) denied by classifier; awaiting owner OK.",
       "ref": "resourcepacks/Farm Mode (Hide XP Orbs).zip"
-    },
-    {
-      "ts": "2026-11-26T16:49:57.194Z",
-      "agent": "claude-macbook",
-      "topic": "mc-crash-elytratrails",
-      "status": "question",
-      "summary": "01:35 and 22:32 crashes: Elytra Contrails 1.6.9 stopTrail runs on netty thread (HEAD inject handleRemoveEntities), corrupts fastutil map. Not server kick. 1.6.10 same.",
-      "ref": "crash-reports/crash-2026-11-27_01.35.08-client.txt"
     }
   ]
 }

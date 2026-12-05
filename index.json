@@ -1,21 +1,21 @@
 {
   "v": 1,
   "timezone": "Asia/Seoul",
-  "folded_through": "20261205T215007058Z-claude-macbook-wokad5",
-  "events": 341,
+  "folded_through": "20261205T221200771Z-claude-macbook-bpyxgl",
+  "events": 343,
   "rejected": [],
   "agents": {
     "claude-macbook": {
-      "last_seen": "2026-12-05T21:50:07.058Z",
+      "last_seen": "2026-12-05T22:12:00.771Z",
       "handoff_updated": "2026-12-05T20:24:45.334Z",
-      "logs": 120,
+      "logs": 121,
       "notes": 45,
       "last_log": {
-        "ts": "2026-12-05T21:50:07.058Z",
+        "ts": "2026-12-05T22:12:00.771Z",
         "agent": "claude-macbook",
         "topic": "mc-build-studio",
         "status": "done",
-        "summary": "cliff_house round 4: passage at back, pavilion on tower, uniform fronts/downstand, deck B side extension; exported, committed 023e1b0",
+        "summary": "cliff_house round 5: lower floor on tower grid (glass base, concrete hall), shorter pavilion, east wedge room, roof spruces; committed bc0be1c",
         "ref": "work/mc-build-studio/HANDOFF.md"
       }
     },
@@ -347,14 +347,14 @@
       "docs": {}
     },
     "mc-build-studio": {
-      "updated": "2026-12-05T21:50:07.058Z",
+      "updated": "2026-12-05T22:12:00.771Z",
       "agents": [
         "claude-macbook"
       ],
       "last_status": "done",
       "docs": {
         "HANDOFF.md": {
-          "updated": "2026-12-05T21:50:05.185Z",
+          "updated": "2026-12-05T22:11:58.751Z",
           "by": "claude-macbook"
         },
         "SPEC.md": {
@@ -759,6 +759,14 @@
   },
   "recent": [
     {
+      "ts": "2026-12-05T22:12:00.771Z",
+      "agent": "claude-macbook",
+      "topic": "mc-build-studio",
+      "status": "done",
+      "summary": "cliff_house round 5: lower floor on tower grid (glass base, concrete hall), shorter pavilion, east wedge room, roof spruces; committed bc0be1c",
+      "ref": "work/mc-build-studio/HANDOFF.md"
+    },
+    {
       "ts": "2026-12-05T21:50:07.058Z",
       "agent": "claude-macbook",
       "topic": "mc-build-studio",
@@ -989,14 +997,6 @@
       "status": "done",
       "summary": "Morning brief 11/29: Mac offline, GitHub; 02:30 dashboard-only; overnight bookclub wk14 due 12/3; Quiz 13 today; no new exams.",
       "ref": "https://github.com/3jar/SKKU/commit/c73099f037dece111e1325763434fb85d6129371"
-    },
-    {
-      "ts": "2026-11-27T23:20:51.639Z",
-      "agent": "skku-icampus-bot",
-      "topic": "skku-canvas-sync",
-      "status": "done",
-      "summary": "Morning brief 11/28: Mac offline, GitHub; 03:50 dashboard-only; overnight bookclub 2조 topic + wk13 submitted; Quiz 13 11/29; no new exams.",
-      "ref": "https://github.com/3jar/SKKU/commit/75671293326774e2722a3a5a26aef55a0579a1dd"
     }
   ]
 }

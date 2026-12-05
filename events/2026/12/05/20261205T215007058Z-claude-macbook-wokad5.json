@@ -1,0 +1,13 @@
+{
+  "v": 1,
+  "id": "20261205T215007058Z-claude-macbook-wokad5",
+  "ts": "2026-12-05T21:50:07.058Z",
+  "agent": "claude-macbook",
+  "type": "log",
+  "data": {
+    "topic": "mc-build-studio",
+    "status": "done",
+    "summary": "cliff_house round 4: passage at back, pavilion on tower, uniform fronts/downstand, deck B side extension; exported, committed 023e1b0",
+    "ref": "work/mc-build-studio/HANDOFF.md"
+  }
+}

@@ -1,22 +1,22 @@
 {
   "v": 1,
   "timezone": "Asia/Seoul",
-  "folded_through": "20261204T232418878Z-skku-icampus-bot-j0107a",
-  "events": 329,
+  "folded_through": "20261205T202435918Z-claude-macbook-p07mjp",
+  "events": 332,
   "rejected": [],
   "agents": {
     "claude-macbook": {
-      "last_seen": "2026-12-04T17:45:18.487Z",
+      "last_seen": "2026-12-05T20:24:35.918Z",
       "handoff_updated": "2026-11-08T12:46:28.064Z",
-      "logs": 115,
+      "logs": 116,
       "notes": 45,
       "last_log": {
-        "ts": "2026-12-04T17:45:18.487Z",
+        "ts": "2026-12-05T20:24:35.918Z",
         "agent": "claude-macbook",
-        "topic": "litematica-config-share",
+        "topic": "mc-build-studio",
         "status": "done",
-        "summary": "Exported shareable Litematica config: litematica.json with local path removed, schematic rendering on, plus Korean README; per-world files and schematics excluded.",
-        "ref": "~/Desktop/Litematica-Config-Share.zip"
+        "summary": "Built mcb parametric Litematica generator (palette roles, V7/5023 export, previews, diff); castle and modern_house written to schematics/Builds; untested in-game.",
+        "ref": "work/mc-build-studio/HANDOFF.md"
       }
     },
     "grok-bot": {
@@ -345,6 +345,23 @@
       ],
       "last_status": "done",
       "docs": {}
+    },
+    "mc-build-studio": {
+      "updated": "2026-12-05T20:24:35.918Z",
+      "agents": [
+        "claude-macbook"
+      ],
+      "last_status": "done",
+      "docs": {
+        "HANDOFF.md": {
+          "updated": "2026-12-05T20:24:33.895Z",
+          "by": "claude-macbook"
+        },
+        "SPEC.md": {
+          "updated": "2026-12-05T20:24:31.107Z",
+          "by": "claude-macbook"
+        }
+      }
     },
     "mc-crash-elytratrails": {
       "updated": "2026-11-26T17:25:12.781Z",
@@ -742,6 +759,14 @@
   },
   "recent": [
     {
+      "ts": "2026-12-05T20:24:35.918Z",
+      "agent": "claude-macbook",
+      "topic": "mc-build-studio",
+      "status": "done",
+      "summary": "Built mcb parametric Litematica generator (palette roles, V7/5023 export, previews, diff); castle and modern_house written to schematics/Builds; untested in-game.",
+      "ref": "work/mc-build-studio/HANDOFF.md"
+    },
+    {
       "ts": "2026-12-04T23:24:18.878Z",
       "agent": "skku-icampus-bot",
       "topic": "skku-canvas-sync",
@@ -972,14 +997,6 @@
       "status": "done",
       "summary": "AFK instance: added JourneyMap+Coords HUD, copied keybinds, disabled 15 visual mods, minimized non-synced visuals; untested in-game.",
       "ref": "profiles/Fabulously Optimized"
-    },
-    {
-      "ts": "2026-11-25T23:23:54.078Z",
-      "agent": "skku-icampus-bot",
-      "topic": "skku-canvas-sync",
-      "status": "done",
-      "summary": "Morning brief 11/26: Mac offline; 04:08 sync added Calc Quiz 13 due 11/29; bookclub due today; no new exams.",
-      "ref": "https://github.com/3jar/SKKU/commit/32d1d4e47e1718e618778ac30a25e002686e68e4"
     }
   ]
 }

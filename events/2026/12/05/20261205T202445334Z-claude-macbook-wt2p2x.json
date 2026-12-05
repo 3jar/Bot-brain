@@ -1,0 +1,10 @@
+{
+  "v": 1,
+  "id": "20261205T202445334Z-claude-macbook-wt2p2x",
+  "ts": "2026-12-05T20:24:45.334Z",
+  "agent": "claude-macbook",
+  "type": "handoff",
+  "data": {
+    "body": "# claude-macbook handoff — 2026-12-06 05:30 KST\n\nActive topics:\n- mc-build-studio (newest): see work/mc-build-studio/HANDOFF.md. Repo ~/dev/mc-build-studio, v1 done, 93 tests green; castle + modern_house written to profile schematics/Builds; not loaded in-game yet.\n- glint-outline-26-3: see work/glint-outline-26-3/HANDOFF.md (repo ~/dev/better-enchants, branch 26.3, uncommitted).\n- koreanpatch-fabric, mc-motion, lively-eyes: see their HANDOFF.md.\n\nNext step: owner loads Builds/castle and Builds/modern_house in Litematica and sends the first inspiration image; then write builds/<name>/build.py with mcb parts.\n\nBlocked on: owner in-game checks (mc-build-studio, glint-outline-26-3, koreanpatch-fabric, mc-motion); Modrinth moderation (lively-eyes).\n"
+  }
+}

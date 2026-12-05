@@ -1,0 +1,13 @@
+{
+  "v": 1,
+  "id": "20261205T221200771Z-claude-macbook-bpyxgl",
+  "ts": "2026-12-05T22:12:00.771Z",
+  "agent": "claude-macbook",
+  "type": "log",
+  "data": {
+    "topic": "mc-build-studio",
+    "status": "done",
+    "summary": "cliff_house round 5: lower floor on tower grid (glass base, concrete hall), shorter pavilion, east wedge room, roof spruces; committed bc0be1c",
+    "ref": "work/mc-build-studio/HANDOFF.md"
+  }
+}

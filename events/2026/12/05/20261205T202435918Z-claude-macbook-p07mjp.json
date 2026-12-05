@@ -1,0 +1,13 @@
+{
+  "v": 1,
+  "id": "20261205T202435918Z-claude-macbook-p07mjp",
+  "ts": "2026-12-05T20:24:35.918Z",
+  "agent": "claude-macbook",
+  "type": "log",
+  "data": {
+    "topic": "mc-build-studio",
+    "status": "done",
+    "summary": "Built mcb parametric Litematica generator (palette roles, V7/5023 export, previews, diff); castle and modern_house written to schematics/Builds; untested in-game.",
+    "ref": "work/mc-build-studio/HANDOFF.md"
+  }
+}

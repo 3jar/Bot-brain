@@ -1,0 +1,13 @@
+{
+  "v": 1,
+  "id": "20261205T203659143Z-claude-macbook-d0zgfw",
+  "ts": "2026-12-05T20:36:59.143Z",
+  "agent": "claude-macbook",
+  "type": "log",
+  "data": {
+    "topic": "mc-build-studio",
+    "status": "done",
+    "summary": "cliff_house exported (full + tower/terraces/pavilion modules), terrace parts and cliff_brutalist palette added; 102 tests green; awaiting owner in-game feedback.",
+    "ref": "work/mc-build-studio/HANDOFF.md"
+  }
+}

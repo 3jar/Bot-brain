@@ -1,0 +1,13 @@
+{
+  "v": 1,
+  "id": "20261205T222549169Z-claude-macbook-ya89ek",
+  "ts": "2026-12-05T22:25:49.169Z",
+  "agent": "claude-macbook",
+  "type": "log",
+  "data": {
+    "topic": "mc-build-studio",
+    "status": "done",
+    "summary": "cliff_house round 6: free-standing glazed tower base on 2층 linked to shaft, fold corner only, 2층 west balcony shorter, 3층 west channel",
+    "ref": "work/mc-build-studio/HANDOFF.md"
+  }
+}

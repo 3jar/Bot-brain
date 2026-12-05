@@ -1,0 +1,13 @@
+{
+  "v": 1,
+  "id": "20261205T213157874Z-claude-macbook-zkllcl",
+  "ts": "2026-12-05T21:31:57.874Z",
+  "agent": "claude-macbook",
+  "type": "log",
+  "data": {
+    "topic": "mc-build-studio",
+    "status": "done",
+    "summary": "cliff_house r3: tower on wide platform with fold/downstand, walkway+passage; one .litematic with sub-regions (structure void); tuff only; 118 tests.",
+    "ref": "work/mc-build-studio/HANDOFF.md"
+  }
+}

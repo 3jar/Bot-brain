@@ -1,13 +1,13 @@
 {
   "v": 1,
   "timezone": "Asia/Seoul",
-  "folded_through": "20261205T202435918Z-claude-macbook-p07mjp",
-  "events": 332,
+  "folded_through": "20261205T202445334Z-claude-macbook-wt2p2x",
+  "events": 333,
   "rejected": [],
   "agents": {
     "claude-macbook": {
-      "last_seen": "2026-12-05T20:24:35.918Z",
-      "handoff_updated": "2026-11-08T12:46:28.064Z",
+      "last_seen": "2026-12-05T20:24:45.334Z",
+      "handoff_updated": "2026-12-05T20:24:45.334Z",
       "logs": 116,
       "notes": 45,
       "last_log": {

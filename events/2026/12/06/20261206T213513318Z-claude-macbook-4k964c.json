@@ -1,0 +1,13 @@
+{
+  "v": 1,
+  "id": "20261206T213513318Z-claude-macbook-4k964c",
+  "ts": "2026-12-06T21:35:13.318Z",
+  "agent": "claude-macbook",
+  "type": "log",
+  "data": {
+    "topic": "mc-build-studio",
+    "status": "done",
+    "summary": "monolith round 5: glazed lower storey + stair skirt, straight paths, sea lanterns, wall lights under water; exported, committed 66cf781",
+    "ref": "work/mc-build-studio/HANDOFF.md"
+  }
+}

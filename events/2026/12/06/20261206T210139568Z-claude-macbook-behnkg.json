@@ -1,0 +1,13 @@
+{
+  "v": 1,
+  "id": "20261206T210139568Z-claude-macbook-behnkg",
+  "ts": "2026-12-06T21:01:39.568Z",
+  "agent": "claude-macbook",
+  "type": "log",
+  "data": {
+    "topic": "mc-build-studio",
+    "status": "done",
+    "summary": "monolith interior: water floor with two crossing 5-wide paths, 80 lights under water; tuff variant removed; committed d6ccd09",
+    "ref": "work/mc-build-studio/HANDOFF.md"
+  }
+}

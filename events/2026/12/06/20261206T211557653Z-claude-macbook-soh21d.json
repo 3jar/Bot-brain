@@ -1,0 +1,13 @@
+{
+  "v": 1,
+  "id": "20261206T211557653Z-claude-macbook-soh21d",
+  "ts": "2026-12-06T21:15:57.653Z",
+  "agent": "claude-macbook",
+  "type": "log",
+  "data": {
+    "topic": "mc-build-studio",
+    "status": "done",
+    "summary": "monolith round 4: height 54, 34 slices of 4, 10-wide paths with grated light lines, per-slice wall washers; exported, committed 8f720d9",
+    "ref": "work/mc-build-studio/HANDOFF.md"
+  }
+}

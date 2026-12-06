@@ -1,21 +1,21 @@
 {
   "v": 1,
   "timezone": "Asia/Seoul",
-  "folded_through": "20261206T210139568Z-claude-macbook-behnkg",
-  "events": 351,
+  "folded_through": "20261206T211557653Z-claude-macbook-soh21d",
+  "events": 353,
   "rejected": [],
   "agents": {
     "claude-macbook": {
-      "last_seen": "2026-12-06T21:01:39.568Z",
+      "last_seen": "2026-12-06T21:15:57.653Z",
       "handoff_updated": "2026-12-05T20:24:45.334Z",
-      "logs": 125,
+      "logs": 126,
       "notes": 45,
       "last_log": {
-        "ts": "2026-12-06T21:01:39.568Z",
+        "ts": "2026-12-06T21:15:57.653Z",
         "agent": "claude-macbook",
         "topic": "mc-build-studio",
         "status": "done",
-        "summary": "monolith interior: water floor with two crossing 5-wide paths, 80 lights under water; tuff variant removed; committed d6ccd09",
+        "summary": "monolith round 4: height 54, 34 slices of 4, 10-wide paths with grated light lines, per-slice wall washers; exported, committed 8f720d9",
         "ref": "work/mc-build-studio/HANDOFF.md"
       }
     },
@@ -347,14 +347,14 @@
       "docs": {}
     },
     "mc-build-studio": {
-      "updated": "2026-12-06T21:01:39.568Z",
+      "updated": "2026-12-06T21:15:57.653Z",
       "agents": [
         "claude-macbook"
       ],
       "last_status": "done",
       "docs": {
         "HANDOFF.md": {
-          "updated": "2026-12-06T21:01:37.591Z",
+          "updated": "2026-12-06T21:15:55.461Z",
           "by": "claude-macbook"
         },
         "SPEC.md": {
@@ -759,6 +759,14 @@
   },
   "recent": [
     {
+      "ts": "2026-12-06T21:15:57.653Z",
+      "agent": "claude-macbook",
+      "topic": "mc-build-studio",
+      "status": "done",
+      "summary": "monolith round 4: height 54, 34 slices of 4, 10-wide paths with grated light lines, per-slice wall washers; exported, committed 8f720d9",
+      "ref": "work/mc-build-studio/HANDOFF.md"
+    },
+    {
       "ts": "2026-12-06T21:01:39.568Z",
       "agent": "claude-macbook",
       "topic": "mc-build-studio",
@@ -989,14 +997,6 @@
       "status": "done",
       "summary": "Applied: removed JFR launch arg, added -Xmx6144M (memory slider override ignored, ran 7040M), deactivated sunbathing RP, disabled Polytone. Backups made; untested in-game.",
       "ref": "profiles/Fabulously Optimized (2)/options.txt.pre-sp-cleanup"
-    },
-    {
-      "ts": "2026-12-01T01:33:04.955Z",
-      "agent": "claude-macbook",
-      "topic": "minecraft-modpack",
-      "status": "question",
-      "summary": "SP audit of 26.3 instance: JFR flag left in launch args, sunbathing RP is sole Polytone user (6 crashes), 12+ removable mods; awaiting owner OK to apply.",
-      "ref": "profiles/Fabulously Optimized (2)"
     }
   ]
 }

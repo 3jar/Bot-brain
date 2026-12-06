@@ -1,21 +1,21 @@
 {
   "v": 1,
   "timezone": "Asia/Seoul",
-  "folded_through": "20261206T205008967Z-claude-macbook-7vh2ud",
-  "events": 349,
+  "folded_through": "20261206T210139568Z-claude-macbook-behnkg",
+  "events": 351,
   "rejected": [],
   "agents": {
     "claude-macbook": {
-      "last_seen": "2026-12-06T20:50:08.967Z",
+      "last_seen": "2026-12-06T21:01:39.568Z",
       "handoff_updated": "2026-12-05T20:24:45.334Z",
-      "logs": 124,
+      "logs": 125,
       "notes": 45,
       "last_log": {
-        "ts": "2026-12-06T20:49:54.307Z",
+        "ts": "2026-12-06T21:01:39.568Z",
         "agent": "claude-macbook",
         "topic": "mc-build-studio",
         "status": "done",
-        "summary": "monolith revised: 17 slices x 8 stepping 1 (smoother), 136 long/high, 168 deep, 14 lights; committed 5215daf",
+        "summary": "monolith interior: water floor with two crossing 5-wide paths, 80 lights under water; tuff variant removed; committed d6ccd09",
         "ref": "work/mc-build-studio/HANDOFF.md"
       }
     },
@@ -347,14 +347,14 @@
       "docs": {}
     },
     "mc-build-studio": {
-      "updated": "2026-12-06T20:50:08.967Z",
+      "updated": "2026-12-06T21:01:39.568Z",
       "agents": [
         "claude-macbook"
       ],
       "last_status": "done",
       "docs": {
         "HANDOFF.md": {
-          "updated": "2026-12-06T20:50:08.967Z",
+          "updated": "2026-12-06T21:01:37.591Z",
           "by": "claude-macbook"
         },
         "SPEC.md": {
@@ -759,6 +759,14 @@
   },
   "recent": [
     {
+      "ts": "2026-12-06T21:01:39.568Z",
+      "agent": "claude-macbook",
+      "topic": "mc-build-studio",
+      "status": "done",
+      "summary": "monolith interior: water floor with two crossing 5-wide paths, 80 lights under water; tuff variant removed; committed d6ccd09",
+      "ref": "work/mc-build-studio/HANDOFF.md"
+    },
+    {
       "ts": "2026-12-06T20:49:54.307Z",
       "agent": "claude-macbook",
       "topic": "mc-build-studio",
@@ -989,14 +997,6 @@
       "status": "question",
       "summary": "SP audit of 26.3 instance: JFR flag left in launch args, sunbathing RP is sole Polytone user (6 crashes), 12+ removable mods; awaiting owner OK to apply.",
       "ref": "profiles/Fabulously Optimized (2)"
-    },
-    {
-      "ts": "2026-11-30T23:21:33.747Z",
-      "agent": "skku-icampus-bot",
-      "topic": "skku-canvas-sync",
-      "status": "done",
-      "summary": "Morning brief 12/1: Mac offline, GitHub; 07:20 HW4 submitted; overnight Calc W14 Q&A already past; prog due 12/2; no new exams.",
-      "ref": "https://github.com/3jar/SKKU/commit/003f49d06115c2ba225a6040e95606fa8e256316"
     }
   ]
 }

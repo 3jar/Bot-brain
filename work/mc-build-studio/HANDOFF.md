@@ -1,46 +1,68 @@
-# mc-build-studio handoff — 2026-12-06
+# mc-build-studio handoff — 2026-12-07
 
-State: cliff_house round 6 exported and committed in ~/dev/mc-build-studio (last commit 065f636, 121 pytest tests green).
+State: two active builds in ~/dev/mc-build-studio.
+- Last commit: 68eb0d5.
+- 123 pytest tests pass.
 
 Owner standing preferences (said "from now on" / decided):
 - One main .litematic per build, with the modules as sub-regions. No separate module files.
-- Tuff family for the building (palette cliff_tuff). Stone and concrete stay available only via `--variant`.
-- No green, wool, concrete powder or moss on the building. Greenery (vines, moss, trees) goes only in the planting overlay (palette cliff_sculpt).
 - Brutalism = one base block; the other blocks only shade it.
-- Every balcony and roof projection must match. The roof downstand equals the balcony bumper.
-- Floor names the owner uses: 2층 = the floor below the platform/pavilion (deck B level, y 15..21); 3층 = deck C level.
+- No green, wool, concrete powder or moss on buildings. Greenery goes only in overlays.
+- cliff_house uses the tuff family (cliff_tuff).
+- Every balcony and roof projection must match (cliff_house).
+- Floor names (cliff_house): 2층 = the floor below the platform, 3층 = deck C level.
 
-cliff_house.litematic (round 6):
-- 76x100x41, 37610 blocks with planting; Version 7.1, data 5023.
-- Sub-regions: terraces, lower_floor, tower, pavilion, passage, planting.
+## monolith (new, 2026-12-07)
 
-Geometry now (build.py; helpers `_tz0`, `_grid`, `_shaft`, `_mullions`):
-- Tower x 0..19, z 2..21: its front is on the glass line z 21. The platform (deck A) spans x -3..62 with its front at z 25.
-- 2층 (`lower_floor()`):
-  - Tower base x 0..19 is a free-standing block, built along the tower's lines (corners, centre).
-    - Front: clear glass.
-    - West and east faces: polished_tuff_wall mullions + glass in symmetric runs.
-    - North: it runs back into the mountain to the shaft's south wall (z -8), with its own slabs for z<0 and a door into the shaft. The old B-level corridor is gone; the C-level corridor stays.
-  - A 2-wide open gap at x 20..21.
-  - `concrete_hall` x 22..62: grooves on the grid, one entrance (bay 1), lit lines at 2/3 height.
-- Platform fold: kept only at the front corner (x -3..-2, z 22..25).
-- Deck B no longer has a west parapet.
-- West balconies (`side_ext=6`, x -9..-4):
-  - Deck B's: front pulled back `side_pullback=4`, to z 21.
-  - Deck C's: front at 25. It carries the water channel (x -8..-4) from z -`waterway_back` (-6) inside the mountain to the front, where 3 spouts pour over. The old channel at x 0..4 is gone.
-- Pavilion: x 20..41. Wedge room on the roof's east end. 3 spruces on the open roof. See git log bc0be1c.
+Owner ask:
+- A huge exposed-concrete cube, hollow and open along x.
+- Thin walls.
+- Going right (east), the parts protrude forward (south), slightly staggered.
+- Much bigger and more majestic than the cliff house.
+- Inside dark: only the floor dressed with a water channel and a few lights, and lights only in the floor.
 
-Not verified: in-game loading, and in-game water behaviour (sources fill the channel; the spouts should fall).
+Build: builds/monolith/build.py.
+- size 160, thickness 5, 5 slices of 32. Slice i is shifted +z by i*step (step 4).
+- Shading is scaled up: ShadeRules(streak_min=6, streak_max=36, patch_size=16).
+- Tie holes:
+  - polished_blackstone_button on the outer front and back faces, grid 4 x 3.
+  - Added as overlays named after the slices, so they skip the shading pass but stay in each slice's sub-region.
+- Floor:
+  - A 5-wide flush water channel down each slice's centre, 12 from the open ends.
+  - It is joined across the steps, with 8 underwater lights (every 16) and a pair of floor lights at each of the 4 steps. 16 lights in total.
+- Palettes:
+  - monolith_concrete (light_gray_concrete; tones tuff/stone) is the default, chosen for "완전히 노출 콘크리트".
+  - The variant `--variant tuff` uses monolith_tuff.
+- File: Builds/monolith/monolith.litematic.
+  - 160x160x178, 499640 blocks.
+  - Sub-regions slice_1..slice_5, so the owner can move slices to tune the stagger.
+- Build takes ~22 s and peaks at 1.3 GB RSS.
+
+Render change: mcb/render.py `Voxels` picks the resolution automatically (4, then 2, then 1 sub-voxels per block), keeping the grid under `BUDGET` = 40M cells. monolith renders at 2.
+
+To ask/confirm with the owner:
+- Is concrete OK as the default, or should tuff be the default as for the cliff house?
+- Size, slice count, step and tie holes are all params.
+
+## cliff_house (round 6, commit 065f636)
+
+See git log and README. Main state:
+- Free-standing glazed tower base on 2층, linked to the passage shaft.
+- The fold is kept only at its front corner.
+- 2층 west balcony pulled back 4; 3층 west balcony carries the water channel from the mountain.
+- Pavilion is x 20..41 with a wedge room; spruces sit on the open roof.
+
+Not verified: in-game loading of either file.
 
 How to work:
 - `cd ~/dev/mc-build-studio && .venv/bin/mcb build <name> [--set k=v] [--variant name] [--no-write]`
-- Previews: builds/<name>/out/NNN.png and NNN+planting.png.
-- For cropped or rotated views, use a scratch script: `Canvas().paste(res.full, turns=t)` + `iso_image`. Print character strips of facades for exact checks.
-- zsh does not word-split `$v`.
+- Previews: builds/<name>/out/NNN.png and NNN+planting.png (the iso of the whole, overlays included).
+- Rotated or cropped views: use a scratch script with `Canvas().paste(res.full, turns=t)` + `iso_image`.
 
 Gotchas:
 - Stairs `shape` clashes with `Palette.block(shape=)`.
 - Tone blocks resolve to primary in `role_of`.
-- Leaves must be persistent=true.
-- A paste never carves: carve doors in the canvas that owns the wall.
+- Leaves need persistent=true.
+- A paste never carves.
+- Overlays are pasted with their names as tags: give an overlay a module's name to merge it into that sub-region.
 - The owner interrupts on silence: post short progress lines.

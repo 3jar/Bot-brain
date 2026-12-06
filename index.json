@@ -1,21 +1,21 @@
 {
   "v": 1,
   "timezone": "Asia/Seoul",
-  "folded_through": "20261205T222549169Z-claude-macbook-ya89ek",
-  "events": 345,
+  "folded_through": "20261206T204220073Z-claude-macbook-48mpsy",
+  "events": 347,
   "rejected": [],
   "agents": {
     "claude-macbook": {
-      "last_seen": "2026-12-05T22:25:49.169Z",
+      "last_seen": "2026-12-06T20:42:20.073Z",
       "handoff_updated": "2026-12-05T20:24:45.334Z",
-      "logs": 122,
+      "logs": 123,
       "notes": 45,
       "last_log": {
-        "ts": "2026-12-05T22:25:49.169Z",
+        "ts": "2026-12-06T20:42:20.073Z",
         "agent": "claude-macbook",
         "topic": "mc-build-studio",
         "status": "done",
-        "summary": "cliff_house round 6: free-standing glazed tower base on 2층 linked to shaft, fold corner only, 2층 west balcony shorter, 3층 west channel",
+        "summary": "New build monolith: 160-cube concrete tube open along x, 5 staggered slices, dark interior with stepped water channel; render auto-res",
         "ref": "work/mc-build-studio/HANDOFF.md"
       }
     },
@@ -347,14 +347,14 @@
       "docs": {}
     },
     "mc-build-studio": {
-      "updated": "2026-12-05T22:25:49.169Z",
+      "updated": "2026-12-06T20:42:20.073Z",
       "agents": [
         "claude-macbook"
       ],
       "last_status": "done",
       "docs": {
         "HANDOFF.md": {
-          "updated": "2026-12-05T22:25:47.161Z",
+          "updated": "2026-12-06T20:42:18.012Z",
           "by": "claude-macbook"
         },
         "SPEC.md": {
@@ -759,6 +759,14 @@
   },
   "recent": [
     {
+      "ts": "2026-12-06T20:42:20.073Z",
+      "agent": "claude-macbook",
+      "topic": "mc-build-studio",
+      "status": "done",
+      "summary": "New build monolith: 160-cube concrete tube open along x, 5 staggered slices, dark interior with stepped water channel; render auto-res",
+      "ref": "work/mc-build-studio/HANDOFF.md"
+    },
+    {
       "ts": "2026-12-05T22:25:49.169Z",
       "agent": "claude-macbook",
       "topic": "mc-build-studio",
@@ -989,14 +997,6 @@
       "status": "done",
       "summary": "Morning brief 11/30: Mac offline, GitHub; 06:15 bookclub wk14 lecture+prompt; overnight physics ch9 PPT; prog due 12/2; no new exams.",
       "ref": "https://github.com/3jar/SKKU/commit/2a3f5406f3351677be496f4e37d5ac84020c4f40"
-    },
-    {
-      "ts": "2026-11-29T02:02:48.482Z",
-      "agent": "claude-macbook",
-      "topic": "mc-crash-polytone-disconnect",
-      "status": "done",
-      "summary": "10:58 crash: Polytone onLogOut closes post-chain UBOs on Netty thread during server disconnect; render thread NPE. GODRAYS pack triggers; 6.9.0 still racy.",
-      "ref": "crash-reports/crash-2026-11-29_10.58.07-client.txt"
     }
   ]
 }

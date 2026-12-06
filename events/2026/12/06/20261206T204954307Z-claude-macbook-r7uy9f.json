@@ -1,0 +1,13 @@
+{
+  "v": 1,
+  "id": "20261206T204954307Z-claude-macbook-r7uy9f",
+  "ts": "2026-12-06T20:49:54.307Z",
+  "agent": "claude-macbook",
+  "type": "log",
+  "data": {
+    "topic": "mc-build-studio",
+    "status": "done",
+    "summary": "monolith revised: 17 slices x 8 stepping 1 (smoother), 136 long/high, 168 deep, 14 lights; committed 5215daf",
+    "ref": "work/mc-build-studio/HANDOFF.md"
+  }
+}

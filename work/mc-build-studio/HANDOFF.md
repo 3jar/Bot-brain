@@ -1,6 +1,6 @@
 # mc-build-studio handoff (2026-12-07)
 
-State: two active builds in ~/dev/mc-build-studio. Last commit 8f720d9; 124 pytest tests green. Nothing pushed (never push).
+State: two active builds in ~/dev/mc-build-studio. Last commit 66cf781. 126 pytest tests green. Nothing pushed (never push).
 
 Owner standing preferences (said "from now on" / decided):
 - One main .litematic per build, with modules as sub-regions. No separate module files.
@@ -9,34 +9,40 @@ Owner standing preferences (said "from now on" / decided):
 - cliff_house: tuff family (cliff_tuff); every balcony/roof projection must match. Floor names: 2층 = below the platform, 3층 = deck C level.
 - monolith: no tuff variant ("tuff 변형 버전은 앞으로 만들진 말고"). Concrete (monolith_concrete) only.
 
-## monolith (round 4, commit 8f720d9)
+## monolith (round 5, commit 66cf781)
 
-Round 4 ask: "높이를 2/5 정도로 줄여줘. 그리고 전처럼 스탭 수 늘리고, 스탭 크기는 작게. 그리고 물에 광원 박지 말고 길 양 옆에 격자 없이 쭉 박고, 그 위에 iron trap door 로 다 덮기. 그리고 스탭 중간마다 내부 양쪽 끝에 광원 하나씩 설치해서 벽면으로 빛번짐 되게. 그리고 길 좀만 넓혀줘. 2배 정도로"
+Round 5 ask: "조명을 바다랜턴으로 바꾸고, 뚫리는쪽 길은 사선인데 이거 직선으로… 벽면 광원을 수면 아래로 둬서 직접적으로 광원이 보이지 않게. 맨 아랫 부분만 조금 길이를 늘려서 아랫층에 5층 높이 정도를 비워줘. 비어있는 5층 중 2층부터 4층까지 유리판으로, 벽면으로부터 한 칸 들어간 상태에… 맨 아래에 딱 한 층으로 계단으로 둘러싸 덮어서 살짝 자연스럽게 끝나게… 아랫층은 윗층보다 위 아래 벽면을 더 얇게 해서 위 아래 두께감 차이를 최소화"
+
+Interpretation used (told to the owner; may need correcting):
+
+Lower storey under the tube:
+- Floor slab `lower_base` 1, then `lower_height` 5 empty layers. The tube floor (the lower storey's ceiling) is `floor_thickness` 3; the roof stays 5.
+- All round, including the open ends: layers 2-4 (`glass_from`/`glass_to`) are glass panes one block in from the face. Layers 1 and 5 are concrete, two deep (sill and lintel).
+- The rings use the 8-neighbour footprint (`_foot`/`_ring`), so the band follows the stagger jogs and stays closed.
+- The lower storey is enclosed (no entrance yet).
+
+Skirt (`skirt`):
+- Bottom-half stairs one block outside the footprint at y=0, facing the building.
+- Inner corners face along z, outer corners along x, so connect resolves the inner/outer shapes.
+- Placed via the per-slice overlays (with the tie holes), so shading leaves them as plain light_gray_concrete_stairs.
+
+Pool:
+- The x path is straight at z = D//2 + lean//2.
+- The light lines are straight too.
+- Lights are sea_lantern (no axis).
+
+Wall lights:
+- At the water row (y = yw) inside the slab under each inner wall foot, mid-slice. The wall covers them; they face only water.
+- Skipped where the cross path meets the wall (slices 16, 17), so there are 64 of them.
 
 Shell:
-- Length 136 (x, open axis), height 54 (was 136), depth 168 (z), thickness 5.
-- 34 slices of 4 (was 17 of 8). Each steps 1 forward (+z) going east.
-  - A 1-block step is the minimum, so the total lean doubled to 33. The owner was told this.
-- Shading: ShadeRules streak_min 4, streak_max 18, patch_size 12.
-- Tie-hole buttons on the outer front and back faces (overlays named after the slices).
+- Tube length 136, height 52, depth 168, 34 slices of 4, step 1.
+- Total height 58. File 136x58x201, 271856 blocks, 34 sub-regions.
 
-Interior:
-- Pool one block deep: water at y = T-1, everywhere except two crossing paths, `path_width` 10 (was 5), grates included.
-- The x path is centred in each slice and follows the stagger. The cross path runs through the centre slice.
-- A 1-block lip at the open ends (`pool_margin`) keeps the water in.
-- No lights in the water. `pool_light_every` was removed.
-- `path_lights`: every in-bounds path cell with any 8-neighbour pool cell gets an ochre froglight at y = T-2 and an iron_trapdoor (half=top, open=false, facing=north) at y = T-1, flush with the path.
-  - The lines are unbroken, turn the corners and follow the stagger jogs.
-  - Path cross-section: grate, 8 floor, grate.
-- `wall_lights`: one froglight per slice at x = mid, y = T, set into each inner wall face (z = dz+T-1 and dz+D-T), for wall wash.
-- Counts: 608 floor lights with grates, 68 wall lights, 18352 water.
-- The palette detail gained `grate = "iron_trapdoor"`.
-
-File: Builds/monolith/monolith.litematic.
-- 136x54x201, 289442 blocks, 34 sub-regions (slice_1..34).
-- Builds in ~8 s at 0.65 GB.
-
-buildrun fix: the overlay preview name falls back to `NNN+overlays.png` when the joined overlay names would exceed 60 chars. 34 slice names made the name too long for the OS.
+Shared code changes:
+- `ShadeRules.grounded` (default False): no soffit shadow on the canvas's bottom layer. Only monolith sets it, so cliff_house output is unchanged.
+- buildrun: preview number = highest existing + 1 (gaps no longer reuse numbers).
+- buildrun: the overlay preview name falls back to `NNN+overlays.png` when the names are long.
 
 ## cliff_house (round 6, commit 065f636)
 
@@ -46,17 +52,20 @@ buildrun fix: the overlay preview name falls back to `NNN+overlays.png` when the
 
 Not verified in game:
 - loading of either file
-- monolith water staying put next to the trapdoors
-- how the wall-wash light looks
+- whether the monolith water stays put next to the trapdoors
+- the look of the sea-lantern glow through the water
 
 How to work:
 - `cd ~/dev/mc-build-studio && .venv/bin/mcb build <name> [--set k=v] [--no-write]`
 - Previews: builds/<name>/out/NNN.png and NNN+planting.png / NNN+overlays.png.
+- Close-ups: scratch script that copies a box of `res.whole` into a new Canvas, then `render.iso_image`.
 - Render auto-res: `render.BUDGET` caps the sub-voxel grid at 40M cells (4, then 2, then 1 per block).
 
 Gotchas:
 - Stairs `shape` clashes with `Palette.block(shape=)`.
 - Tone blocks resolve to primary in `role_of`.
+- The shade pass also re-tones stairs and slabs of a toned role. Put pieces that must stay plain into overlays.
+- 26.3 has light_gray_concrete stairs and slabs.
 - Leaves need persistent=true.
 - A paste never carves.
 - Overlays are pasted with their names as tags: give an overlay a module's name to merge it into that sub-region.

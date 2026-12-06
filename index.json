@@ -1,21 +1,21 @@
 {
   "v": 1,
   "timezone": "Asia/Seoul",
-  "folded_through": "20261206T211557653Z-claude-macbook-soh21d",
-  "events": 353,
+  "folded_through": "20261206T213513318Z-claude-macbook-4k964c",
+  "events": 355,
   "rejected": [],
   "agents": {
     "claude-macbook": {
-      "last_seen": "2026-12-06T21:15:57.653Z",
+      "last_seen": "2026-12-06T21:35:13.318Z",
       "handoff_updated": "2026-12-05T20:24:45.334Z",
-      "logs": 126,
+      "logs": 127,
       "notes": 45,
       "last_log": {
-        "ts": "2026-12-06T21:15:57.653Z",
+        "ts": "2026-12-06T21:35:13.318Z",
         "agent": "claude-macbook",
         "topic": "mc-build-studio",
         "status": "done",
-        "summary": "monolith round 4: height 54, 34 slices of 4, 10-wide paths with grated light lines, per-slice wall washers; exported, committed 8f720d9",
+        "summary": "monolith round 5: glazed lower storey + stair skirt, straight paths, sea lanterns, wall lights under water; exported, committed 66cf781",
         "ref": "work/mc-build-studio/HANDOFF.md"
       }
     },
@@ -347,14 +347,14 @@
       "docs": {}
     },
     "mc-build-studio": {
-      "updated": "2026-12-06T21:15:57.653Z",
+      "updated": "2026-12-06T21:35:13.318Z",
       "agents": [
         "claude-macbook"
       ],
       "last_status": "done",
       "docs": {
         "HANDOFF.md": {
-          "updated": "2026-12-06T21:15:55.461Z",
+          "updated": "2026-12-06T21:35:11.245Z",
           "by": "claude-macbook"
         },
         "SPEC.md": {
@@ -759,6 +759,14 @@
   },
   "recent": [
     {
+      "ts": "2026-12-06T21:35:13.318Z",
+      "agent": "claude-macbook",
+      "topic": "mc-build-studio",
+      "status": "done",
+      "summary": "monolith round 5: glazed lower storey + stair skirt, straight paths, sea lanterns, wall lights under water; exported, committed 66cf781",
+      "ref": "work/mc-build-studio/HANDOFF.md"
+    },
+    {
       "ts": "2026-12-06T21:15:57.653Z",
       "agent": "claude-macbook",
       "topic": "mc-build-studio",
@@ -989,14 +997,6 @@
       "status": "done",
       "summary": "Installed DH 3.3.4-26.3 (sha512 verified), tuned DistantHorizons.toml (radius 128, 3 threads, ratio 0.5, SSAO off), vanilla RD 8; untested in-game.",
       "ref": "profiles/Fabulously Optimized (2)/config/DistantHorizons.toml.pre-sp-tune"
-    },
-    {
-      "ts": "2026-12-01T01:42:32.194Z",
-      "agent": "claude-macbook",
-      "topic": "minecraft-modpack",
-      "status": "done",
-      "summary": "Applied: removed JFR launch arg, added -Xmx6144M (memory slider override ignored, ran 7040M), deactivated sunbathing RP, disabled Polytone. Backups made; untested in-game.",
-      "ref": "profiles/Fabulously Optimized (2)/options.txt.pre-sp-cleanup"
     }
   ]
 }

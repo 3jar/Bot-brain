@@ -1,8 +1,8 @@
 {
   "v": 1,
   "timezone": "Asia/Seoul",
-  "folded_through": "20261206T232540193Z-skku-icampus-bot-lzl5sm",
-  "events": 356,
+  "folded_through": "20261207T232750767Z-skku-icampus-bot-0w2mv2",
+  "events": 357,
   "rejected": [],
   "agents": {
     "claude-macbook": {
@@ -88,17 +88,17 @@
       }
     },
     "skku-icampus-bot": {
-      "last_seen": "2026-12-06T23:25:40.193Z",
+      "last_seen": "2026-12-07T23:27:50.767Z",
       "handoff_updated": "2026-10-16T23:20:50.321Z",
-      "logs": 43,
+      "logs": 44,
       "notes": 0,
       "last_log": {
-        "ts": "2026-12-06T23:25:40.193Z",
+        "ts": "2026-12-07T23:27:50.767Z",
         "agent": "skku-icampus-bot",
         "topic": "skku-canvas-sync",
         "status": "done",
-        "summary": "Morning brief 12/7: Mac offline, GitHub; 02:47 physics ch28 PPT + bookclub wk15 lecture; overnight physics wk15 online; Calc final today; HW5 12/11; no new exams.",
-        "ref": "https://github.com/3jar/SKKU/commit/bac1d2c5d94133af637c5de16f3dcd3ac75283dd"
+        "summary": "Morning brief 12/8: Mac offline, GitHub; 07:44 dashboard-only; overnight bookclub wk15 due 12/10 + prog final-project schedule; HW5 12/11; no new exams.",
+        "ref": "https://github.com/3jar/SKKU/commit/ad0db4822002bdbfafeac1d2ff226e4af1117ff7"
       }
     },
     "skku-reviewer": {
@@ -628,7 +628,7 @@
       }
     },
     "skku-canvas-sync": {
-      "updated": "2026-12-06T23:25:40.193Z",
+      "updated": "2026-12-07T23:27:50.767Z",
       "agents": [
         "skku-icampus-bot"
       ],
@@ -758,6 +758,14 @@
     }
   },
   "recent": [
+    {
+      "ts": "2026-12-07T23:27:50.767Z",
+      "agent": "skku-icampus-bot",
+      "topic": "skku-canvas-sync",
+      "status": "done",
+      "summary": "Morning brief 12/8: Mac offline, GitHub; 07:44 dashboard-only; overnight bookclub wk15 due 12/10 + prog final-project schedule; HW5 12/11; no new exams.",
+      "ref": "https://github.com/3jar/SKKU/commit/ad0db4822002bdbfafeac1d2ff226e4af1117ff7"
+    },
     {
       "ts": "2026-12-06T23:25:40.193Z",
       "agent": "skku-icampus-bot",
@@ -989,14 +997,6 @@
       "status": "done",
       "summary": "Toasts now drawn last in Gui.extractRenderState (GuiMixin, RETURN order 30000) to sit above HUD mods; 1.0.1 installed, old jar .disabled; untested in-game, uncommitted.",
       "ref": "~/dev/smooth-toasts/src/main/java/com/jar3/smoothtoasts/mixin/GuiMixin.java"
-    },
-    {
-      "ts": "2026-12-01T02:09:01.521Z",
-      "agent": "claude-macbook",
-      "topic": "minecraft-modpack",
-      "status": "done",
-      "summary": "Startup crash: FWA 1.3.12 needs EntityCullingAPIVersionless missing in Entity Culling 1.11.3; swapped to 1.12.2 (sha verified), old jar .disabled. Untested in-game.",
-      "ref": "profiles/Fabulously Optimized (2)/logs/latest.log"
     }
   ]
 }

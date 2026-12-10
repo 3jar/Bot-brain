@@ -1,21 +1,22 @@
 {
   "v": 1,
   "timezone": "Asia/Seoul",
-  "folded_through": "20261210T140531290Z-claude-macbook-iltlgm",
-  "events": 358,
+  "folded_through": "20261210T193942152Z-claude-macbook-66sflg",
+  "events": 359,
   "rejected": [],
   "agents": {
     "claude-macbook": {
-      "last_seen": "2026-12-10T14:05:31.290Z",
+      "last_seen": "2026-12-10T19:39:42.152Z",
       "handoff_updated": "2026-12-05T20:24:45.334Z",
-      "logs": 128,
+      "logs": 129,
       "notes": 45,
       "last_log": {
-        "ts": "2026-12-10T14:05:31.290Z",
+        "ts": "2026-12-10T19:39:42.152Z",
         "agent": "claude-macbook",
-        "topic": "litematica-material-hud",
+        "topic": "mc-build-studio",
         "status": "done",
-        "summary": "Explained Litematica Material HUD 1.0.49 features to owner; found default hotkey clashes on Y, U, PgUp/PgDn, Ctrl+B; no changes made."
+        "summary": "Brutalist library with full interior written to schematics/Builds/library/library.litematic (8 sub-regions incl. planting); committed bedaa5d locally, not pushed.",
+        "ref": "~/dev/mc-build-studio/builds/library/build.py"
       }
     },
     "grok-bot": {
@@ -354,7 +355,7 @@
       "docs": {}
     },
     "mc-build-studio": {
-      "updated": "2026-12-06T21:35:13.318Z",
+      "updated": "2026-12-10T19:39:42.152Z",
       "agents": [
         "claude-macbook"
       ],
@@ -766,6 +767,14 @@
   },
   "recent": [
     {
+      "ts": "2026-12-10T19:39:42.152Z",
+      "agent": "claude-macbook",
+      "topic": "mc-build-studio",
+      "status": "done",
+      "summary": "Brutalist library with full interior written to schematics/Builds/library/library.litematic (8 sub-regions incl. planting); committed bedaa5d locally, not pushed.",
+      "ref": "~/dev/mc-build-studio/builds/library/build.py"
+    },
+    {
       "ts": "2026-12-10T14:05:31.290Z",
       "agent": "claude-macbook",
       "topic": "litematica-material-hud",
@@ -995,14 +1004,6 @@
       "status": "done",
       "summary": "Low FPS: Flashback Extras 1.3.3 mixin fails vs Flashback 0.50.0, ~26 failed class loads/s with stack traces (574k log lines); disabled Extras. Swap 3.5/4GB noted.",
       "ref": "profiles/Fabulously Optimized (2)/logs/latest.log"
-    },
-    {
-      "ts": "2026-12-01T02:30:37.165Z",
-      "agent": "claude-macbook",
-      "topic": "shulker-display",
-      "status": "done",
-      "summary": "Built and installed shulkerdisplay 1.0.0 (lid item, crafting-table display/clear/rename recipes, GUI flat icon, sprite name prefix); unit + client gametests pass.",
-      "ref": "work/shulker-display/RESULT.md"
     }
   ]
 }

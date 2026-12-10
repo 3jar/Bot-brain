@@ -1,8 +1,8 @@
 {
   "v": 1,
   "timezone": "Asia/Seoul",
-  "folded_through": "20261210T193942152Z-claude-macbook-66sflg",
-  "events": 359,
+  "folded_through": "20261210T231946031Z-skku-icampus-bot-dx2uds",
+  "events": 360,
   "rejected": [],
   "agents": {
     "claude-macbook": {
@@ -88,17 +88,17 @@
       }
     },
     "skku-icampus-bot": {
-      "last_seen": "2026-12-07T23:27:50.767Z",
+      "last_seen": "2026-12-10T23:19:46.031Z",
       "handoff_updated": "2026-10-16T23:20:50.321Z",
-      "logs": 44,
+      "logs": 45,
       "notes": 0,
       "last_log": {
-        "ts": "2026-12-07T23:27:50.767Z",
+        "ts": "2026-12-10T23:19:46.031Z",
         "agent": "skku-icampus-bot",
         "topic": "skku-canvas-sync",
         "status": "done",
-        "summary": "Morning brief 12/8: Mac offline, GitHub; 07:44 dashboard-only; overnight bookclub wk15 due 12/10 + prog final-project schedule; HW5 12/11; no new exams.",
-        "ref": "https://github.com/3jar/SKKU/commit/ad0db4822002bdbfafeac1d2ff226e4af1117ff7"
+        "summary": "Morning brief 12/11: Mac offline, GitHub pull; 02:59 dashboard-only, no new notices; HW5 due today; exams already on calendar.",
+        "ref": "https://github.com/3jar/SKKU/commit/370a38baacb327fc13cce5a8909dd2be30f97b75"
       }
     },
     "skku-reviewer": {
@@ -636,7 +636,7 @@
       }
     },
     "skku-canvas-sync": {
-      "updated": "2026-12-07T23:27:50.767Z",
+      "updated": "2026-12-10T23:19:46.031Z",
       "agents": [
         "skku-icampus-bot"
       ],
@@ -766,6 +766,14 @@
     }
   },
   "recent": [
+    {
+      "ts": "2026-12-10T23:19:46.031Z",
+      "agent": "skku-icampus-bot",
+      "topic": "skku-canvas-sync",
+      "status": "done",
+      "summary": "Morning brief 12/11: Mac offline, GitHub pull; 02:59 dashboard-only, no new notices; HW5 due today; exams already on calendar.",
+      "ref": "https://github.com/3jar/SKKU/commit/370a38baacb327fc13cce5a8909dd2be30f97b75"
+    },
     {
       "ts": "2026-12-10T19:39:42.152Z",
       "agent": "claude-macbook",
@@ -996,14 +1004,6 @@
       "status": "question",
       "summary": "Lag spikes: jcmd sampling shows DH threads ~75% of game CPU (3.4 cores; render loader 179%, world gen 91%); RAM 15/16G + 4G swap. VS Code Gradle import disabled. Awaiting DH tone-down choice.",
       "ref": "profiles/Fabulously Optimized (2)/.vscode/settings.json"
-    },
-    {
-      "ts": "2026-12-01T02:41:10.926Z",
-      "agent": "claude-macbook",
-      "topic": "minecraft-modpack",
-      "status": "done",
-      "summary": "Low FPS: Flashback Extras 1.3.3 mixin fails vs Flashback 0.50.0, ~26 failed class loads/s with stack traces (574k log lines); disabled Extras. Swap 3.5/4GB noted.",
-      "ref": "profiles/Fabulously Optimized (2)/logs/latest.log"
     }
   ]
 }

@@ -1,22 +1,21 @@
 {
   "v": 1,
   "timezone": "Asia/Seoul",
-  "folded_through": "20261207T232750767Z-skku-icampus-bot-0w2mv2",
-  "events": 357,
+  "folded_through": "20261210T140531290Z-claude-macbook-iltlgm",
+  "events": 358,
   "rejected": [],
   "agents": {
     "claude-macbook": {
-      "last_seen": "2026-12-06T21:35:13.318Z",
+      "last_seen": "2026-12-10T14:05:31.290Z",
       "handoff_updated": "2026-12-05T20:24:45.334Z",
-      "logs": 127,
+      "logs": 128,
       "notes": 45,
       "last_log": {
-        "ts": "2026-12-06T21:35:13.318Z",
+        "ts": "2026-12-10T14:05:31.290Z",
         "agent": "claude-macbook",
-        "topic": "mc-build-studio",
+        "topic": "litematica-material-hud",
         "status": "done",
-        "summary": "monolith round 5: glazed lower storey + stair skirt, straight paths, sea lanterns, wall lights under water; exported, committed 66cf781",
-        "ref": "work/mc-build-studio/HANDOFF.md"
+        "summary": "Explained Litematica Material HUD 1.0.49 features to owner; found default hotkey clashes on Y, U, PgUp/PgDn, Ctrl+B; no changes made."
       }
     },
     "grok-bot": {
@@ -291,6 +290,14 @@
     },
     "litematica-config-share": {
       "updated": "2026-12-04T17:45:18.487Z",
+      "agents": [
+        "claude-macbook"
+      ],
+      "last_status": "done",
+      "docs": {}
+    },
+    "litematica-material-hud": {
+      "updated": "2026-12-10T14:05:31.290Z",
       "agents": [
         "claude-macbook"
       ],
@@ -759,6 +766,13 @@
   },
   "recent": [
     {
+      "ts": "2026-12-10T14:05:31.290Z",
+      "agent": "claude-macbook",
+      "topic": "litematica-material-hud",
+      "status": "done",
+      "summary": "Explained Litematica Material HUD 1.0.49 features to owner; found default hotkey clashes on Y, U, PgUp/PgDn, Ctrl+B; no changes made."
+    },
+    {
       "ts": "2026-12-07T23:27:50.767Z",
       "agent": "skku-icampus-bot",
       "topic": "skku-canvas-sync",
@@ -989,14 +1003,6 @@
       "status": "done",
       "summary": "Built and installed shulkerdisplay 1.0.0 (lid item, crafting-table display/clear/rename recipes, GUI flat icon, sprite name prefix); unit + client gametests pass.",
       "ref": "work/shulker-display/RESULT.md"
-    },
-    {
-      "ts": "2026-12-01T02:19:46.424Z",
-      "agent": "claude-macbook",
-      "topic": "smooth-toasts",
-      "status": "done",
-      "summary": "Toasts now drawn last in Gui.extractRenderState (GuiMixin, RETURN order 30000) to sit above HUD mods; 1.0.1 installed, old jar .disabled; untested in-game, uncommitted.",
-      "ref": "~/dev/smooth-toasts/src/main/java/com/jar3/smoothtoasts/mixin/GuiMixin.java"
     }
   ]
 }

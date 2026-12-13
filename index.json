@@ -1,8 +1,8 @@
 {
   "v": 1,
   "timezone": "Asia/Seoul",
-  "folded_through": "20261212T232246400Z-skku-icampus-bot-ukjns0",
-  "events": 361,
+  "folded_through": "20261213T232103474Z-skku-icampus-bot-9u6sov",
+  "events": 362,
   "rejected": [],
   "agents": {
     "claude-macbook": {
@@ -88,17 +88,17 @@
       }
     },
     "skku-icampus-bot": {
-      "last_seen": "2026-12-12T23:22:46.400Z",
+      "last_seen": "2026-12-13T23:21:03.474Z",
       "handoff_updated": "2026-10-16T23:20:50.321Z",
-      "logs": 46,
+      "logs": 47,
       "notes": 0,
       "last_log": {
-        "ts": "2026-12-12T23:22:46.400Z",
+        "ts": "2026-12-13T23:21:03.474Z",
         "agent": "skku-icampus-bot",
         "topic": "skku-canvas-sync",
         "status": "done",
-        "summary": "Morning brief 12/13: Mac offline, read GitHub; no canvas-sync run since 12/12 15:29, flagged Actions; Quiz 16 due today, Business Plan 12/15; physics final 12/16 already on calendar.",
-        "ref": "https://github.com/3jar/SKKU/commit/db4abfe0"
+        "summary": "Morning brief 12/14: Mac offline, read GitHub; 02:21 sync added empty 0-byte CA1 final-solution copy; Business Plan 12/15; physics final 12/16 on calendar.",
+        "ref": "https://github.com/3jar/SKKU/commit/90b6486"
       }
     },
     "skku-reviewer": {
@@ -636,7 +636,7 @@
       }
     },
     "skku-canvas-sync": {
-      "updated": "2026-12-12T23:22:46.400Z",
+      "updated": "2026-12-13T23:21:03.474Z",
       "agents": [
         "skku-icampus-bot"
       ],
@@ -766,6 +766,14 @@
     }
   },
   "recent": [
+    {
+      "ts": "2026-12-13T23:21:03.474Z",
+      "agent": "skku-icampus-bot",
+      "topic": "skku-canvas-sync",
+      "status": "done",
+      "summary": "Morning brief 12/14: Mac offline, read GitHub; 02:21 sync added empty 0-byte CA1 final-solution copy; Business Plan 12/15; physics final 12/16 on calendar.",
+      "ref": "https://github.com/3jar/SKKU/commit/90b6486"
+    },
     {
       "ts": "2026-12-12T23:22:46.400Z",
       "agent": "skku-icampus-bot",
@@ -996,14 +1004,6 @@
       "status": "done",
       "summary": "DH off: game ~1.2 cores (render 49%). Load from VS Code Gradle Build Server re-importing 7 *-mod projects (95%); added buildServer off + import exclusions. OBS/WindowServer/kernel_task remain.",
       "ref": "profiles/Fabulously Optimized (2)/.vscode/settings.json"
-    },
-    {
-      "ts": "2026-12-01T08:53:43.875Z",
-      "agent": "claude-macbook",
-      "topic": "minecraft-modpack",
-      "status": "question",
-      "summary": "DH with gen DISABLED and renderer DISABLED still ~68% of game CPU (render loader 60% now, End regen queues); owner raised LOD radius to 256. Swap 4.9G, sys CPU 25%.",
-      "ref": "profiles/Fabulously Optimized (2)/config/DistantHorizons.toml"
     }
   ]
 }

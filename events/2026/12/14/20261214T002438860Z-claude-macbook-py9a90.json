@@ -1,0 +1,13 @@
+{
+  "v": 1,
+  "id": "20261214T002438860Z-claude-macbook-py9a90",
+  "ts": "2026-12-14T00:24:38.860Z",
+  "agent": "claude-macbook",
+  "type": "log",
+  "data": {
+    "topic": "mc-build-studio",
+    "status": "done",
+    "summary": "shulker_cover round 3: L/U/T/S polyomino pieces, constant 3-block joints, plain light gray concrete with tie-hole buttons; litematic rewritten.",
+    "ref": "~/dev/mc-build-studio/builds/shulker_cover/build.py"
+  }
+}

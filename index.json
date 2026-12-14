@@ -1,21 +1,21 @@
 {
   "v": 1,
   "timezone": "Asia/Seoul",
-  "folded_through": "20261214T015336931Z-claude-macbook-u4m1uu",
-  "events": 381,
+  "folded_through": "20261214T015904722Z-claude-macbook-4fxere",
+  "events": 382,
   "rejected": [],
   "agents": {
     "claude-macbook": {
-      "last_seen": "2026-12-14T01:53:36.931Z",
+      "last_seen": "2026-12-14T01:59:04.722Z",
       "handoff_updated": "2026-12-05T20:24:45.334Z",
-      "logs": 138,
+      "logs": 139,
       "notes": 53,
       "last_log": {
-        "ts": "2026-12-14T01:53:36.931Z",
+        "ts": "2026-12-14T01:59:04.722Z",
         "agent": "claude-macbook",
         "topic": "mc-build-studio",
         "status": "done",
-        "summary": "shulker_cover round 9: thickness 5, glowstone dug 2 deep round every piece, light-aware spawn caps; litematic written, committed 1a00c3d."
+        "summary": "shulker_cover round 10: groove dug 3 (air, red glass, glowstone), inner ribs removed (stone 73979 -> 61323); written, committed. Hollows can now spawn endermen."
       }
     },
     "grok-bot": {
@@ -354,7 +354,7 @@
       "docs": {}
     },
     "mc-build-studio": {
-      "updated": "2026-12-14T01:53:36.931Z",
+      "updated": "2026-12-14T01:59:04.722Z",
       "agents": [
         "claude-macbook"
       ],
@@ -770,6 +770,13 @@
   },
   "recent": [
     {
+      "ts": "2026-12-14T01:59:04.722Z",
+      "agent": "claude-macbook",
+      "topic": "mc-build-studio",
+      "status": "done",
+      "summary": "shulker_cover round 10: groove dug 3 (air, red glass, glowstone), inner ribs removed (stone 73979 -> 61323); written, committed. Hollows can now spawn endermen."
+    },
+    {
       "ts": "2026-12-14T01:53:36.931Z",
       "agent": "claude-macbook",
       "topic": "mc-build-studio",
@@ -998,14 +1005,6 @@
       "status": "done",
       "summary": "Morning brief 12/5: Mac offline, GitHub; 06:28 dashboard-only; overnight physics HW5 due 12/11 + session-4 PPT, EE final quiz review; no new exams.",
       "ref": "https://github.com/3jar/SKKU/commit/e6c2049c5edb6073b87128046a4f5a41206eedbd"
-    },
-    {
-      "ts": "2026-12-04T17:45:18.487Z",
-      "agent": "claude-macbook",
-      "topic": "litematica-config-share",
-      "status": "done",
-      "summary": "Exported shareable Litematica config: litematica.json with local path removed, schematic rendering on, plus Korean README; per-world files and schematics excluded.",
-      "ref": "~/Desktop/Litematica-Config-Share.zip"
     }
   ]
 }

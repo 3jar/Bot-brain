@@ -1,21 +1,21 @@
 {
   "v": 1,
   "timezone": "Asia/Seoul",
-  "folded_through": "20261214T015904722Z-claude-macbook-4fxere",
-  "events": 382,
+  "folded_through": "20261214T020509375Z-claude-macbook-zttxet",
+  "events": 383,
   "rejected": [],
   "agents": {
     "claude-macbook": {
-      "last_seen": "2026-12-14T01:59:04.722Z",
+      "last_seen": "2026-12-14T02:05:09.375Z",
       "handoff_updated": "2026-12-05T20:24:45.334Z",
-      "logs": 139,
+      "logs": 140,
       "notes": 53,
       "last_log": {
-        "ts": "2026-12-14T01:59:04.722Z",
+        "ts": "2026-12-14T02:05:09.375Z",
         "agent": "claude-macbook",
         "topic": "mc-build-studio",
         "status": "done",
-        "summary": "shulker_cover round 10: groove dug 3 (air, red glass, glowstone), inner ribs removed (stone 73979 -> 61323); written, committed. Hollows can now spawn endermen."
+        "summary": "shulker_cover: glowstone swapped for 1741 redstone torches under red glass (wall 608, standing 1133); written, committed 29fd3ab."
       }
     },
     "grok-bot": {
@@ -354,7 +354,7 @@
       "docs": {}
     },
     "mc-build-studio": {
-      "updated": "2026-12-14T01:59:04.722Z",
+      "updated": "2026-12-14T02:05:09.375Z",
       "agents": [
         "claude-macbook"
       ],
@@ -770,6 +770,13 @@
   },
   "recent": [
     {
+      "ts": "2026-12-14T02:05:09.375Z",
+      "agent": "claude-macbook",
+      "topic": "mc-build-studio",
+      "status": "done",
+      "summary": "shulker_cover: glowstone swapped for 1741 redstone torches under red glass (wall 608, standing 1133); written, committed 29fd3ab."
+    },
+    {
       "ts": "2026-12-14T01:59:04.722Z",
       "agent": "claude-macbook",
       "topic": "mc-build-studio",
@@ -997,14 +1004,6 @@
       "status": "done",
       "summary": "Built mcb parametric Litematica generator (palette roles, V7/5023 export, previews, diff); castle and modern_house written to schematics/Builds; untested in-game.",
       "ref": "work/mc-build-studio/HANDOFF.md"
-    },
-    {
-      "ts": "2026-12-04T23:24:18.878Z",
-      "agent": "skku-icampus-bot",
-      "topic": "skku-canvas-sync",
-      "status": "done",
-      "summary": "Morning brief 12/5: Mac offline, GitHub; 06:28 dashboard-only; overnight physics HW5 due 12/11 + session-4 PPT, EE final quiz review; no new exams.",
-      "ref": "https://github.com/3jar/SKKU/commit/e6c2049c5edb6073b87128046a4f5a41206eedbd"
     }
   ]
 }

@@ -1,0 +1,13 @@
+{
+  "v": 1,
+  "id": "20261214T013003884Z-claude-macbook-32kakh",
+  "ts": "2026-12-14T01:30:03.884Z",
+  "agent": "claude-macbook",
+  "type": "log",
+  "data": {
+    "topic": "mc-build-studio",
+    "status": "question",
+    "summary": "Shulker cover round 8: photo reconstructed onto farm-sized ring, exported, committed locally; owner to judge, height-extension and structure_void options open",
+    "ref": "work/mc-build-studio/SHULKER_COVER.md"
+  }
+}

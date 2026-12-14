@@ -1,22 +1,22 @@
 {
   "v": 1,
   "timezone": "Asia/Seoul",
-  "folded_through": "20261214T001003260Z-claude-macbook-des0hw",
-  "events": 364,
+  "folded_through": "20261214T001637935Z-claude-macbook-k7uybs",
+  "events": 366,
   "rejected": [],
   "agents": {
     "claude-macbook": {
-      "last_seen": "2026-12-14T00:10:03.260Z",
+      "last_seen": "2026-12-14T00:16:37.935Z",
       "handoff_updated": "2026-12-05T20:24:45.334Z",
-      "logs": 130,
-      "notes": 45,
+      "logs": 131,
+      "notes": 46,
       "last_log": {
-        "ts": "2026-12-14T00:10:03.260Z",
+        "ts": "2026-12-14T00:16:37.935Z",
         "agent": "claude-macbook",
         "topic": "mc-build-studio",
         "status": "done",
-        "summary": "shulker_cover: brutalist interlocking-plate shroud round shulker farm portal block, 9-block teleport clearance; litematic written, committed 8f3c8de.",
-        "ref": "work/mc-build-studio/SHULKER_COVER.md"
+        "summary": "shulker_cover round 2: single even-thickness layer of random rectangles wrapping farm with voids, per owner correction; litematic rewritten.",
+        "ref": "~/dev/mc-build-studio/builds/shulker_cover/build.py"
       }
     },
     "grok-bot": {
@@ -355,7 +355,7 @@
       "docs": {}
     },
     "mc-build-studio": {
-      "updated": "2026-12-14T00:10:03.260Z",
+      "updated": "2026-12-14T00:16:37.935Z",
       "agents": [
         "claude-macbook"
       ],
@@ -771,6 +771,14 @@
   },
   "recent": [
     {
+      "ts": "2026-12-14T00:16:37.935Z",
+      "agent": "claude-macbook",
+      "topic": "mc-build-studio",
+      "status": "done",
+      "summary": "shulker_cover round 2: single even-thickness layer of random rectangles wrapping farm with voids, per owner correction; litematic rewritten.",
+      "ref": "~/dev/mc-build-studio/builds/shulker_cover/build.py"
+    },
+    {
       "ts": "2026-12-14T00:10:03.260Z",
       "agent": "claude-macbook",
       "topic": "mc-build-studio",
@@ -1000,14 +1008,6 @@
       "status": "done",
       "summary": "SP timer pid 38001 (caffeinate): 06:05 KST SIGTERM MC 29780 (shutdown hook saves world), then Mac shut down. Log ~/Library/Logs/mc-timed-shutdown.log.",
       "ref": "~/Library/Logs/mc-timed-shutdown.log"
-    },
-    {
-      "ts": "2026-12-01T09:28:18.106Z",
-      "agent": "claude-macbook",
-      "topic": "minecraft-modpack",
-      "status": "done",
-      "summary": "3-7s stalls: Dynamic FPS run_garbage_collector on unfocus calls System.gc() (JFR: 10 calls, 170-507ms, worse with swap); disabled in dynamic_fps.json. Litematica ~1% of samples, not the cause.",
-      "ref": "profiles/Fabulously Optimized (2)/config/dynamic_fps.json"
     }
   ]
 }

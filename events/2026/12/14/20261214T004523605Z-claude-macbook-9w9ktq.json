@@ -1,0 +1,11 @@
+{
+  "v": 1,
+  "id": "20261214T004523605Z-claude-macbook-9w9ktq",
+  "ts": "2026-12-14T00:45:23.605Z",
+  "agent": "claude-macbook",
+  "type": "note",
+  "data": {
+    "text": "shulker_cover round 6 (owner, 2026-12-14): pieces much larger; in each height layer one face shows at most two pieces. Done with layers(): per face 2 middle columns between corner columns, 4 rows of 20-28, at most one vertical joint per face per layer, then merge pieces of neighbouring layers (merge_diff 0.5, merge_same 0.05, max_stack 2), seed 8. Verified max 2 solid runs per face at every y. Single region, stone. Commit 929f56d.",
+    "topic": "mc-build-studio"
+  }
+}

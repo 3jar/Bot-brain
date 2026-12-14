@@ -1,21 +1,21 @@
 {
   "v": 1,
   "timezone": "Asia/Seoul",
-  "folded_through": "20261214T020509375Z-claude-macbook-zttxet",
-  "events": 383,
+  "folded_through": "20261214T020749098Z-claude-macbook-rs3cnw",
+  "events": 384,
   "rejected": [],
   "agents": {
     "claude-macbook": {
-      "last_seen": "2026-12-14T02:05:09.375Z",
+      "last_seen": "2026-12-14T02:07:49.098Z",
       "handoff_updated": "2026-12-05T20:24:45.334Z",
-      "logs": 140,
+      "logs": 141,
       "notes": 53,
       "last_log": {
-        "ts": "2026-12-14T02:05:09.375Z",
+        "ts": "2026-12-14T02:07:49.098Z",
         "agent": "claude-macbook",
         "topic": "mc-build-studio",
         "status": "done",
-        "summary": "shulker_cover: glowstone swapped for 1741 redstone torches under red glass (wall 608, standing 1133); written, committed 29fd3ab."
+        "summary": "shulker_cover: owner settled on glowstone behind 2 empty cells, no glass, no inner ribs; written and committed."
       }
     },
     "grok-bot": {
@@ -354,7 +354,7 @@
       "docs": {}
     },
     "mc-build-studio": {
-      "updated": "2026-12-14T02:05:09.375Z",
+      "updated": "2026-12-14T02:07:49.098Z",
       "agents": [
         "claude-macbook"
       ],
@@ -770,6 +770,13 @@
   },
   "recent": [
     {
+      "ts": "2026-12-14T02:07:49.098Z",
+      "agent": "claude-macbook",
+      "topic": "mc-build-studio",
+      "status": "done",
+      "summary": "shulker_cover: owner settled on glowstone behind 2 empty cells, no glass, no inner ribs; written and committed."
+    },
+    {
       "ts": "2026-12-14T02:05:09.375Z",
       "agent": "claude-macbook",
       "topic": "mc-build-studio",
@@ -995,14 +1002,6 @@
       "topic": "mc-build-studio",
       "status": "done",
       "summary": "cliff_house exported (full + tower/terraces/pavilion modules), terrace parts and cliff_brutalist palette added; 102 tests green; awaiting owner in-game feedback.",
-      "ref": "work/mc-build-studio/HANDOFF.md"
-    },
-    {
-      "ts": "2026-12-05T20:24:35.918Z",
-      "agent": "claude-macbook",
-      "topic": "mc-build-studio",
-      "status": "done",
-      "summary": "Built mcb parametric Litematica generator (palette roles, V7/5023 export, previews, diff); castle and modern_house written to schematics/Builds; untested in-game.",
       "ref": "work/mc-build-studio/HANDOFF.md"
     }
   ]

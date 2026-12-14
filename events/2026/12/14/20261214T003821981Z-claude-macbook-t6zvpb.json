@@ -1,0 +1,13 @@
+{
+  "v": 1,
+  "id": "20261214T003821981Z-claude-macbook-t6zvpb",
+  "ts": "2026-12-14T00:38:21.981Z",
+  "agent": "claude-macbook",
+  "type": "log",
+  "data": {
+    "topic": "mc-build-studio",
+    "status": "done",
+    "summary": "shulker_cover round 5: all stone, single-region export; overlapping face sub-regions blamed for in-game holes/misaligned corners; commit d53bec9.",
+    "ref": "~/dev/mc-build-studio/builds/shulker_cover/build.py"
+  }
+}

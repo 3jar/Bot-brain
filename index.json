@@ -1,21 +1,21 @@
 {
   "v": 1,
   "timezone": "Asia/Seoul",
-  "folded_through": "20261214T020749098Z-claude-macbook-rs3cnw",
-  "events": 384,
+  "folded_through": "20261214T021730651Z-claude-macbook-53tbp1",
+  "events": 385,
   "rejected": [],
   "agents": {
     "claude-macbook": {
-      "last_seen": "2026-12-14T02:07:49.098Z",
+      "last_seen": "2026-12-14T02:17:30.651Z",
       "handoff_updated": "2026-12-05T20:24:45.334Z",
-      "logs": 141,
+      "logs": 142,
       "notes": 53,
       "last_log": {
-        "ts": "2026-12-14T02:07:49.098Z",
+        "ts": "2026-12-14T02:17:30.651Z",
         "agent": "claude-macbook",
         "topic": "mc-build-studio",
         "status": "done",
-        "summary": "shulker_cover: owner settled on glowstone behind 2 empty cells, no glass, no inner ribs; written and committed."
+        "summary": "shulker_cover: white concrete numeral 1 inlaid top right of north face (NW corner, pad 2), 8 tall; written, committed 99a97b5."
       }
     },
     "grok-bot": {
@@ -354,7 +354,7 @@
       "docs": {}
     },
     "mc-build-studio": {
-      "updated": "2026-12-14T02:07:49.098Z",
+      "updated": "2026-12-14T02:17:30.651Z",
       "agents": [
         "claude-macbook"
       ],
@@ -770,6 +770,13 @@
   },
   "recent": [
     {
+      "ts": "2026-12-14T02:17:30.651Z",
+      "agent": "claude-macbook",
+      "topic": "mc-build-studio",
+      "status": "done",
+      "summary": "shulker_cover: white concrete numeral 1 inlaid top right of north face (NW corner, pad 2), 8 tall; written, committed 99a97b5."
+    },
+    {
       "ts": "2026-12-14T02:07:49.098Z",
       "agent": "claude-macbook",
       "topic": "mc-build-studio",
@@ -994,14 +1001,6 @@
       "topic": "mc-build-studio",
       "status": "done",
       "summary": "cliff_house v2: 1.5x scale, cross-slot square tower, one-block palettes (tuff/stone/concrete) with shading pass, planting overlay; 117 tests green.",
-      "ref": "work/mc-build-studio/HANDOFF.md"
-    },
-    {
-      "ts": "2026-12-05T20:36:59.143Z",
-      "agent": "claude-macbook",
-      "topic": "mc-build-studio",
-      "status": "done",
-      "summary": "cliff_house exported (full + tower/terraces/pavilion modules), terrace parts and cliff_brutalist palette added; 102 tests green; awaiting owner in-game feedback.",
       "ref": "work/mc-build-studio/HANDOFF.md"
     }
   ]

@@ -1,0 +1,13 @@
+{
+  "v": 1,
+  "id": "20261214T001003260Z-claude-macbook-des0hw",
+  "ts": "2026-12-14T00:10:03.260Z",
+  "agent": "claude-macbook",
+  "type": "log",
+  "data": {
+    "topic": "mc-build-studio",
+    "status": "done",
+    "summary": "shulker_cover: brutalist interlocking-plate shroud round shulker farm portal block, 9-block teleport clearance; litematic written, committed 8f3c8de.",
+    "ref": "work/mc-build-studio/SHULKER_COVER.md"
+  }
+}

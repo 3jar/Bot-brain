@@ -1,0 +1,11 @@
+{
+  "v": 1,
+  "id": "20261214T001636004Z-claude-macbook-ck1x38",
+  "ts": "2026-12-14T00:16:36.004Z",
+  "agent": "claude-macbook",
+  "type": "note",
+  "data": {
+    "text": "shulker_cover concept corrected by owner (2026-12-14): NOT stepped plates of varying depth/courses. It is ONE layer of equal thickness made of random-size rectangular pieces wrapping the square column (farm), pieces turn corners, with several empty spaces (voids) between them. Implemented as unrolled ring strip + guillotine cuts (build.py round 2, seed 7, thickness 5). Placement origin now farm + (-9, -22, -14); sub-regions north/east/south/west.",
+    "topic": "mc-build-studio"
+  }
+}

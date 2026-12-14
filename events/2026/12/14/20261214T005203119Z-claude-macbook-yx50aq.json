@@ -1,0 +1,11 @@
+{
+  "v": 1,
+  "id": "20261214T005203119Z-claude-macbook-yx50aq",
+  "ts": "2026-12-14T00:52:03.119Z",
+  "agent": "claude-macbook",
+  "type": "note",
+  "data": {
+    "text": "shulker_cover round 7 (owner, 2026-12-14): must feel random / haphazard (\"중구난방\"); piece sizes were too even and the joint pattern (global rows) showed. Done with scatter(): fine grid (cols 4-6, rows 7-9), per face one wandering vertical joint (holds 2-7 rows then jumps >= 2 cols, 12% none), pieces carried up to a random height (2-7 rows), short pieces absorbed. Rules kept: max 2 pieces per face at any height, full corners, joints exactly 3, thinnest piece >= 4. Seed 2, commit f596f6c. Verification script pattern: scratch verify.py checks runs per face line.",
+    "topic": "mc-build-studio"
+  }
+}

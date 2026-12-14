@@ -1,21 +1,21 @@
 {
   "v": 1,
   "timezone": "Asia/Seoul",
-  "folded_through": "20261214T025156244Z-claude-macbook-u4386v",
-  "events": 387,
+  "folded_through": "20261214T101626245Z-claude-macbook-em7vmi",
+  "events": 388,
   "rejected": [],
   "agents": {
     "claude-macbook": {
-      "last_seen": "2026-12-14T02:51:56.244Z",
+      "last_seen": "2026-12-14T10:16:26.245Z",
       "handoff_updated": "2026-12-05T20:24:45.334Z",
-      "logs": 144,
+      "logs": 145,
       "notes": 53,
       "last_log": {
-        "ts": "2026-12-14T02:51:56.244Z",
+        "ts": "2026-12-14T10:16:26.245Z",
         "agent": "claude-macbook",
         "topic": "mc-build-studio",
         "status": "done",
-        "summary": "shulker_cover: 1 air from portal block, transport/slab lines dug round with 1 air (read from farm file); offset (0,-1,-5); committed bc49c1e."
+        "summary": "shulker_cover: west face squared to rail bands (2 air), joints levelled, palette cover_exposed (stone/polished andesite/andesite), buttons off; offset (1,-1,-4)."
       }
     },
     "grok-bot": {
@@ -354,7 +354,7 @@
       "docs": {}
     },
     "mc-build-studio": {
-      "updated": "2026-12-14T02:51:56.244Z",
+      "updated": "2026-12-14T10:16:26.245Z",
       "agents": [
         "claude-macbook"
       ],
@@ -770,6 +770,13 @@
   },
   "recent": [
     {
+      "ts": "2026-12-14T10:16:26.245Z",
+      "agent": "claude-macbook",
+      "topic": "mc-build-studio",
+      "status": "done",
+      "summary": "shulker_cover: west face squared to rail bands (2 air), joints levelled, palette cover_exposed (stone/polished andesite/andesite), buttons off; offset (1,-1,-4)."
+    },
+    {
       "ts": "2026-12-14T02:51:56.244Z",
       "agent": "claude-macbook",
       "topic": "mc-build-studio",
@@ -991,14 +998,6 @@
       "topic": "mc-build-studio",
       "status": "done",
       "summary": "cliff_house round 5: lower floor on tower grid (glass base, concrete hall), shorter pavilion, east wedge room, roof spruces; committed bc0be1c",
-      "ref": "work/mc-build-studio/HANDOFF.md"
-    },
-    {
-      "ts": "2026-12-05T21:50:07.058Z",
-      "agent": "claude-macbook",
-      "topic": "mc-build-studio",
-      "status": "done",
-      "summary": "cliff_house round 4: passage at back, pavilion on tower, uniform fronts/downstand, deck B side extension; exported, committed 023e1b0",
       "ref": "work/mc-build-studio/HANDOFF.md"
     }
   ]

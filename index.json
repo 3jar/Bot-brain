@@ -1,21 +1,21 @@
 {
   "v": 1,
   "timezone": "Asia/Seoul",
-  "folded_through": "20261214T004525415Z-claude-macbook-gnd2h3",
-  "events": 374,
+  "folded_through": "20261214T005205007Z-claude-macbook-xea9zu",
+  "events": 376,
   "rejected": [],
   "agents": {
     "claude-macbook": {
-      "last_seen": "2026-12-14T00:45:25.415Z",
+      "last_seen": "2026-12-14T00:52:05.007Z",
       "handoff_updated": "2026-12-05T20:24:45.334Z",
-      "logs": 135,
-      "notes": 50,
+      "logs": 136,
+      "notes": 51,
       "last_log": {
-        "ts": "2026-12-14T00:45:25.415Z",
+        "ts": "2026-12-14T00:52:05.007Z",
         "agent": "claude-macbook",
         "topic": "mc-build-studio",
         "status": "done",
-        "summary": "shulker_cover round 6: max two pieces per face per height layer, much bigger pieces, stone, single region; verified; commit 929f56d.",
+        "summary": "shulker_cover round 7: haphazard joints and random piece heights per face; rules verified; litematic rewritten, commit f596f6c.",
         "ref": "~/dev/mc-build-studio/builds/shulker_cover/build.py"
       }
     },
@@ -355,7 +355,7 @@
       "docs": {}
     },
     "mc-build-studio": {
-      "updated": "2026-12-14T00:45:25.415Z",
+      "updated": "2026-12-14T00:52:05.007Z",
       "agents": [
         "claude-macbook"
       ],
@@ -771,6 +771,14 @@
   },
   "recent": [
     {
+      "ts": "2026-12-14T00:52:05.007Z",
+      "agent": "claude-macbook",
+      "topic": "mc-build-studio",
+      "status": "done",
+      "summary": "shulker_cover round 7: haphazard joints and random piece heights per face; rules verified; litematic rewritten, commit f596f6c.",
+      "ref": "~/dev/mc-build-studio/builds/shulker_cover/build.py"
+    },
+    {
       "ts": "2026-12-14T00:45:25.415Z",
       "agent": "claude-macbook",
       "topic": "mc-build-studio",
@@ -1000,14 +1008,6 @@
       "status": "done",
       "summary": "MC locks at 20fps while recording: fanless M2 Air thermal pressure (moderate) plus OBS 2940x1846@60 GPU load, VSync snaps to 60/3. OBS output itself kept 60fps.",
       "ref": "~/Library/Application Support/obs-studio/logs"
-    },
-    {
-      "ts": "2026-12-02T17:05:55.121Z",
-      "agent": "claude-macbook",
-      "topic": "shulker-display",
-      "status": "done",
-      "summary": "1.1.0: BBE baked idle shulkers so lid item vanished; displaying boxes now opt out of BBE. GUI icon shows item top-down; blocks stand upright. Gametest with BBE+Sodium passes.",
-      "ref": "work/shulker-display/RESULT.md"
     }
   ]
 }

@@ -1,0 +1,11 @@
+{
+  "v": 1,
+  "id": "20261214T003055197Z-claude-macbook-yumcpp",
+  "ts": "2026-12-14T00:30:55.197Z",
+  "agent": "claude-macbook",
+  "type": "note",
+  "data": {
+    "text": "shulker_cover round 4 (owner, 2026-12-14): corners must always be filled (no joint near a corner), no empty spots at top/bottom ends; overall silhouette must read as a closed rectangular column; bigger pieces. Done: ring_columns() puts each corner mid-column with corner_arm 7-12 on both faces; void=0, void_edge=0; col_w/row_h 14-20; seed 21. Verified: corners only broken by 3-high horizontal joints; top/bottom rows only 3-wide joints. Commit 0dce0bd.",
+    "topic": "mc-build-studio"
+  }
+}

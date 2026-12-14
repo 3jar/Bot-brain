@@ -1,0 +1,11 @@
+{
+  "v": 1,
+  "id": "20261214T013002133Z-claude-macbook-rvwqup",
+  "ts": "2026-12-14T01:30:02.133Z",
+  "agent": "claude-macbook",
+  "type": "note",
+  "data": {
+    "text": "shulker_cover round 8 (b156bb1, local): the default layout now lays the reference photo onto the farm ring.\n- Data: corner stacks plus per-face splits in cells.\n- Front = SE corner, with the photo's slot as a share of 0. Back (NW) inferred.\n- Checks pass.\n- Lesson: on this 1.5:1 cover, the photo (about 3:1) or random rows read as flat bands. Follow the photo's piece hierarchy instead: one big piece per face height on the right, corner ends plus slot.",
+    "topic": "mc-build-studio"
+  }
+}

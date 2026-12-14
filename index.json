@@ -1,21 +1,21 @@
 {
   "v": 1,
   "timezone": "Asia/Seoul",
-  "folded_through": "20261214T021730651Z-claude-macbook-53tbp1",
-  "events": 385,
+  "folded_through": "20261214T023205207Z-claude-macbook-xh9lzt",
+  "events": 386,
   "rejected": [],
   "agents": {
     "claude-macbook": {
-      "last_seen": "2026-12-14T02:17:30.651Z",
+      "last_seen": "2026-12-14T02:32:05.207Z",
       "handoff_updated": "2026-12-05T20:24:45.334Z",
-      "logs": 142,
+      "logs": 143,
       "notes": 53,
       "last_log": {
-        "ts": "2026-12-14T02:17:30.651Z",
+        "ts": "2026-12-14T02:32:05.207Z",
         "agent": "claude-macbook",
         "topic": "mc-build-studio",
         "status": "done",
-        "summary": "shulker_cover: white concrete numeral 1 inlaid top right of north face (NW corner, pad 2), 8 tall; written, committed 99a97b5."
+        "summary": "shulker_cover: ring hugs farm at 3 air (owner: shulkers can't reach), thickness 3, y -3..81, west slot z17..33 for transport; offset (-7,-3,-7)."
       }
     },
     "grok-bot": {
@@ -354,7 +354,7 @@
       "docs": {}
     },
     "mc-build-studio": {
-      "updated": "2026-12-14T02:17:30.651Z",
+      "updated": "2026-12-14T02:32:05.207Z",
       "agents": [
         "claude-macbook"
       ],
@@ -770,6 +770,13 @@
   },
   "recent": [
     {
+      "ts": "2026-12-14T02:32:05.207Z",
+      "agent": "claude-macbook",
+      "topic": "mc-build-studio",
+      "status": "done",
+      "summary": "shulker_cover: ring hugs farm at 3 air (owner: shulkers can't reach), thickness 3, y -3..81, west slot z17..33 for transport; offset (-7,-3,-7)."
+    },
+    {
       "ts": "2026-12-14T02:17:30.651Z",
       "agent": "claude-macbook",
       "topic": "mc-build-studio",
@@ -993,14 +1000,6 @@
       "topic": "mc-build-studio",
       "status": "done",
       "summary": "cliff_house r3: tower on wide platform with fold/downstand, walkway+passage; one .litematic with sub-regions (structure void); tuff only; 118 tests.",
-      "ref": "work/mc-build-studio/HANDOFF.md"
-    },
-    {
-      "ts": "2026-12-05T21:10:18.009Z",
-      "agent": "claude-macbook",
-      "topic": "mc-build-studio",
-      "status": "done",
-      "summary": "cliff_house v2: 1.5x scale, cross-slot square tower, one-block palettes (tuff/stone/concrete) with shading pass, planting overlay; 117 tests green.",
       "ref": "work/mc-build-studio/HANDOFF.md"
     }
   ]

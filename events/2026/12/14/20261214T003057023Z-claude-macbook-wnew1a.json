@@ -1,0 +1,13 @@
+{
+  "v": 1,
+  "id": "20261214T003057023Z-claude-macbook-wnew1a",
+  "ts": "2026-12-14T00:30:57.023Z",
+  "agent": "claude-macbook",
+  "type": "log",
+  "data": {
+    "topic": "mc-build-studio",
+    "status": "done",
+    "summary": "shulker_cover round 4: full corners, flush ends, no voids, bigger L/U/T pieces; verified joints only; litematic rewritten, commit 0dce0bd.",
+    "ref": "~/dev/mc-build-studio/builds/shulker_cover/build.py"
+  }
+}

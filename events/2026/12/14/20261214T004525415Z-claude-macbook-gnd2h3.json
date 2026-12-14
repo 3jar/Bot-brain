@@ -1,0 +1,13 @@
+{
+  "v": 1,
+  "id": "20261214T004525415Z-claude-macbook-gnd2h3",
+  "ts": "2026-12-14T00:45:25.415Z",
+  "agent": "claude-macbook",
+  "type": "log",
+  "data": {
+    "topic": "mc-build-studio",
+    "status": "done",
+    "summary": "shulker_cover round 6: max two pieces per face per height layer, much bigger pieces, stone, single region; verified; commit 929f56d.",
+    "ref": "~/dev/mc-build-studio/builds/shulker_cover/build.py"
+  }
+}

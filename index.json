@@ -1,21 +1,21 @@
 {
   "v": 1,
   "timezone": "Asia/Seoul",
-  "folded_through": "20261214T023205207Z-claude-macbook-xh9lzt",
-  "events": 386,
+  "folded_through": "20261214T025156244Z-claude-macbook-u4386v",
+  "events": 387,
   "rejected": [],
   "agents": {
     "claude-macbook": {
-      "last_seen": "2026-12-14T02:32:05.207Z",
+      "last_seen": "2026-12-14T02:51:56.244Z",
       "handoff_updated": "2026-12-05T20:24:45.334Z",
-      "logs": 143,
+      "logs": 144,
       "notes": 53,
       "last_log": {
-        "ts": "2026-12-14T02:32:05.207Z",
+        "ts": "2026-12-14T02:51:56.244Z",
         "agent": "claude-macbook",
         "topic": "mc-build-studio",
         "status": "done",
-        "summary": "shulker_cover: ring hugs farm at 3 air (owner: shulkers can't reach), thickness 3, y -3..81, west slot z17..33 for transport; offset (-7,-3,-7)."
+        "summary": "shulker_cover: 1 air from portal block, transport/slab lines dug round with 1 air (read from farm file); offset (0,-1,-5); committed bc49c1e."
       }
     },
     "grok-bot": {
@@ -354,7 +354,7 @@
       "docs": {}
     },
     "mc-build-studio": {
-      "updated": "2026-12-14T02:32:05.207Z",
+      "updated": "2026-12-14T02:51:56.244Z",
       "agents": [
         "claude-macbook"
       ],
@@ -770,6 +770,13 @@
   },
   "recent": [
     {
+      "ts": "2026-12-14T02:51:56.244Z",
+      "agent": "claude-macbook",
+      "topic": "mc-build-studio",
+      "status": "done",
+      "summary": "shulker_cover: 1 air from portal block, transport/slab lines dug round with 1 air (read from farm file); offset (0,-1,-5); committed bc49c1e."
+    },
+    {
       "ts": "2026-12-14T02:32:05.207Z",
       "agent": "claude-macbook",
       "topic": "mc-build-studio",
@@ -992,14 +999,6 @@
       "topic": "mc-build-studio",
       "status": "done",
       "summary": "cliff_house round 4: passage at back, pavilion on tower, uniform fronts/downstand, deck B side extension; exported, committed 023e1b0",
-      "ref": "work/mc-build-studio/HANDOFF.md"
-    },
-    {
-      "ts": "2026-12-05T21:31:57.874Z",
-      "agent": "claude-macbook",
-      "topic": "mc-build-studio",
-      "status": "done",
-      "summary": "cliff_house r3: tower on wide platform with fold/downstand, walkway+passage; one .litematic with sub-regions (structure void); tuff only; 118 tests.",
       "ref": "work/mc-build-studio/HANDOFF.md"
     }
   ]

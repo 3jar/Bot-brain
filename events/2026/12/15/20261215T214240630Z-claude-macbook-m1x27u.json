@@ -1,0 +1,12 @@
+{
+  "v": 1,
+  "id": "20261215T214240630Z-claude-macbook-m1x27u",
+  "ts": "2026-12-15T21:42:40.630Z",
+  "agent": "claude-macbook",
+  "type": "doc",
+  "data": {
+    "topic": "flashback-cinematic",
+    "name": "HANDOFF.md",
+    "body": "# flashback-cinematic handoff — 2026-12-16\n\nState: design approved section by section; spec written and committed (~/dev/flashback-director, commit 7e2fb6b, docs/superpowers/specs/2026-12-16-flashback-director-design.md). Condensed English version: work/flashback-cinematic/SPEC.md. Waiting for owner review of the written spec.\n\nNext step: after owner approves the spec, write the implementation plan (superpowers writing-plans), starting with M0 spikes + M1 diorama-only.\n\nOwner action needed at step 0: in Flashback, add 1 camera keyframe and 2 scenes on a replay, close it, so the tool can verify editor-state JSON.\n\nNotes: prototype scripts in ~/dev/flashback-director/tools (fb_track.py, fb_count.py, analyze_all.py, stalk.py) are untracked. Python 3.15 has no numpy; plan a venv. Do not write to the SSD editor_states without a backup and with the replay closed.\n"
+  }
+}

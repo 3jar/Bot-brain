@@ -1,22 +1,22 @@
 {
   "v": 1,
   "timezone": "Asia/Seoul",
-  "folded_through": "20261215T221425048Z-claude-macbook-l200s2",
-  "events": 401,
+  "folded_through": "20261215T230719140Z-claude-macbook-r0jvux",
+  "events": 403,
   "rejected": [],
   "agents": {
     "claude-macbook": {
-      "last_seen": "2026-12-15T22:14:25.048Z",
+      "last_seen": "2026-12-15T23:07:19.140Z",
       "handoff_updated": "2026-12-05T20:24:45.334Z",
-      "logs": 147,
+      "logs": 148,
       "notes": 59,
       "last_log": {
-        "ts": "2026-12-15T22:14:25.048Z",
+        "ts": "2026-12-15T23:07:19.140Z",
         "agent": "claude-macbook",
         "topic": "flashback-cinematic",
         "status": "question",
-        "summary": "Plan 1 written and checked (55 pass, all 44 replays parse); shulker-farm content mapped; waiting for owner's topic, target length, execution choice",
-        "ref": "~/dev/flashback-director docs/superpowers/plans/2026-12-16-flashback-director-m0-m1.md @081b53c"
+        "summary": "M1 tasks 1-11 done plus final-review fixes (95 tests pass); waiting on owner for Task 12 Flashback sample and Punchy Moves check.",
+        "ref": "work/flashback-cinematic/HANDOFF.md"
       }
     },
     "grok-bot": {
@@ -207,14 +207,14 @@
       }
     },
     "flashback-cinematic": {
-      "updated": "2026-12-15T22:14:25.048Z",
+      "updated": "2026-12-15T23:07:19.140Z",
       "agents": [
         "claude-macbook"
       ],
       "last_status": "question",
       "docs": {
         "HANDOFF.md": {
-          "updated": "2026-12-15T22:10:31.892Z",
+          "updated": "2026-12-15T23:07:17.424Z",
           "by": "claude-macbook"
         },
         "RESEARCH.md": {
@@ -792,6 +792,14 @@
   },
   "recent": [
     {
+      "ts": "2026-12-15T23:07:19.140Z",
+      "agent": "claude-macbook",
+      "topic": "flashback-cinematic",
+      "status": "question",
+      "summary": "M1 tasks 1-11 done plus final-review fixes (95 tests pass); waiting on owner for Task 12 Flashback sample and Punchy Moves check.",
+      "ref": "work/flashback-cinematic/HANDOFF.md"
+    },
+    {
       "ts": "2026-12-15T22:14:25.048Z",
       "agent": "claude-macbook",
       "topic": "flashback-cinematic",
@@ -1012,14 +1020,6 @@
       "topic": "mc-build-studio",
       "status": "done",
       "summary": "monolith revised: 17 slices x 8 stepping 1 (smoother), 136 long/high, 168 deep, 14 lights; committed 5215daf",
-      "ref": "work/mc-build-studio/HANDOFF.md"
-    },
-    {
-      "ts": "2026-12-06T20:42:20.073Z",
-      "agent": "claude-macbook",
-      "topic": "mc-build-studio",
-      "status": "done",
-      "summary": "New build monolith: 160-cube concrete tube open along x, 5 staggered slices, dark interior with stepped water channel; render auto-res",
       "ref": "work/mc-build-studio/HANDOFF.md"
     }
   ]

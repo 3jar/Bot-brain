@@ -1,41 +1,51 @@
-# HANDOFF: flashback-cinematic (2026-12-16)
+# HANDOFF: flashback-cinematic (2026-12-16, after M1 implementation)
 
 ## State
-- Repo: ~/dev/flashback-director, commit 6b846cd.
+- Repo: ~/dev/flashback-director, branch `m1-diorama`, HEAD 17efbec. Not merged, not pushed.
   - Spec: docs/superpowers/specs/2026-12-16-flashback-director-design.md. Section 17 is the first content.
-  - Plan 1 (M0+M1, diorama only, 14 tasks, full code): docs/superpowers/plans/2026-12-16-flashback-director-m0-m1.md. Includes a roadmap for plans 2-4.
-  - Content draft: content/shulker-farm.yaml.
-- Plan code check: all code blocks were extracted into /private/tmp/claude-501/s/199911937111/scratchpad/plancheck and run there: 55 passed, 3 skipped (the sample fixture does not exist yet). That scratch copy is disposable; it is not the implementation.
-- Nothing has been implemented in the repo yet. tools/ (prototypes) is still untracked; Task 1 commits it.
+  - Plan 1: docs/superpowers/plans/2026-12-16-flashback-director-m0-m1.md.
+- Plan 1 progress:
+  - Tasks 1-11 are implemented through subagent-driven development, with spec and quality reviews per batch.
+  - A final opus review found issues; all of its Important items are fixed in 17efbec.
+- Tests: 95 pass, with the SSD mounted (91 unit tests + 4 tests on real replays). There is also 1 slow test over all 44 replays, which passed earlier.
+- CLI: `.venv/bin/fbd info | check-state | diorama <zip> --start T --end T [--name D01] [--write]`.
+  - Without `--write` it is a dry run.
+  - `--write` backs up the editor file to `<uuid>.json.bak-*` first.
+  - It replaces only scenes whose name starts with "[fbd] <name> ".
+- Owner's video goal:
+  - Topic: making a giant shulker farm. Side farms are built first, and shulkers are brought over from the End.
+  - Length: about 30 minutes.
 
-## First content: shulker farm build video
-- Replays 2026-12-08T23_25_36 .. 2026-12-14T05_36_06: 18 files, 26 h 30 min.
-- Owner's order of events:
-  1. Sand duper
-  2. Glass smelting
-  3. Obsidian farm
-  4. Gathering materials
-  5. Breeder
-  6. Bringing shulkers from the End to the overworld breeder
-  7. Main farm build
-  8. Nether part
-- Places, estimated from movement data:
-  - Base: overworld (-324, -1020).
-  - Stronghold / sand duper: (636, 2028), y about 36.
-  - End spawn platform: around (100, 0).
-  - End outer island: (1044, 84).
-  - Farm site: overworld (0, -816), y 139-264.
-  - Nether part: on the nether roof at (-12, -108), y 212-252.
-- Recording order may differ from the owner's order: the breeder session (11T22) comes before the obsidian session (12T03). Ask the owner to confirm.
-- Implications of this content:
-  - Length fitting becomes mandatory.
-  - New `fbd timelapse` (fixed-camera site timelapse) goes into plan 2.
-  - Shulker POV goes into plan 3.
-  - The nether roof is allowed as diorama.
-  - Indoor stronghold shots use a manual fixed angle.
+## Facts verified this session
+- Replay file names are the time the recording ENDED.
+- Flashback 0.50 editor files (from bytecode):
+  - Flashback autosaves the open replay's editor file every 30 s and on close.
+  - If the file fails to load, Flashback DELETES `<uuid>.json`. Restore it from `.bak-*`.
+- Camera keyframe `position` is the feet position (eye - 1.62).
+- LINEAR and HOLD are the real enum names.
+- Scene keys are exactly: name, keyframeTracks, exportStartTicks, exportEndTicks, history.
+- Heightmap offset: on a real replay, feet - (column top + 1) is most often 0.
 
-## Next
-1. Owner picks Subagent-Driven or Inline execution of plan 1.
-2. Owner gives the TOPIC (not given yet) and the target video length.
-3. Owner corrects content/shulker-farm.yaml.
-4. Task 12 needs the owner, using practice replay 2026-12-16T02_52_56: add a camera keyframe, a FOV keyframe and, if available, Speed/Timelapse and Time of Day keyframes; add a second scene; close the replay.
+## M1 candidate segments
+All are dry-run clean after the fixes: sky exposure 100%, every shot OK, no 180-degree flips.
+
+| Content | Replay | Range | Note |
+|---|---|---|---|
+| End | 2026-12-12T03_31_22 | 1:14:30-1:17:30 | Recommended first, because farm-site heightmaps miss structures built later. |
+| Breeder | 2026-12-11T22_20_35 | 51:30-54:30 | |
+| Farm build | 2026-12-13T03_19_08 | 2:48:00-2:51:00 | |
+
+## Waiting on the owner
+1. Task 12, using practice replay 2026-12-16T02_52_56:
+   - Add 1 camera keyframe and 1 FOV keyframe; if available, also Speed/Timelapse and Time of Day keyframes.
+   - Add a second scene.
+   - Close the replay.
+   - Then run `fbd check-state <zip> --save-sample tests/fixtures/editor_state_sample.json` and write test_sample_format.py (Task 12 Step 3).
+2. Punchy! Moves check: does the recorded player get the animations in Flashback?
+   - punchy-moves-1.1-fabric-26.3.jar and the Fluid & Foolish pack are installed.
+3. Corrections to content/shulker-farm.yaml: the order of events, and what replay 11T03 is.
+
+## Next after Task 12
+1. Task 13/14: run `--write` on the chosen segment, only after the owner confirms the replay is closed.
+2. Render tests: tilt-shift strengths 64/256/1024, plus the optional Punchy! Moves check.
+3. Finish the branch with superpowers:finishing-a-development-branch.

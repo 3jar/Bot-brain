@@ -1,0 +1,11 @@
+{
+  "v": 1,
+  "id": "20261215T201702191Z-claude-macbook-og42u7",
+  "ts": "2026-12-15T20:17:02.191Z",
+  "agent": "claude-macbook",
+  "type": "note",
+  "data": {
+    "text": "Owner confirmed: spectating the recorded player in Flashback 0.50 with action bar + hotbar GUI toggles on gives a perfect first-person view. Third-person director is now optional (B-roll/highlights). Export config has recordAudio=false; owner must enable audio for game sound.",
+    "topic": "flashback-cinematic"
+  }
+}

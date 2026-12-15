@@ -1,0 +1,13 @@
+{
+  "v": 1,
+  "id": "20261215T221425048Z-claude-macbook-l200s2",
+  "ts": "2026-12-15T22:14:25.048Z",
+  "agent": "claude-macbook",
+  "type": "log",
+  "data": {
+    "topic": "flashback-cinematic",
+    "status": "question",
+    "summary": "Plan 1 written and checked (55 pass, all 44 replays parse); shulker-farm content mapped; waiting for owner's topic, target length, execution choice",
+    "ref": "~/dev/flashback-director docs/superpowers/plans/2026-12-16-flashback-director-m0-m1.md @081b53c"
+  }
+}

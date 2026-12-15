@@ -1,22 +1,22 @@
 {
   "v": 1,
   "timezone": "Asia/Seoul",
-  "folded_through": "20261215T221031892Z-claude-macbook-3hz48h",
-  "events": 400,
+  "folded_through": "20261215T221425048Z-claude-macbook-l200s2",
+  "events": 401,
   "rejected": [],
   "agents": {
     "claude-macbook": {
-      "last_seen": "2026-12-15T22:10:31.892Z",
+      "last_seen": "2026-12-15T22:14:25.048Z",
       "handoff_updated": "2026-12-05T20:24:45.334Z",
-      "logs": 146,
+      "logs": 147,
       "notes": 59,
       "last_log": {
-        "ts": "2026-12-15T19:06:58.247Z",
+        "ts": "2026-12-15T22:14:25.048Z",
         "agent": "claude-macbook",
         "topic": "flashback-cinematic",
         "status": "question",
-        "summary": "Researched Flashback auto third-person camera: replay parser works (1h in 5.5s), native first-person+GUI exists; owner to pick direction.",
-        "ref": "work/flashback-cinematic/RESEARCH.md"
+        "summary": "Plan 1 written and checked (55 pass, all 44 replays parse); shulker-farm content mapped; waiting for owner's topic, target length, execution choice",
+        "ref": "~/dev/flashback-director docs/superpowers/plans/2026-12-16-flashback-director-m0-m1.md @081b53c"
       }
     },
     "grok-bot": {
@@ -207,7 +207,7 @@
       }
     },
     "flashback-cinematic": {
-      "updated": "2026-12-15T22:10:31.892Z",
+      "updated": "2026-12-15T22:14:25.048Z",
       "agents": [
         "claude-macbook"
       ],
@@ -792,6 +792,14 @@
   },
   "recent": [
     {
+      "ts": "2026-12-15T22:14:25.048Z",
+      "agent": "claude-macbook",
+      "topic": "flashback-cinematic",
+      "status": "question",
+      "summary": "Plan 1 written and checked (55 pass, all 44 replays parse); shulker-farm content mapped; waiting for owner's topic, target length, execution choice",
+      "ref": "~/dev/flashback-director docs/superpowers/plans/2026-12-16-flashback-director-m0-m1.md @081b53c"
+    },
+    {
       "ts": "2026-12-15T19:06:58.247Z",
       "agent": "claude-macbook",
       "topic": "flashback-cinematic",
@@ -1012,14 +1020,6 @@
       "topic": "mc-build-studio",
       "status": "done",
       "summary": "New build monolith: 160-cube concrete tube open along x, 5 staggered slices, dark interior with stepped water channel; render auto-res",
-      "ref": "work/mc-build-studio/HANDOFF.md"
-    },
-    {
-      "ts": "2026-12-05T22:25:49.169Z",
-      "agent": "claude-macbook",
-      "topic": "mc-build-studio",
-      "status": "done",
-      "summary": "cliff_house round 6: free-standing glazed tower base on 2층 linked to shaft, fold corner only, 2층 west balcony shorter, 3층 west channel",
       "ref": "work/mc-build-studio/HANDOFF.md"
     }
   ]

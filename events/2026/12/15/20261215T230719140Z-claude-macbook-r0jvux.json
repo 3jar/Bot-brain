@@ -1,0 +1,13 @@
+{
+  "v": 1,
+  "id": "20261215T230719140Z-claude-macbook-r0jvux",
+  "ts": "2026-12-15T23:07:19.140Z",
+  "agent": "claude-macbook",
+  "type": "log",
+  "data": {
+    "topic": "flashback-cinematic",
+    "status": "question",
+    "summary": "M1 tasks 1-11 done plus final-review fixes (95 tests pass); waiting on owner for Task 12 Flashback sample and Punchy Moves check.",
+    "ref": "work/flashback-cinematic/HANDOFF.md"
+  }
+}

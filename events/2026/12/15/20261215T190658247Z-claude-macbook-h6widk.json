@@ -1,0 +1,13 @@
+{
+  "v": 1,
+  "id": "20261215T190658247Z-claude-macbook-h6widk",
+  "ts": "2026-12-15T19:06:58.247Z",
+  "agent": "claude-macbook",
+  "type": "log",
+  "data": {
+    "topic": "flashback-cinematic",
+    "status": "question",
+    "summary": "Researched Flashback auto third-person camera: replay parser works (1h in 5.5s), native first-person+GUI exists; owner to pick direction.",
+    "ref": "work/flashback-cinematic/RESEARCH.md"
+  }
+}

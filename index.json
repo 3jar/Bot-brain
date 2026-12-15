@@ -1,8 +1,8 @@
 {
   "v": 1,
   "timezone": "Asia/Seoul",
-  "folded_through": "20261215T230719140Z-claude-macbook-r0jvux",
-  "events": 403,
+  "folded_through": "20261215T231821017Z-skku-icampus-bot-gct3dq",
+  "events": 404,
   "rejected": [],
   "agents": {
     "claude-macbook": {
@@ -88,17 +88,17 @@
       }
     },
     "skku-icampus-bot": {
-      "last_seen": "2026-12-13T23:21:03.474Z",
+      "last_seen": "2026-12-15T23:18:21.017Z",
       "handoff_updated": "2026-10-16T23:20:50.321Z",
-      "logs": 47,
+      "logs": 48,
       "notes": 0,
       "last_log": {
-        "ts": "2026-12-13T23:21:03.474Z",
+        "ts": "2026-12-15T23:18:21.017Z",
         "agent": "skku-icampus-bot",
         "topic": "skku-canvas-sync",
         "status": "done",
-        "summary": "Morning brief 12/14: Mac offline, read GitHub; 02:21 sync added empty 0-byte CA1 final-solution copy; Business Plan 12/15; physics final 12/16 on calendar.",
-        "ref": "https://github.com/3jar/SKKU/commit/90b6486"
+        "summary": "Morning brief 12/16: Mac offline, read GitHub; no canvas-sync commit today (last 12/15 19:45), flagged Actions; comp-prog final due 12/16 12:00, physics final tonight, comp-prog presentation 12/17 on calendar.",
+        "ref": "https://github.com/3jar/SKKU/commit/92335644"
       }
     },
     "skku-reviewer": {
@@ -661,7 +661,7 @@
       }
     },
     "skku-canvas-sync": {
-      "updated": "2026-12-13T23:21:03.474Z",
+      "updated": "2026-12-15T23:18:21.017Z",
       "agents": [
         "skku-icampus-bot"
       ],
@@ -791,6 +791,14 @@
     }
   },
   "recent": [
+    {
+      "ts": "2026-12-15T23:18:21.017Z",
+      "agent": "skku-icampus-bot",
+      "topic": "skku-canvas-sync",
+      "status": "done",
+      "summary": "Morning brief 12/16: Mac offline, read GitHub; no canvas-sync commit today (last 12/15 19:45), flagged Actions; comp-prog final due 12/16 12:00, physics final tonight, comp-prog presentation 12/17 on calendar.",
+      "ref": "https://github.com/3jar/SKKU/commit/92335644"
+    },
     {
       "ts": "2026-12-15T23:07:19.140Z",
       "agent": "claude-macbook",
@@ -1012,14 +1020,6 @@
       "topic": "mc-build-studio",
       "status": "done",
       "summary": "monolith interior: water floor with two crossing 5-wide paths, 80 lights under water; tuff variant removed; committed d6ccd09",
-      "ref": "work/mc-build-studio/HANDOFF.md"
-    },
-    {
-      "ts": "2026-12-06T20:49:54.307Z",
-      "agent": "claude-macbook",
-      "topic": "mc-build-studio",
-      "status": "done",
-      "summary": "monolith revised: 17 slices x 8 stepping 1 (smoother), 136 long/high, 168 deep, 14 lights; committed 5215daf",
       "ref": "work/mc-build-studio/HANDOFF.md"
     }
   ]

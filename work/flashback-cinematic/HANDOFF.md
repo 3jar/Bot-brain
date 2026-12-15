@@ -1,9 +1,9 @@
 # flashback-cinematic handoff — 2026-12-16
 
-State: research done (work/flashback-cinematic/RESEARCH.md). Replay parser prototype at ~/dev/flashback-director/tools/fb_track.py (not a git repo yet). Nothing written to the owner's SSD.
+State: design approved section by section; spec written and committed (~/dev/flashback-director, commit 7e2fb6b, docs/superpowers/specs/2026-12-16-flashback-director-design.md). Condensed English version: work/flashback-cinematic/SPEC.md. Waiting for owner review of the written spec.
 
-Next step: owner picks a direction. Default: Phase 0 test exports by owner (first-person spectate 1 min; Track Entity HEAD baseline), then Phase 1 Python director writing CAMERA keyframes into editor_states/<uuid>.json for a 2-3 min surface segment.
+Next step: after owner approves the spec, write the implementation plan (superpowers writing-plans), starting with M0 spikes + M1 diorama-only.
 
-Before writing keyframes: have the owner add one camera keyframe in Flashback, close the replay, and read the saved JSON to confirm the format. Write editor state only while the replay is closed, and back up an existing file first.
+Owner action needed at step 0: in Flashback, add 1 camera keyframe and 2 scenes on a replay, close it, so the tool can verify editor-state JSON.
 
-Open questions: owner's preferred mix of first-person vs third-person; target length and resolution/fps of exports (Mac render time).
+Notes: prototype scripts in ~/dev/flashback-director/tools (fb_track.py, fb_count.py, analyze_all.py, stalk.py) are untracked. Python 3.15 has no numpy; plan a venv. Do not write to the SSD editor_states without a backup and with the replay closed.

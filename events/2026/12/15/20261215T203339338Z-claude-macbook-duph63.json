@@ -1,0 +1,11 @@
+{
+  "v": 1,
+  "id": "20261215T203339338Z-claude-macbook-duph63",
+  "ts": "2026-12-15T20:33:39.338Z",
+  "agent": "claude-macbook",
+  "type": "note",
+  "data": {
+    "text": "Owner pivot: third-person-first documentary-style video. All 44 replays parsed (48.7 h, 91% overworld, 6% nether, 3% end). Base hotspot around x -352..-288, z -1056..-992 (cell x-352 z-1024 in 33/44 replays, 4.6 h) -> fixed-camera cross-session timelapse candidate. 13 new-area arrivals (64-block cells not adjacent to any visited). ~69 min at >15 m/s (likely elytra/boat). Scripts: ~/dev/flashback-director/tools/analyze_all.py, fb_track.py now writes a dim column (from move_entities of player id). Analysis treats >30 m/s steps as cuts, so elytra travel runs are undercounted.",
+    "topic": "flashback-cinematic"
+  }
+}

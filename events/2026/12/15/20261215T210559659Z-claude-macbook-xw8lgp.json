@@ -1,0 +1,11 @@
+{
+  "v": 1,
+  "id": "20261215T210559659Z-claude-macbook-xw8lgp",
+  "ts": "2026-12-15T21:05:59.659Z",
+  "agent": "claude-macbook",
+  "type": "note",
+  "data": {
+    "text": "Toy filter = tilt-shift miniature. Options: (A) Euphoria Patches shader: WORLD_BLUR=2, WB_DOF_FOCUS=0 (centerDepthSmooth autofocus at screen center), WB_DOF_I strength (default 64), TILT_SHIFT (vertical gradient of focus plane) in program/composite3.glsl; fixed per export. (B) Flashback ExportSettings.depthMap renders the depth buffer (R32F, after level) instead of colour -> export colour + depth passes with the same keyframes and composite DoF with per-frame subject distance from replay data. (C) 2D band blur in editor. Miniature cues: high angle looking down, saturation, timelapse with moving subjects, sunny lighting (Held et al. 2010 TOG). Owner wants the full viewpoint plan before building; owner mob-POV interest high; 47 mob-faces-player candidates in 1 h replay (tools/stalk.py in scratchpad, not yet saved to ~/dev).",
+    "topic": "flashback-cinematic"
+  }
+}

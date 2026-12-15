@@ -1,0 +1,11 @@
+{
+  "v": 1,
+  "id": "20261215T211404849Z-claude-macbook-nsko54",
+  "ts": "2026-12-15T21:14:04.849Z",
+  "agent": "claude-macbook",
+  "type": "note",
+  "data": {
+    "text": "Owner decisions: main cam = diorama tracking (high, 45-60 deg down, near-fixed yaw, parallel follow, player centred). Principle (owner's words, paraphrased): every shot type has a purpose; where its conditions fail (e.g. diorama can't see the player underground/indoors) drop it boldly and use a method that fits — there, first-person becomes main with some documentary cuts. Default focus method: shader autofocus (player centred). Idea for Python-only visibility: chunk packets carry MOTION_BLOCKING heightmaps before section data -> 2.5D heightmap raycast camera->player, no block registry needed.",
+    "topic": "flashback-cinematic"
+  }
+}

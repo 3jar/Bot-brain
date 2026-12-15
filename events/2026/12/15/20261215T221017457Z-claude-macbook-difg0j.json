@@ -1,0 +1,11 @@
+{
+  "v": 1,
+  "id": "20261215T221017457Z-claude-macbook-difg0j",
+  "ts": "2026-12-15T22:10:17.457Z",
+  "agent": "claude-macbook",
+  "type": "note",
+  "data": {
+    "text": "Facts verified 2026-12-16:\n- Flashback replay file names are the time the recording ENDED (start = name - length). Only this reading has zero contradictions across all 44 replays; treating names as start times gives 8 overlaps.\n- level_chunk_cached refs carry no dimension. Tagging each ref with the dimension of the player's NEXT move_entities is correct: on portal-heavy 2026-12-12T03_31_22, 100 of 87,146 refs (0.11%) lie more than 40 chunks from the player in their tagged dimension.\n- The plan-1 code blocks were extracted from the plan doc and run in scratchpad/plancheck: 55 passed (including real-replay tests), 0 failed.\n- The heightmap is a snapshot taken when the chunk loads. Blocks placed later in the same session are not reflected until the chunk reloads.",
+    "topic": "flashback-cinematic"
+  }
+}

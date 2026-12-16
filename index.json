@@ -1,21 +1,21 @@
 {
   "v": 1,
   "timezone": "Asia/Seoul",
-  "folded_through": "20261216T225216931Z-claude-macbook-0d128j",
-  "events": 409,
+  "folded_through": "20261216T225423123Z-claude-macbook-664axg",
+  "events": 411,
   "rejected": [],
   "agents": {
     "claude-macbook": {
-      "last_seen": "2026-12-16T22:52:16.931Z",
+      "last_seen": "2026-12-16T22:54:23.123Z",
       "handoff_updated": "2026-12-05T20:24:45.334Z",
-      "logs": 149,
+      "logs": 150,
       "notes": 61,
       "last_log": {
-        "ts": "2026-12-16T22:05:52.414Z",
+        "ts": "2026-12-16T22:54:23.123Z",
         "agent": "claude-macbook",
         "topic": "flashback-cinematic",
-        "status": "question",
-        "summary": "1024 blur render checked: centred player sharp, no HUD, no extra render time; test mp4s deleted per owner rule; cut test and branch merge pending.",
+        "status": "done",
+        "summary": "M1 complete: cut and focus verified frame by frame, m1-diorama fast-forwarded into local main (e53e862, 109 tests pass), not pushed; M2 next.",
         "ref": "work/flashback-cinematic/HANDOFF.md"
       }
     },
@@ -207,14 +207,14 @@
       }
     },
     "flashback-cinematic": {
-      "updated": "2026-12-16T22:52:16.931Z",
+      "updated": "2026-12-16T22:54:23.123Z",
       "agents": [
         "claude-macbook"
       ],
-      "last_status": "question",
+      "last_status": "done",
       "docs": {
         "HANDOFF.md": {
-          "updated": "2026-12-16T22:05:46.630Z",
+          "updated": "2026-12-16T22:54:21.510Z",
           "by": "claude-macbook"
         },
         "RESEARCH.md": {
@@ -792,6 +792,14 @@
   },
   "recent": [
     {
+      "ts": "2026-12-16T22:54:23.123Z",
+      "agent": "claude-macbook",
+      "topic": "flashback-cinematic",
+      "status": "done",
+      "summary": "M1 complete: cut and focus verified frame by frame, m1-diorama fast-forwarded into local main (e53e862, 109 tests pass), not pushed; M2 next.",
+      "ref": "work/flashback-cinematic/HANDOFF.md"
+    },
+    {
       "ts": "2026-12-16T22:05:52.414Z",
       "agent": "claude-macbook",
       "topic": "flashback-cinematic",
@@ -1012,14 +1020,6 @@
       "topic": "mc-build-studio",
       "status": "done",
       "summary": "monolith round 5: glazed lower storey + stair skirt, straight paths, sea lanterns, wall lights under water; exported, committed 66cf781",
-      "ref": "work/mc-build-studio/HANDOFF.md"
-    },
-    {
-      "ts": "2026-12-06T21:15:57.653Z",
-      "agent": "claude-macbook",
-      "topic": "mc-build-studio",
-      "status": "done",
-      "summary": "monolith round 4: height 54, 34 slices of 4, 10-wide paths with grated light lines, per-slice wall washers; exported, committed 8f720d9",
       "ref": "work/mc-build-studio/HANDOFF.md"
     }
   ]

@@ -1,0 +1,11 @@
+{
+  "v": 1,
+  "id": "20261216T220517795Z-claude-macbook-mcvjha",
+  "ts": "2026-12-16T22:05:17.795Z",
+  "agent": "claude-macbook",
+  "type": "note",
+  "data": {
+    "text": "Owner standing rule (2026-12-17): local disk is small; delete test-render mp4s from the profile root as soon as they have been checked (frames extracted, findings written down). Check with lsof that nothing holds the file, then rm. Keep only small still frames in the session scratchpad. Never delete replays or anything on the SSD.\n\nRender C (D01, 1:15:20-1:15:30, World Blur = Depth of Field, strength 1024, focus Automatic, Tilt X 6, No GUI, nametags off): 10.25 s took 20 s, same as blur off (21 s), so 1024 costs nothing. HUD and nametag gone. Player within about 0.06 of centre horizontally, 0.15 vertically, as predicted. Player sharp, distant pillars and endermen blurred. The clip had no cut (shot 2 runs 1:14:59-1:15:33), so the HOLD cut and focus lag after a cut are still unchecked; next test clip 1:15:28-1:15:38 covers the 1:15:33 cut (yaw 180 to 315).",
+    "topic": "flashback-cinematic"
+  }
+}

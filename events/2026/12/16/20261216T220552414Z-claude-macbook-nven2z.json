@@ -1,0 +1,13 @@
+{
+  "v": 1,
+  "id": "20261216T220552414Z-claude-macbook-nven2z",
+  "ts": "2026-12-16T22:05:52.414Z",
+  "agent": "claude-macbook",
+  "type": "log",
+  "data": {
+    "topic": "flashback-cinematic",
+    "status": "question",
+    "summary": "1024 blur render checked: centred player sharp, no HUD, no extra render time; test mp4s deleted per owner rule; cut test and branch merge pending.",
+    "ref": "work/flashback-cinematic/HANDOFF.md"
+  }
+}

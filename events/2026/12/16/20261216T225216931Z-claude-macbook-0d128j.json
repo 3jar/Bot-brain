@@ -1,0 +1,11 @@
+{
+  "v": 1,
+  "id": "20261216T225216931Z-claude-macbook-0d128j",
+  "ts": "2026-12-16T22:52:16.931Z",
+  "agent": "claude-macbook",
+  "type": "note",
+  "data": {
+    "text": "Cut test (D01 1:15:28-1:15:38, 1:15:33 cut yaw 180->315), checked frame by frame:\n- The cut takes one frame, with no in-between frames. The player is sharp from the first frame after the cut (centre Laplacian variance 185 against a normal range of 174-264), so auto focus has no lag.\n- The HOLD tick freezes the camera for about 2 frames before the cut; this is invisible.\n- From the keyframes: the same-yaw cut at 1:16:05 moves the camera 0.07 blocks in one tick, against a median of 0.2 blocks per tick, so it does not look like a cut.\n- Other cuts jump 14-20 blocks.\n- Video deleted after the check. Scratchpad cleaned of old research CSVs (536 MB).\n\nM1 render checks are complete; next is to finish the branch.",
+    "topic": "flashback-cinematic"
+  }
+}

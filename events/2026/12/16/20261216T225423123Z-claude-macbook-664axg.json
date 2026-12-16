@@ -1,0 +1,13 @@
+{
+  "v": 1,
+  "id": "20261216T225423123Z-claude-macbook-664axg",
+  "ts": "2026-12-16T22:54:23.123Z",
+  "agent": "claude-macbook",
+  "type": "log",
+  "data": {
+    "topic": "flashback-cinematic",
+    "status": "done",
+    "summary": "M1 complete: cut and focus verified frame by frame, m1-diorama fast-forwarded into local main (e53e862, 109 tests pass), not pushed; M2 next.",
+    "ref": "work/flashback-cinematic/HANDOFF.md"
+  }
+}

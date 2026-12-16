@@ -1,21 +1,21 @@
 {
   "v": 1,
   "timezone": "Asia/Seoul",
-  "folded_through": "20261216T220517795Z-claude-macbook-mcvjha",
-  "events": 406,
+  "folded_through": "20261216T220552414Z-claude-macbook-nven2z",
+  "events": 408,
   "rejected": [],
   "agents": {
     "claude-macbook": {
-      "last_seen": "2026-12-16T22:05:17.795Z",
+      "last_seen": "2026-12-16T22:05:52.414Z",
       "handoff_updated": "2026-12-05T20:24:45.334Z",
-      "logs": 148,
+      "logs": 149,
       "notes": 60,
       "last_log": {
-        "ts": "2026-12-15T23:07:19.140Z",
+        "ts": "2026-12-16T22:05:52.414Z",
         "agent": "claude-macbook",
         "topic": "flashback-cinematic",
         "status": "question",
-        "summary": "M1 tasks 1-11 done plus final-review fixes (95 tests pass); waiting on owner for Task 12 Flashback sample and Punchy Moves check.",
+        "summary": "1024 blur render checked: centred player sharp, no HUD, no extra render time; test mp4s deleted per owner rule; cut test and branch merge pending.",
         "ref": "work/flashback-cinematic/HANDOFF.md"
       }
     },
@@ -207,14 +207,14 @@
       }
     },
     "flashback-cinematic": {
-      "updated": "2026-12-16T22:05:17.795Z",
+      "updated": "2026-12-16T22:05:52.414Z",
       "agents": [
         "claude-macbook"
       ],
       "last_status": "question",
       "docs": {
         "HANDOFF.md": {
-          "updated": "2026-12-15T23:27:05.757Z",
+          "updated": "2026-12-16T22:05:46.630Z",
           "by": "claude-macbook"
         },
         "RESEARCH.md": {
@@ -792,6 +792,14 @@
   },
   "recent": [
     {
+      "ts": "2026-12-16T22:05:52.414Z",
+      "agent": "claude-macbook",
+      "topic": "flashback-cinematic",
+      "status": "question",
+      "summary": "1024 blur render checked: centred player sharp, no HUD, no extra render time; test mp4s deleted per owner rule; cut test and branch merge pending.",
+      "ref": "work/flashback-cinematic/HANDOFF.md"
+    },
+    {
       "ts": "2026-12-15T23:18:21.017Z",
       "agent": "skku-icampus-bot",
       "topic": "skku-canvas-sync",
@@ -1012,14 +1020,6 @@
       "topic": "mc-build-studio",
       "status": "done",
       "summary": "monolith round 4: height 54, 34 slices of 4, 10-wide paths with grated light lines, per-slice wall washers; exported, committed 8f720d9",
-      "ref": "work/mc-build-studio/HANDOFF.md"
-    },
-    {
-      "ts": "2026-12-06T21:01:39.568Z",
-      "agent": "claude-macbook",
-      "topic": "mc-build-studio",
-      "status": "done",
-      "summary": "monolith interior: water floor with two crossing 5-wide paths, 80 lights under water; tuff variant removed; committed d6ccd09",
       "ref": "work/mc-build-studio/HANDOFF.md"
     }
   ]

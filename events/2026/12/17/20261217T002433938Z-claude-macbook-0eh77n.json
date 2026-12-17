@@ -1,0 +1,11 @@
+{
+  "v": 1,
+  "id": "20261217T002433938Z-claude-macbook-0eh77n",
+  "ts": "2026-12-17T00:24:33.938Z",
+  "agent": "claude-macbook",
+  "type": "note",
+  "data": {
+    "text": "2026-12-17 M2 done and merged to local main (849c9e7, 161 tests). Real renders checked by eye: diorama x4 exact lengths; first person OK when spectating (hotbar, open screens recorded); export length follows TIMELAPSE keyframes (T08 = 30.0 s) and TIME_OF_DAY 6000 holds noon. Findings: spectate ends when the recorded player changes dimension -> first-person clips starting on a dimension change now start 20 ticks later (build.first_person_start); Euphoria Patches runs DOF whenever TILT_SHIFT != 0 even with WORLD_BLUR off (blur off = World Blur off + Tilt X 0); rain greys a timelapse -> Flashback visuals weather override CLEAR; with No GUI off, MiniHUD info line and Jade tooltip show (owner: fine as is). Owner skipped rough.mp4 assembly check (\"I have my own idea\"), wants M3 next: skeleton fast, owner leads scenario and cut selection, details later while making the real video.",
+    "topic": "flashback-cinematic"
+  }
+}

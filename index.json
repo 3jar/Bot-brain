@@ -1,21 +1,21 @@
 {
   "v": 1,
   "timezone": "Asia/Seoul",
-  "folded_through": "20261217T002433938Z-claude-macbook-0eh77n",
-  "events": 413,
+  "folded_through": "20261217T003548842Z-claude-macbook-lwq78n",
+  "events": 415,
   "rejected": [],
   "agents": {
     "claude-macbook": {
-      "last_seen": "2026-12-17T00:24:33.938Z",
+      "last_seen": "2026-12-17T00:35:48.842Z",
       "handoff_updated": "2026-12-05T20:24:45.334Z",
-      "logs": 150,
+      "logs": 151,
       "notes": 63,
       "last_log": {
-        "ts": "2026-12-16T22:54:23.123Z",
+        "ts": "2026-12-17T00:35:48.842Z",
         "agent": "claude-macbook",
         "topic": "flashback-cinematic",
         "status": "done",
-        "summary": "M1 complete: cut and focus verified frame by frame, m1-diorama fast-forwarded into local main (e53e862, 109 tests pass), not pushed; M2 next.",
+        "summary": "M2 merged; M3 skeleton on branch m3 (timeline cache, fbd events, chapters and shot types in build.toml), 182 tests pass",
         "ref": "work/flashback-cinematic/HANDOFF.md"
       }
     },
@@ -207,14 +207,14 @@
       }
     },
     "flashback-cinematic": {
-      "updated": "2026-12-17T00:24:33.938Z",
+      "updated": "2026-12-17T00:35:48.842Z",
       "agents": [
         "claude-macbook"
       ],
       "last_status": "done",
       "docs": {
         "HANDOFF.md": {
-          "updated": "2026-12-16T22:54:21.510Z",
+          "updated": "2026-12-17T00:35:46.900Z",
           "by": "claude-macbook"
         },
         "RESEARCH.md": {
@@ -792,6 +792,14 @@
   },
   "recent": [
     {
+      "ts": "2026-12-17T00:35:48.842Z",
+      "agent": "claude-macbook",
+      "topic": "flashback-cinematic",
+      "status": "done",
+      "summary": "M2 merged; M3 skeleton on branch m3 (timeline cache, fbd events, chapters and shot types in build.toml), 182 tests pass",
+      "ref": "work/flashback-cinematic/HANDOFF.md"
+    },
+    {
       "ts": "2026-12-16T22:54:23.123Z",
       "agent": "claude-macbook",
       "topic": "flashback-cinematic",
@@ -1013,14 +1021,6 @@
       "status": "done",
       "summary": "Morning brief 12/7: Mac offline, GitHub; 02:47 physics ch28 PPT + bookclub wk15 lecture; overnight physics wk15 online; Calc final today; HW5 12/11; no new exams.",
       "ref": "https://github.com/3jar/SKKU/commit/bac1d2c5d94133af637c5de16f3dcd3ac75283dd"
-    },
-    {
-      "ts": "2026-12-06T21:35:13.318Z",
-      "agent": "claude-macbook",
-      "topic": "mc-build-studio",
-      "status": "done",
-      "summary": "monolith round 5: glazed lower storey + stair skirt, straight paths, sea lanterns, wall lights under water; exported, committed 66cf781",
-      "ref": "work/mc-build-studio/HANDOFF.md"
     }
   ]
 }

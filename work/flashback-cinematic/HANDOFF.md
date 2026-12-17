@@ -1,44 +1,19 @@
-# HANDOFF: flashback-cinematic (2026-12-17, M1 done and merged)
+# flashback-cinematic: handoff (2026-12-17)
+
+Repo: `~/dev/flashback-director` (local only, never push). Spec: `docs/superpowers/specs/2026-12-16-flashback-director-design.md` (section 18 = M3 skeleton).
 
 ## State
-- Repo: ~/dev/flashback-director, branch `main`, HEAD e53e862.
-  - `m1-diorama` was fast-forwarded into main and deleted.
-  - No remote; nothing has been pushed.
-  - 109 tests pass, plus 1 slow test deselected, with the SSD mounted.
-- M1 (diorama camera) is complete and verified in real renders.
-- Camera defaults (owner chose T03):
-  - distance 12/14.5/19/26 by speed, pitch 40;
-  - camera behind the direction of travel;
-  - cuts keep the same yaw or turn at least 90 degrees;
-  - yaws whose camera ends up inside blocks are rejected.
-- Centring: lead 0, smoothing 0.25 s horizontal and 0.5 s vertical, vertical lag 1 block. The player stays within 0.11 of the screen centre 95% of the time (max 0.15). The tilt-shift focus needs this, because it reads the centre pixel.
-- Safety:
-  - The tool refuses `--write` while lsof shows the replay zip open, because Flashback overwrites the editor file from memory.
-  - `--write --wait` waits for the replay to close.
-
-## Written to the SSD (backed up first)
-- End replay 2026-12-12T03_31_22 (uuid f32c4eb0...): scene "[fbd] D01 디오라마 1:14:30-1:17:30", 6 shots.
-  - Backups: .bak-20261216-123422 and .bak-20261216-234310.
-- Practice replay 2026-12-16T02_52_56: scenes T01, T02 and T03.
-
-## Render settings and findings (spec section 9)
-- Settings:
-  - World Blur = Depth of Field, strength 1024, focus Automatic, Tilt X 6.
-  - Export with No GUI ticked and Render Nametags off.
-  - The Camera Path overlay never shows in exports.
-- 1080p60 renders at about 2x real time. Blur strength does not change render time.
-- Cuts:
-  - A cut takes one frame, with no in-between frames.
-  - Auto focus is sharp from the first frame after a cut.
-  - The HOLD tick (about 2 frames of stillness before a cut) cannot be seen.
-  - A same-yaw cut is seamless: 0.07 blocks against a normal 0.2 blocks per tick.
-
-## Owner rules
-- Local disk is small. Delete each test-render mp4 from the profile root as soon as it is checked (check lsof first). Keep the scratchpad small as well.
-- Reply in Korean, with technical terms in English.
+- M1, M2 done and merged into local `main` (849c9e7).
+- M3 skeleton on branch `m3` (HEAD 953ad7b, 182 tests pass), not merged yet:
+  - `timeline_cache.py`: `cache/<uuid>.npz` in the repo (gitignored), keyed by zip size+mtime. 25 s extract -> 0.03 s. 18 shulker replays = 20 MB.
+  - `fbd events --from A --to B --out events.md`: dimension changes, teleports, long flights, stays (>5 min within 16 blocks). Real run: 18 replays, 268 events, `events.md` in repo root (gitignored). Refuses to write on the replays drive.
+  - `build.toml` chapters: `[[chapter]]` (title, target) + `[[chapter.part]]`; `shot` = auto | diorama | first | timelapse | fixed (camera = F3 XYZ, yaw/pitch = F3 Facing, optional timelapse_seconds, fov). Clips numbered per chapter (1D01, 2T01); kind S = fixed. Dry run prints chapter length vs target. Old top-level [[part]] files still work.
+- Owner direction (2026-12-17): owner leads scenario and cut selection; build the skeleton fast, fix details while making the real video. Owner skipped the rough.mp4 assembly check ("I have my own idea").
 
 ## Next
-- M2 (spec section 13): mode decision, scene splitting, first-person scenes, `assemble`, fixed-place timelapse `timelapse`.
-- M2 is done when one segment with first-person mixed in and one build timelapse come out as `rough.mp4`.
-- M2 needs its own plan; use superpowers:writing-plans.
-- Open question: what replay 11T03 contains.
+- Owner and I write the real shulker-farm scenario (`builds/<id>/build.toml`) from `events.md`, chapter order in spec 17.1.
+- Pending question to owner: delete `builds/m2/renders` (6 checked test renders, 444 MB)?
+- Later: length fitting, place names in events, shulker POV (needs entity decoding), assemble on real renders.
+
+## Rules (still in force)
+Replay zips read-only; write under /Volumes/SangHun only for approved editor-state writes after backup and lsof check, only `[fbd] ` scenes. Delete checked test renders right away (local disk is small). No `--write` or `--save-sample` by subagents. Commits end with the Co-Authored-By line.

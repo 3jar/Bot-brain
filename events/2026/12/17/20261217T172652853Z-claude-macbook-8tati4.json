@@ -1,0 +1,11 @@
+{
+  "v": 1,
+  "id": "20261217T172652853Z-claude-macbook-8tati4",
+  "ts": "2026-12-17T17:26:52.853Z",
+  "agent": "claude-macbook",
+  "type": "note",
+  "data": {
+    "text": "2026-12-18 M4 arrival scenes (spec 19.1) on local main, 198 tests: camera.plan_crane (crane up, per-tick pitch in CameraPath), events arrivals (Visited cells, history from replays before --from), shot = \"crane\" (kind C). Real index: 4 arrivals in the shulker range, 2 under the nether roof (index now says first person). builds/m4check has the 2 crane arrivals (12T03_31_22 20:38-20:50 end, 14T04_21_47 1:16:41-1:16:53); not written yet, waiting for owner OK. Cache is 33 MB (40 replays).",
+    "topic": "flashback-cinematic"
+  }
+}

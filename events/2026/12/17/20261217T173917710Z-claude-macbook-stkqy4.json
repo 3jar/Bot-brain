@@ -1,0 +1,12 @@
+{
+  "v": 1,
+  "id": "20261217T173917710Z-claude-macbook-stkqy4",
+  "ts": "2026-12-17T17:39:17.710Z",
+  "agent": "claude-macbook",
+  "type": "doc",
+  "data": {
+    "topic": "flashback-cinematic",
+    "name": "HANDOFF.md",
+    "body": "# flashback-cinematic: handoff (2026-12-18)\n\nRepo: `~/dev/flashback-director` (local only, never push), branch `main`, HEAD e9de136, 198 tests pass. Spec: `docs/superpowers/specs/2026-12-16-flashback-director-design.md` (12 = milestones, 18 = M3, 19 = M4).\n\n## State\n- M1, M2, M3 skeleton done. Fixed camera (`shot = \"fixed\"`, F3 XYZ straight into the keyframe) checked by owner in Flashback preview (`builds/m3check`).\n- M4 arrival scenes done (spec 19.1): `fbd events` finds arrivals (new place within 96 blocks, reached from far, 30 s stop; history from all replays before `--from`) and suggests a crane range; `shot = \"crane\"` (kind C) is a crane up. Owner checked both cranes in `builds/m4check` in Flashback preview. Nether-roof arrivals say first person instead.\n- Shulker range: 4 arrivals (2 crane, 2 nether roof). `events.md` in repo root regenerated (272 events). Cache 33 MB (40 replays).\n- `builds/shulker/build.toml` is only a draft; owner will write the scenario properly later.\n- Test scenes left in editor files: `[fbd] m3check` (12T11_19_11), `[fbd] m4check` (12T03_31_22, 14T04_21_47). Harmless.\n\n## Paused (owner 2026-12-18: \"later\")\n- M4 mob POV: findings in spec 19.2 (TRACK_ENTITY keyframe JSON keys, tickrate keyframe, game packet id 1 looks like AddEntity, move_entities has every entity). Next: decode id/UUID/type from packet 1, map type ids to names from the 26.3 jar.\n- M4 crisis (slow motion via tickrate keyframe, needs health decoding).\n\n## Not verified\n- `fbd assemble` on a full set of real renders. 12 of 17 shulker replays have no editor file yet.\n\n## Rules (still in force)\nReplay zips read-only; write under /Volumes/SangHun only for approved editor-state writes after backup and lsof check, only `[fbd] ` scenes. Delete checked test renders right away (local disk is small). No `--write` or `--save-sample` by subagents. Commits end with the Co-Authored-By line. Reply to owner in Korean.\n"
+  }
+}

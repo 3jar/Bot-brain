@@ -1,0 +1,11 @@
+{
+  "v": 1,
+  "id": "20261217T171525019Z-claude-macbook-3cw2as",
+  "ts": "2026-12-17T17:15:25.019Z",
+  "agent": "claude-macbook",
+  "type": "note",
+  "data": {
+    "text": "2026-12-18: m3 merged into main (81d3fa2), then builds/m3check (ac027c2) written to 2026-12-12T11_19_11 (backup .bak-20261218-013915). Owner checked 1S01 in the Flashback preview: fixed camera is right, so F3 XYZ goes straight into the camera keyframe position. Renders skipped (diorama and first person are the M2 code). Spec note 06bc5fb. The 4 `[fbd] m3check` scenes are still in that editor file.",
+    "topic": "flashback-cinematic"
+  }
+}

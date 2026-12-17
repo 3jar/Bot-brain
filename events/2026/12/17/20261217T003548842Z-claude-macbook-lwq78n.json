@@ -1,0 +1,13 @@
+{
+  "v": 1,
+  "id": "20261217T003548842Z-claude-macbook-lwq78n",
+  "ts": "2026-12-17T00:35:48.842Z",
+  "agent": "claude-macbook",
+  "type": "log",
+  "data": {
+    "topic": "flashback-cinematic",
+    "status": "done",
+    "summary": "M2 merged; M3 skeleton on branch m3 (timeline cache, fbd events, chapters and shot types in build.toml), 182 tests pass",
+    "ref": "work/flashback-cinematic/HANDOFF.md"
+  }
+}

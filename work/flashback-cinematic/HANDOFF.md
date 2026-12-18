@@ -1,20 +1,26 @@
-# flashback-cinematic: handoff (2026-12-18)
+# flashback-cinematic: handoff (2026-12-19)
 
-Repo: `~/dev/flashback-director` (local only, never push), branch `main`, HEAD e9de136, 198 tests pass. Spec: `docs/superpowers/specs/2026-12-16-flashback-director-design.md` (12 = milestones, 18 = M3, 19 = M4).
+## Where things live now (moved 2026-12-19, owner approved)
+- Editing root: `/Volumes/SangHun/Minecraft` (external SSD). Owner opens VSCode / Claude Code here from now on. Its `CLAUDE.md` holds the rules; skill `.claude/skills/flashback-shot/`.
+- Root git repo (local only, never push): tracks text only (CLAUDE.md, skills, `projects/*/{build.toml,sections.md,views.toml,script*.md}`). HEAD 61d6692.
+- Tool: `director/` (own git repo, moved from `~/dev/flashback-director`, which is deleted). venv `director/.venv` (python 3.15). HEAD 20a5e82, 227 tests pass. Spec: `director/docs/superpowers/specs/2026-12-16-flashback-director-design.md` (section 20 = root, shot, views, fcpxml).
+- Projects: `projects/shulker/` (build.toml: 8 chapters, 48 clips, 14:01 preview; sections.md: 기/승/전/결 sections with uniform HH:MM:SS ranges). Renders and rough cut land here, on the SSD.
+- `flashback/` unchanged (replays read-only, editor_states).
 
-## State
-- M1, M2, M3 skeleton done. Fixed camera (`shot = "fixed"`, F3 XYZ straight into the keyframe) checked by owner in Flashback preview (`builds/m3check`).
-- M4 arrival scenes done (spec 19.1): `fbd events` finds arrivals (new place within 96 blocks, reached from far, 30 s stop; history from all replays before `--from`) and suggests a crane range; `shot = "crane"` (kind C) is a crane up. Owner checked both cranes in `builds/m4check` in Flashback preview. Nether-roof arrivals say first person instead.
-- Shulker range: 4 arrivals (2 crane, 2 nether roof). `events.md` in repo root regenerated (272 events). Cache 33 MB (40 replays).
-- `builds/shulker/build.toml` is only a draft; owner will write the scenario properly later.
-- Test scenes left in editor files: `[fbd] m3check` (12T11_19_11), `[fbd] m4check` (12T03_31_22, 14T04_21_47). Harmless.
+## New this session
+- `fbd shot <project> <section ID> --view <view> [--start --end --seconds --tag] [--write [--wait]]`: one section (or `--replay` + times) as one view; scenes named `[fbd] <ID>.<view> ...`, same name replaced, other views kept. Built-in views 자동/디오라마/1인칭/크레인/타임랩스 (English names too).
+- `fbd view save <project> <replay>`: reads scenes named `저장: <name>` (or `save: <name>`) from the editor file (read only) into `views.toml` as fixed cameras (earliest camera keyframe; FOV default 90 = owner's game FOV). `fbd view list`.
+- `fbd fcpxml <build dir>`: order.json + renders -> `<build>.fcpxml` (FCPXML 1.10, chapter markers, notes as markers, gaps for missing renders). Validated against the DTD in the installed Final Cut Pro (Creator Studio). order.json now has `notes`.
 
-## Paused (owner 2026-12-18: "later")
-- M4 mob POV: findings in spec 19.2 (TRACK_ENTITY keyframe JSON keys, tickrate keyframe, game packet id 1 looks like AddEntity, move_entities has every entity). Next: decode id/UUID/type from packet 1, map type ids to names from the 26.3 jar.
-- M4 crisis (slow motion via tickrate keyframe, needs health decoding).
+## Standing approvals (owner "ㄱㄱ", 2026-12-19)
+- Write freely in the root's `director/`, `projects/`, `CLAUDE.md`, `.claude/`.
+- `fbd shot` `[fbd]` scene writes need no per-write approval (backup + replay closed). `fbd build --write` still needs approval naming the replays.
 
-## Not verified
-- `fbd assemble` on a full set of real renders. 12 of 17 shulker replays have no editor file yet.
+## Next
+- Owner tries `fbd shot` via the skill; nothing written to editor files yet with it.
+- Owner writes the narration script by section; Claude polishes the draft.
+- Later: fixed cameras for the stronghold portal room and a farm-wide view (via `저장:` scenes), redstone scene (base, first person) and AFK/results ranges from owner, events.md start-time bug, delete scratchpad npy dumps.
+- Paused: mob POV, crisis slow motion.
 
-## Rules (still in force)
-Replay zips read-only; write under /Volumes/SangHun only for approved editor-state writes after backup and lsof check, only `[fbd] ` scenes. Delete checked test renders right away (local disk is small). No `--write` or `--save-sample` by subagents. Commits end with the Co-Authored-By line. Reply to owner in Korean.
+## Rules
+Replays read-only. Delete checked test renders right away (local disk ~6.6 GB free). No `--write` / `--save-sample` by subagents. Commits end with the Co-Authored-By line; never push. Reply to owner in Korean. No other players' names in bot-brain; no server name or home path in commits.

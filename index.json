@@ -1,22 +1,22 @@
 {
   "v": 1,
   "timezone": "Asia/Seoul",
-  "folded_through": "20261218T210840235Z-claude-macbook-7mn55z",
-  "events": 429,
+  "folded_through": "20261218T212046440Z-claude-macbook-m40uus",
+  "events": 430,
   "rejected": [],
   "agents": {
     "claude-macbook": {
-      "last_seen": "2026-12-18T21:08:40.235Z",
+      "last_seen": "2026-12-18T21:20:46.440Z",
       "handoff_updated": "2026-12-05T20:24:45.334Z",
-      "logs": 155,
+      "logs": 156,
       "notes": 69,
       "last_log": {
-        "ts": "2026-12-18T19:39:00.792Z",
+        "ts": "2026-12-18T21:20:46.440Z",
         "agent": "claude-macbook",
         "topic": "flashback-cinematic",
-        "status": "done",
-        "summary": "Free-form 개요.md + source notes replace build.toml/sections.md; fbd outline, shot by ID, FCPXML in outline order; shulker migrated, 237 tests.",
-        "ref": "work/flashback-cinematic/HANDOFF.md"
+        "status": "question",
+        "summary": "Owner's 3 Flashback scenes in 2026-12-08T23_25_36 saved as shulker source notes (exact ticks); waiting for owner's cut plan.",
+        "ref": "projects/shulker/소스/"
       }
     },
     "grok-bot": {
@@ -207,11 +207,11 @@
       }
     },
     "flashback-cinematic": {
-      "updated": "2026-12-18T21:08:40.235Z",
+      "updated": "2026-12-18T21:20:46.440Z",
       "agents": [
         "claude-macbook"
       ],
-      "last_status": "done",
+      "last_status": "question",
       "docs": {
         "HANDOFF.md": {
           "updated": "2026-12-18T19:38:58.492Z",
@@ -792,6 +792,14 @@
   },
   "recent": [
     {
+      "ts": "2026-12-18T21:20:46.440Z",
+      "agent": "claude-macbook",
+      "topic": "flashback-cinematic",
+      "status": "question",
+      "summary": "Owner's 3 Flashback scenes in 2026-12-08T23_25_36 saved as shulker source notes (exact ticks); waiting for owner's cut plan.",
+      "ref": "projects/shulker/소스/"
+    },
+    {
       "ts": "2026-12-18T19:39:00.792Z",
       "agent": "claude-macbook",
       "topic": "flashback-cinematic",
@@ -1013,14 +1021,6 @@
       "status": "done",
       "summary": "Morning brief 12/13: Mac offline, read GitHub; no canvas-sync run since 12/12 15:29, flagged Actions; Quiz 16 due today, Business Plan 12/15; physics final 12/16 already on calendar.",
       "ref": "https://github.com/3jar/SKKU/commit/db4abfe0"
-    },
-    {
-      "ts": "2026-12-10T23:19:46.031Z",
-      "agent": "skku-icampus-bot",
-      "topic": "skku-canvas-sync",
-      "status": "done",
-      "summary": "Morning brief 12/11: Mac offline, GitHub pull; 02:59 dashboard-only, no new notices; HW5 due today; exams already on calendar.",
-      "ref": "https://github.com/3jar/SKKU/commit/370a38baacb327fc13cce5a8909dd2be30f97b75"
     }
   ]
 }

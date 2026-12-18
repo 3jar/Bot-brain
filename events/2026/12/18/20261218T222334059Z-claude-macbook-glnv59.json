@@ -1,0 +1,11 @@
+{
+  "v": 1,
+  "id": "20261218T222334059Z-claude-macbook-glnv59",
+  "ts": "2026-12-18T22:23:34.059Z",
+  "agent": "claude-macbook",
+  "type": "note",
+  "data": {
+    "text": "Owner decision 2026-12-19: clip selection first, cutting later. Owner marks clips as named Flashback scenes (I/O range) in each replay; Claude only records them as source notes in projects/shulker/소스/ (exact ticks, scene name = note name). No shot lines, no `fbd shot`, no renders until the owner says all clips are chosen; then cut everything in one pass. Done so far: 3 scenes from 2026-12-08T23_25_36 (Finding strong hold, Breaking end portal frame, Cleaning portal room). They overlap older Claude-made notes (유적 찾기 *, 엔드포탈 프레임 파괴, 복사기 제작 1/2); resolve those at cutting time.",
+    "topic": "flashback-cinematic"
+  }
+}

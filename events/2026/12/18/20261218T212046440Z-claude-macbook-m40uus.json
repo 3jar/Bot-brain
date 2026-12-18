@@ -1,0 +1,13 @@
+{
+  "v": 1,
+  "id": "20261218T212046440Z-claude-macbook-m40uus",
+  "ts": "2026-12-18T21:20:46.440Z",
+  "agent": "claude-macbook",
+  "type": "log",
+  "data": {
+    "topic": "flashback-cinematic",
+    "status": "question",
+    "summary": "Owner's 3 Flashback scenes in 2026-12-08T23_25_36 saved as shulker source notes (exact ticks); waiting for owner's cut plan.",
+    "ref": "projects/shulker/소스/"
+  }
+}

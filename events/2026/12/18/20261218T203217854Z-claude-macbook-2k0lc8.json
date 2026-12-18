@@ -1,0 +1,11 @@
+{
+  "v": 1,
+  "id": "20261218T203217854Z-claude-macbook-2k0lc8",
+  "ts": "2026-12-18T20:32:17.854Z",
+  "agent": "claude-macbook",
+  "type": "note",
+  "data": {
+    "text": "Flashback scrub crash (2026-12-19 diagnosis): 3 crash reports (12-17, 12-18, 12-19) are `IllegalStateException: Expected an AvatarRenderState for the local player` in Flashback mixin `LevelExtractor.extractPlayerState`; one on 12-16 is a ClassCastException with the Tweakeroo freecam CameraEntity in the same mixin. In all 4 the replay viewer sat exactly on a player (spectating). Before each crash the log shows a snapshot reload (team re-creation, voicechat disconnect). Not memory: 1.4 of 6 GB heap used, Apple M2. hs_err files are older (Sep–Nov). Flashback 0.50.0 is the latest for 26.3 (Modrinth). Advice given: stop spectating before fast scrubbing; no Tweakeroo freecam in replays; if it persists, try disabling Entity Culling for replays.",
+    "topic": "flashback-cinematic"
+  }
+}

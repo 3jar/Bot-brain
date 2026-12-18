@@ -1,0 +1,13 @@
+{
+  "v": 1,
+  "id": "20261218T045458904Z-claude-macbook-03gam6",
+  "ts": "2026-12-18T04:54:58.904Z",
+  "agent": "claude-macbook",
+  "type": "log",
+  "data": {
+    "topic": "flashback-cinematic",
+    "status": "question",
+    "summary": "Shulker cut list built from owner's scenes via entity records; waiting on fixed-camera coords and AFK/result scenes.",
+    "ref": "builds/shulker/build.toml @ ff45e24"
+  }
+}

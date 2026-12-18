@@ -1,0 +1,11 @@
+{
+  "v": 1,
+  "id": "20261218T210840235Z-claude-macbook-7mn55z",
+  "ts": "2026-12-18T21:08:40.235Z",
+  "agent": "claude-macbook",
+  "type": "note",
+  "data": {
+    "text": "Replay exit hang (2026-12-19 06:05): game stuck on \"Saving worlds\" after leaving a replay. Thread dump: Render thread waits in IntegratedServer.halt (executeBlocking join); no Server thread exists anymore. Last log line each time: `[FastQuit] \"Replay\" was not registered in currently saving worlds!`. Same hang ended log 2026-12-19-1 at 05:04. FastQuit 3.1.5 is built for mc26.2 and runs on 26.3. Editor file had already saved the scenes before exit (Flashback writes it while editing), so force-quit loses nothing. Suggested: disable FastQuit; asked the owner before touching mods.",
+    "topic": "flashback-cinematic"
+  }
+}

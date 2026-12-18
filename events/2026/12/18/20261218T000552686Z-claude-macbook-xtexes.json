@@ -1,0 +1,12 @@
+{
+  "v": 1,
+  "id": "20261218T000552686Z-claude-macbook-xtexes",
+  "ts": "2026-12-18T00:05:52.686Z",
+  "agent": "claude-macbook",
+  "type": "log",
+  "data": {
+    "topic": "mc-resourcepacks",
+    "status": "done",
+    "summary": "Brighter Concrete not showing: Redstone Tweaks outlines.concrete (Respackopts) redirects concrete models to block/concrete/*; told owner to turn it off."
+  }
+}

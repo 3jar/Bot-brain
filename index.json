@@ -1,15 +1,15 @@
 {
   "v": 1,
   "timezone": "Asia/Seoul",
-  "folded_through": "20261218T222334059Z-claude-macbook-glnv59",
-  "events": 431,
+  "folded_through": "20261218T223623960Z-claude-macbook-g8vjhc",
+  "events": 432,
   "rejected": [],
   "agents": {
     "claude-macbook": {
-      "last_seen": "2026-12-18T22:23:34.059Z",
+      "last_seen": "2026-12-18T22:36:23.960Z",
       "handoff_updated": "2026-12-05T20:24:45.334Z",
       "logs": 156,
-      "notes": 70,
+      "notes": 71,
       "last_log": {
         "ts": "2026-12-18T21:20:46.440Z",
         "agent": "claude-macbook",
@@ -207,7 +207,7 @@
       }
     },
     "flashback-cinematic": {
-      "updated": "2026-12-18T22:23:34.059Z",
+      "updated": "2026-12-18T22:36:23.960Z",
       "agents": [
         "claude-macbook"
       ],

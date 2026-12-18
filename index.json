@@ -1,22 +1,21 @@
 {
   "v": 1,
   "timezone": "Asia/Seoul",
-  "folded_through": "20261217T173917710Z-claude-macbook-stkqy4",
-  "events": 419,
+  "folded_through": "20261218T000552686Z-claude-macbook-xtexes",
+  "events": 420,
   "rejected": [],
   "agents": {
     "claude-macbook": {
-      "last_seen": "2026-12-17T17:39:17.710Z",
+      "last_seen": "2026-12-18T00:05:52.686Z",
       "handoff_updated": "2026-12-05T20:24:45.334Z",
-      "logs": 151,
+      "logs": 152,
       "notes": 65,
       "last_log": {
-        "ts": "2026-12-17T00:35:48.842Z",
+        "ts": "2026-12-18T00:05:52.686Z",
         "agent": "claude-macbook",
-        "topic": "flashback-cinematic",
+        "topic": "mc-resourcepacks",
         "status": "done",
-        "summary": "M2 merged; M3 skeleton on branch m3 (timeline cache, fbd events, chapters and shot types in build.toml), 182 tests pass",
-        "ref": "work/flashback-cinematic/HANDOFF.md"
+        "summary": "Brighter Concrete not showing: Redstone Tweaks outlines.concrete (Respackopts) redirects concrete models to block/concrete/*; told owner to turn it off."
       }
     },
     "grok-bot": {
@@ -495,11 +494,11 @@
       "docs": {}
     },
     "mc-resourcepacks": {
-      "updated": "2026-11-19T02:31:05.781Z",
+      "updated": "2026-12-18T00:05:52.686Z",
       "agents": [
         "claude-macbook"
       ],
-      "last_status": "question",
+      "last_status": "done",
       "docs": {}
     },
     "mc-schematics": {
@@ -792,6 +791,13 @@
   },
   "recent": [
     {
+      "ts": "2026-12-18T00:05:52.686Z",
+      "agent": "claude-macbook",
+      "topic": "mc-resourcepacks",
+      "status": "done",
+      "summary": "Brighter Concrete not showing: Redstone Tweaks outlines.concrete (Respackopts) redirects concrete models to block/concrete/*; told owner to turn it off."
+    },
+    {
       "ts": "2026-12-17T00:35:48.842Z",
       "agent": "claude-macbook",
       "topic": "flashback-cinematic",
@@ -1013,14 +1019,6 @@
       "status": "done",
       "summary": "Morning brief 12/8: Mac offline, GitHub; 07:44 dashboard-only; overnight bookclub wk15 due 12/10 + prog final-project schedule; HW5 12/11; no new exams.",
       "ref": "https://github.com/3jar/SKKU/commit/ad0db4822002bdbfafeac1d2ff226e4af1117ff7"
-    },
-    {
-      "ts": "2026-12-06T23:25:40.193Z",
-      "agent": "skku-icampus-bot",
-      "topic": "skku-canvas-sync",
-      "status": "done",
-      "summary": "Morning brief 12/7: Mac offline, GitHub; 02:47 physics ch28 PPT + bookclub wk15 lecture; overnight physics wk15 online; Calc final today; HW5 12/11; no new exams.",
-      "ref": "https://github.com/3jar/SKKU/commit/bac1d2c5d94133af637c5de16f3dcd3ac75283dd"
     }
   ]
 }

@@ -1,0 +1,11 @@
+{
+  "v": 1,
+  "id": "20261218T195827838Z-claude-macbook-gp0409",
+  "ts": "2026-12-18T19:58:27.838Z",
+  "agent": "claude-macbook",
+  "type": "note",
+  "data": {
+    "text": "2026-12-19 server resource pack: replays hold only the ResourcePackPush packet, so Flashback re-applied the server pack (hash cdcd2773…, 5.8 MB, format 97; all replays 12-05..12-16 use it) and reloaded all resources on every open. Owner approved: pack copied to the game profile's resourcepacks/\"서버 팩 (고정).zip\" (owner enables it once in the menu); per-replay switch replayVisuals.disableServerResourcePack set true in 9 editor files via new `fbd server-pack off` (2026-12-08T20_29_22 skipped: open in Flashback at the time). Every fbd scene write now also sets the switch (director 29b29d2, spec 22). If the server updates its pack, replace the local copy. Flashback keys (owner config): Mark In = I, Mark Out = O. Pending owner answer: import \"소스: <name>\" scenes (I/O range) into source notes.",
+    "topic": "flashback-cinematic"
+  }
+}

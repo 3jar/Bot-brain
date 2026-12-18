@@ -1,21 +1,22 @@
 {
   "v": 1,
   "timezone": "Asia/Seoul",
-  "folded_through": "20261218T000552686Z-claude-macbook-xtexes",
-  "events": 420,
+  "folded_through": "20261218T045458904Z-claude-macbook-03gam6",
+  "events": 422,
   "rejected": [],
   "agents": {
     "claude-macbook": {
-      "last_seen": "2026-12-18T00:05:52.686Z",
+      "last_seen": "2026-12-18T04:54:58.904Z",
       "handoff_updated": "2026-12-05T20:24:45.334Z",
-      "logs": 152,
-      "notes": 65,
+      "logs": 153,
+      "notes": 66,
       "last_log": {
-        "ts": "2026-12-18T00:05:52.686Z",
+        "ts": "2026-12-18T04:54:58.904Z",
         "agent": "claude-macbook",
-        "topic": "mc-resourcepacks",
-        "status": "done",
-        "summary": "Brighter Concrete not showing: Redstone Tweaks outlines.concrete (Respackopts) redirects concrete models to block/concrete/*; told owner to turn it off."
+        "topic": "flashback-cinematic",
+        "status": "question",
+        "summary": "Shulker cut list built from owner's scenes via entity records; waiting on fixed-camera coords and AFK/result scenes.",
+        "ref": "builds/shulker/build.toml @ ff45e24"
       }
     },
     "grok-bot": {
@@ -206,11 +207,11 @@
       }
     },
     "flashback-cinematic": {
-      "updated": "2026-12-17T17:39:17.710Z",
+      "updated": "2026-12-18T04:54:58.904Z",
       "agents": [
         "claude-macbook"
       ],
-      "last_status": "done",
+      "last_status": "question",
       "docs": {
         "HANDOFF.md": {
           "updated": "2026-12-17T17:39:17.710Z",
@@ -791,6 +792,14 @@
   },
   "recent": [
     {
+      "ts": "2026-12-18T04:54:58.904Z",
+      "agent": "claude-macbook",
+      "topic": "flashback-cinematic",
+      "status": "question",
+      "summary": "Shulker cut list built from owner's scenes via entity records; waiting on fixed-camera coords and AFK/result scenes.",
+      "ref": "builds/shulker/build.toml @ ff45e24"
+    },
+    {
       "ts": "2026-12-18T00:05:52.686Z",
       "agent": "claude-macbook",
       "topic": "mc-resourcepacks",
@@ -1011,14 +1020,6 @@
       "topic": "litematica-material-hud",
       "status": "done",
       "summary": "Explained Litematica Material HUD 1.0.49 features to owner; found default hotkey clashes on Y, U, PgUp/PgDn, Ctrl+B; no changes made."
-    },
-    {
-      "ts": "2026-12-07T23:27:50.767Z",
-      "agent": "skku-icampus-bot",
-      "topic": "skku-canvas-sync",
-      "status": "done",
-      "summary": "Morning brief 12/8: Mac offline, GitHub; 07:44 dashboard-only; overnight bookclub wk15 due 12/10 + prog final-project schedule; HW5 12/11; no new exams.",
-      "ref": "https://github.com/3jar/SKKU/commit/ad0db4822002bdbfafeac1d2ff226e4af1117ff7"
     }
   ]
 }

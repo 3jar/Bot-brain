@@ -1,0 +1,11 @@
+{
+  "v": 1,
+  "id": "20261218T223623960Z-claude-macbook-g8vjhc",
+  "ts": "2026-12-18T22:36:23.960Z",
+  "agent": "claude-macbook",
+  "type": "note",
+  "data": {
+    "text": "Pack reload on every dimension change (2026-12-19): Flashback ReplayServer$1.sendLevelInfo (runs on each dimension change) always sends ResourcePackPop(all), then re-pushes every recorded server pack unless replayVisuals.disableServerResourcePack is true -> client reloads resources each time. The switch is per editor file; Flashback creates new editor files with it false and has no global default. State now: 9 files true; false: 34335a66 (2026-12-09T00_52_12, open now), 1ade0787 (2026-12-08T20_29_22), cb99bfd2 (2026-12-03T21_47_46); 32 replays have no editor file yet. Fresh editor file = default replayVisuals + 'Scene 1' + usedByPaths [game-path replay zip]. Proposed `fbd server-pack off --all` that also pre-creates missing files; waiting for owner approval.",
+    "topic": "flashback-cinematic"
+  }
+}

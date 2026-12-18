@@ -1,0 +1,13 @@
+{
+  "v": 1,
+  "id": "20261218T184622660Z-claude-macbook-dj5a4d",
+  "ts": "2026-12-18T18:46:22.660Z",
+  "agent": "claude-macbook",
+  "type": "log",
+  "data": {
+    "topic": "flashback-cinematic",
+    "status": "done",
+    "summary": "Moved tool to SSD editing root /Volumes/SangHun/Minecraft; added fbd shot, fbd view save/list, fbd fcpxml and the flashback-shot skill; 227 tests pass.",
+    "ref": "work/flashback-cinematic/HANDOFF.md"
+  }
+}

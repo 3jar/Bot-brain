@@ -1,0 +1,13 @@
+{
+  "v": 1,
+  "id": "20261218T193900792Z-claude-macbook-uusnzq",
+  "ts": "2026-12-18T19:39:00.792Z",
+  "agent": "claude-macbook",
+  "type": "log",
+  "data": {
+    "topic": "flashback-cinematic",
+    "status": "done",
+    "summary": "Free-form 개요.md + source notes replace build.toml/sections.md; fbd outline, shot by ID, FCPXML in outline order; shulker migrated, 237 tests.",
+    "ref": "work/flashback-cinematic/HANDOFF.md"
+  }
+}

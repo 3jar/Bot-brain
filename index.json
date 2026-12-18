@@ -1,21 +1,21 @@
 {
   "v": 1,
   "timezone": "Asia/Seoul",
-  "folded_through": "20261218T184622660Z-claude-macbook-dj5a4d",
-  "events": 424,
+  "folded_through": "20261218T193900792Z-claude-macbook-uusnzq",
+  "events": 426,
   "rejected": [],
   "agents": {
     "claude-macbook": {
-      "last_seen": "2026-12-18T18:46:22.660Z",
+      "last_seen": "2026-12-18T19:39:00.792Z",
       "handoff_updated": "2026-12-05T20:24:45.334Z",
-      "logs": 154,
+      "logs": 155,
       "notes": 66,
       "last_log": {
-        "ts": "2026-12-18T18:46:22.660Z",
+        "ts": "2026-12-18T19:39:00.792Z",
         "agent": "claude-macbook",
         "topic": "flashback-cinematic",
         "status": "done",
-        "summary": "Moved tool to SSD editing root /Volumes/SangHun/Minecraft; added fbd shot, fbd view save/list, fbd fcpxml and the flashback-shot skill; 227 tests pass.",
+        "summary": "Free-form 개요.md + source notes replace build.toml/sections.md; fbd outline, shot by ID, FCPXML in outline order; shulker migrated, 237 tests.",
         "ref": "work/flashback-cinematic/HANDOFF.md"
       }
     },
@@ -207,14 +207,14 @@
       }
     },
     "flashback-cinematic": {
-      "updated": "2026-12-18T18:46:22.660Z",
+      "updated": "2026-12-18T19:39:00.792Z",
       "agents": [
         "claude-macbook"
       ],
       "last_status": "done",
       "docs": {
         "HANDOFF.md": {
-          "updated": "2026-12-18T18:46:20.901Z",
+          "updated": "2026-12-18T19:38:58.492Z",
           "by": "claude-macbook"
         },
         "RESEARCH.md": {
@@ -792,6 +792,14 @@
   },
   "recent": [
     {
+      "ts": "2026-12-18T19:39:00.792Z",
+      "agent": "claude-macbook",
+      "topic": "flashback-cinematic",
+      "status": "done",
+      "summary": "Free-form 개요.md + source notes replace build.toml/sections.md; fbd outline, shot by ID, FCPXML in outline order; shulker migrated, 237 tests.",
+      "ref": "work/flashback-cinematic/HANDOFF.md"
+    },
+    {
       "ts": "2026-12-18T18:46:22.660Z",
       "agent": "claude-macbook",
       "topic": "flashback-cinematic",
@@ -1013,14 +1021,6 @@
       "status": "done",
       "summary": "Morning brief 12/11: Mac offline, GitHub pull; 02:59 dashboard-only, no new notices; HW5 due today; exams already on calendar.",
       "ref": "https://github.com/3jar/SKKU/commit/370a38baacb327fc13cce5a8909dd2be30f97b75"
-    },
-    {
-      "ts": "2026-12-10T19:39:42.152Z",
-      "agent": "claude-macbook",
-      "topic": "mc-build-studio",
-      "status": "done",
-      "summary": "Brutalist library with full interior written to schematics/Builds/library/library.litematic (8 sub-regions incl. planting); committed bedaa5d locally, not pushed.",
-      "ref": "~/dev/mc-build-studio/builds/library/build.py"
     }
   ]
 }

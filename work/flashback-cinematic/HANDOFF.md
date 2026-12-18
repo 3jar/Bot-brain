@@ -1,26 +1,26 @@
-# flashback-cinematic: handoff (2026-12-19)
+# flashback-cinematic: handoff (2026-12-19, later)
 
-## Where things live now (moved 2026-12-19, owner approved)
-- Editing root: `/Volumes/SangHun/Minecraft` (external SSD). Owner opens VSCode / Claude Code here from now on. Its `CLAUDE.md` holds the rules; skill `.claude/skills/flashback-shot/`.
-- Root git repo (local only, never push): tracks text only (CLAUDE.md, skills, `projects/*/{build.toml,sections.md,views.toml,script*.md}`). HEAD 61d6692.
-- Tool: `director/` (own git repo, moved from `~/dev/flashback-director`, which is deleted). venv `director/.venv` (python 3.15). HEAD 20a5e82, 227 tests pass. Spec: `director/docs/superpowers/specs/2026-12-16-flashback-director-design.md` (section 20 = root, shot, views, fcpxml).
-- Projects: `projects/shulker/` (build.toml: 8 chapters, 48 clips, 14:01 preview; sections.md: 기/승/전/결 sections with uniform HH:MM:SS ranges). Renders and rough cut land here, on the SSD.
-- `flashback/` unchanged (replays read-only, editor_states).
+## Where things live
+- Editing root `/Volumes/SangHun/Minecraft` (SSD); owner opens VSCode / Claude Code here. Rules in its `CLAUDE.md`, skill `.claude/skills/flashback-shot/`. Root git (local, never push) tracks text only; HEAD dcddde7.
+- Tool `director/` (own repo, venv `.venv`, python 3.15); HEAD after 4c10f21, 237 tests pass. Spec section 21 = outline and source notes.
+- `flashback/` unchanged (replays read-only).
 
-## New this session
-- `fbd shot <project> <section ID> --view <view> [--start --end --seconds --tag] [--write [--wait]]`: one section (or `--replay` + times) as one view; scenes named `[fbd] <ID>.<view> ...`, same name replaced, other views kept. Built-in views 자동/디오라마/1인칭/크레인/타임랩스 (English names too).
-- `fbd view save <project> <replay>`: reads scenes named `저장: <name>` (or `save: <name>`) from the editor file (read only) into `views.toml` as fixed cameras (earliest camera keyframe; FOV default 90 = owner's game FOV). `fbd view list`.
-- `fbd fcpxml <build dir>`: order.json + renders -> `<build>.fcpxml` (FCPXML 1.10, chapter markers, notes as markers, gaps for missing renders). Validated against the DTD in the installed Final Cut Pro (Creator Studio). order.json now has `notes`.
+## Workflow now (owner decisions 2026-12-19)
+- Not script-first: the tool cuts clips, Final Cut Pro edits. Free form: do not impose 기승전결 or chapter structure the owner did not ask for.
+- `projects/<name>/개요.md` is free text; the tool reads only headings (FCP chapter markers), `> ` lines (narration markers) and shot lines `- [[source]] <view> [range] [N초] [memo] ^sNN`.
+- `projects/<name>/소스/<name>.md` notes: frontmatter `녹화본`, `구간`.
+- Only the `[[name]]` link notation is borrowed from Obsidian; Obsidian itself is NOT used.
+- Commands: `fbd outline` (assign IDs, state per shot), `fbd shot <proj> s05 … | --all [--write]`, quick shot `fbd shot <proj> "<source>" --view …`, `fbd view save/list`, `fbd fcpxml <proj>` (outline order, gaps for missing renders; validated against FCP's FCPXML 1.10 DTD).
+- Shulker migrated: 52 source notes, 37 shot lines s01–s37 (same plan as old build: 48 clips, 14:01). `build.toml`, `sections.md` retired (in root git history).
 
-## Standing approvals (owner "ㄱㄱ", 2026-12-19)
-- Write freely in the root's `director/`, `projects/`, `CLAUDE.md`, `.claude/`.
-- `fbd shot` `[fbd]` scene writes need no per-write approval (backup + replay closed). `fbd build --write` still needs approval naming the replays.
+## Standing approvals
+Write freely in root `director/`, `projects/`, `CLAUDE.md`, `.claude/`. `fbd shot` `[fbd]` scene writes need no per-write approval (backup + replay closed). `fbd build --write` needs approval.
 
 ## Next
-- Owner tries `fbd shot` via the skill; nothing written to editor files yet with it.
-- Owner writes the narration script by section; Claude polishes the draft.
-- Later: fixed cameras for the stronghold portal room and a farm-wide view (via `저장:` scenes), redstone scene (base, first person) and AFK/results ranges from owner, events.md start-time bug, delete scratchpad npy dumps.
+- Owner reviews 개요.md / 소스 notes, writes narration in 개요.md; Claude polishes.
+- Nothing written to editor files with `fbd shot` yet; FCP import of `shulker.fcpxml` not tried by owner.
+- Later: stale-render detection (shot line changed after render), assemble from outline, fixed cameras via `저장:` scenes, redstone and AFK ranges from owner, events.md start-time bug.
 - Paused: mob POV, crisis slow motion.
 
 ## Rules
-Replays read-only. Delete checked test renders right away (local disk ~6.6 GB free). No `--write` / `--save-sample` by subagents. Commits end with the Co-Authored-By line; never push. Reply to owner in Korean. No other players' names in bot-brain; no server name or home path in commits.
+Replays read-only. Delete checked test renders right away (local disk small). No `--write` / `--save-sample` by subagents. Commits end with Co-Authored-By; never push. Reply in Korean. No other players' names in bot-brain; no server name or home path in commits.

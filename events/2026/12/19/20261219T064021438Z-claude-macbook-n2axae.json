@@ -1,0 +1,13 @@
+{
+  "v": 1,
+  "id": "20261219T064021438Z-claude-macbook-n2axae",
+  "ts": "2026-12-19T06:40:21.438Z",
+  "agent": "claude-macbook",
+  "type": "log",
+  "data": {
+    "topic": "mc-264-update",
+    "status": "question",
+    "summary": "26.4 launch crash = Language Reload 26.3 mixin; disabled 8 broken 26.3-only mods, Visuality to 0.8.0+26.4; awaiting owner test launch.",
+    "ref": "profiles/Fabulously Optimized (2)/mods"
+  }
+}

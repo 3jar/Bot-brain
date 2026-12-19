@@ -1,22 +1,21 @@
 {
   "v": 1,
   "timezone": "Asia/Seoul",
-  "folded_through": "20261219T074242384Z-claude-macbook-brce5d",
-  "events": 435,
+  "folded_through": "20261219T074935326Z-claude-macbook-ewigj7",
+  "events": 436,
   "rejected": [],
   "agents": {
     "claude-macbook": {
-      "last_seen": "2026-12-19T07:42:42.384Z",
+      "last_seen": "2026-12-19T07:49:35.326Z",
       "handoff_updated": "2026-12-05T20:24:45.334Z",
-      "logs": 159,
+      "logs": 160,
       "notes": 71,
       "last_log": {
-        "ts": "2026-12-19T07:42:42.384Z",
+        "ts": "2026-12-19T07:49:35.326Z",
         "agent": "claude-macbook",
         "topic": "mod-port-264",
         "status": "done",
-        "summary": "Ported 11 own mods to MC 26.4 (not mc-spotify); installed with prior on/off state, old jars in own-mods-26.3-backup; pack order restored.",
-        "ref": "profiles/Fabulously Optimized (2)/own-mods-26.3-backup"
+        "summary": "Fixed launch crash: KoreanPatch fabric ModMenuScreenMixin used old render signature; checker now also verifies mixins targeting other mods."
       }
     },
     "grok-bot": {
@@ -602,7 +601,7 @@
       }
     },
     "mod-port-264": {
-      "updated": "2026-12-19T07:42:42.384Z",
+      "updated": "2026-12-19T07:49:35.326Z",
       "agents": [
         "claude-macbook"
       ],
@@ -807,6 +806,13 @@
     }
   },
   "recent": [
+    {
+      "ts": "2026-12-19T07:49:35.326Z",
+      "agent": "claude-macbook",
+      "topic": "mod-port-264",
+      "status": "done",
+      "summary": "Fixed launch crash: KoreanPatch fabric ModMenuScreenMixin used old render signature; checker now also verifies mixins targeting other mods."
+    },
     {
       "ts": "2026-12-19T07:42:42.384Z",
       "agent": "claude-macbook",
@@ -1028,14 +1034,6 @@
       "topic": "mc-build-studio",
       "status": "done",
       "summary": "shulker_cover round 3: L/U/T/S polyomino pieces, constant 3-block joints, plain light gray concrete with tie-hole buttons; litematic rewritten.",
-      "ref": "~/dev/mc-build-studio/builds/shulker_cover/build.py"
-    },
-    {
-      "ts": "2026-12-14T00:16:37.935Z",
-      "agent": "claude-macbook",
-      "topic": "mc-build-studio",
-      "status": "done",
-      "summary": "shulker_cover round 2: single even-thickness layer of random rectangles wrapping farm with voids, per owner correction; litematic rewritten.",
       "ref": "~/dev/mc-build-studio/builds/shulker_cover/build.py"
     }
   ]

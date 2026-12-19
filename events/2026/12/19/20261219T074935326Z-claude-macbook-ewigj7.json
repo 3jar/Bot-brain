@@ -1,0 +1,12 @@
+{
+  "v": 1,
+  "id": "20261219T074935326Z-claude-macbook-ewigj7",
+  "ts": "2026-12-19T07:49:35.326Z",
+  "agent": "claude-macbook",
+  "type": "log",
+  "data": {
+    "topic": "mod-port-264",
+    "status": "done",
+    "summary": "Fixed launch crash: KoreanPatch fabric ModMenuScreenMixin used old render signature; checker now also verifies mixins targeting other mods."
+  }
+}

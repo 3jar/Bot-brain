@@ -1,0 +1,13 @@
+{
+  "v": 1,
+  "id": "20261219T071344615Z-claude-macbook-kqw5vc",
+  "ts": "2026-12-19T07:13:44.615Z",
+  "agent": "claude-macbook",
+  "type": "log",
+  "data": {
+    "topic": "mc-264-update",
+    "status": "question",
+    "summary": "Pack reset: Immersive Interfaces _26.3 text.vsh used IS_GUI (renamed in 26.4); patched to AFFECTED_BY_FOG_AND_LIGHT, 59-pack order auto-restores on game exit.",
+    "ref": "pack-backups/Immersive-Interfaces-main__26.3_shaders__text.vsh.orig"
+  }
+}
